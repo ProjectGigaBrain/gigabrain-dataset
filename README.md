@@ -59,9 +59,13 @@ gigabrain-dataset/
 │   └── <doc_id>/
 │       ├── transcricao_reuniao.txt
 │       └── gabarito_requisitos.json   # schema 1.0
-├── originais/<doc_id>.pdf             # documento de requisitos original (compartilhado)
+├── originais/
+│   ├── <doc_id>.pdf                   # documento de requisitos original (compartilhado)
+│   └── <doc_id>.xml                   # XML do PURE usado como entrada pelo gerador
 └── gerador_reunioes/                  # código do gerador (pureprep), testes e cache do LLM
 ```
+
+Os XMLs em `originais/` são os 18 arquivos de `requirements-xml.zip` do PURE (Zenodo 10.5281/zenodo.1414117), sem alteração de conteúdo. Só o nome muda: `0000 - gamma j.xml` vira `0000-gamma-j.xml`, pelo mesmo `slugify` do `pureprep` que gera o `doc_id`. O campo `source_file` dos gabaritos guarda o nome original. Para regenerar as reuniões a partir deles, basta apontar o gerador para essa pasta: `python -m pureprep.cli --xml-dir ../originais --out output`.
 
 A pasta de uma variante é sempre `variante_A/<variante>` para as `rules-*` e `variante_B/<variante>` para as `llm-*`. O nome da pasta é igual ao campo `variant` dos gabaritos e manifestos.
 
