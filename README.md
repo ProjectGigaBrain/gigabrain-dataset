@@ -4,6 +4,8 @@ Conjunto de dados para experimentos de **Engenharia de Requisitos** e **Melhoria
 
 Os dados são gerados pelo `pureprep` (pasta [`gerador_reunioes/`](gerador_reunioes/), antigo repositório `pure_ingestao`). As variantes `rules-*` (A) usam transformações **determinísticas, sem IA generativa**; as `llm-*` (B) partem do mesmo plano e têm as falas reescritas por um LLM. Cada variante traz no `manifest.json` o commit do gerador, a semente e os parâmetros usados, o que a torna reproduzível.
 
+Além das reuniões simuladas, o repositório traz um conjunto de **reuniões reais**: [`qmsum_product/`](qmsum_product/), com 137 transcrições de reuniões de design de produto copiadas sem alteração do domínio *Product* do dataset original **QMSum** (Zhong et al., NAACL 2021), que por sua vez vem do **AMI Meeting Corpus**. As transcrições estão em `.json` e numa cópia idêntica em `.txt`. O gabarito delas ainda será construído (pré-anotação por LLM revisada por especialistas). Detalhes no [README da pasta](qmsum_product/README.md).
+
 ---
 
 ## 1. Variantes
@@ -60,6 +62,9 @@ gigabrain-dataset/
 │       ├── transcricao_reuniao.txt
 │       └── gabarito_requisitos.json   # schema 1.0
 ├── originais/<doc_id>.pdf             # documento de requisitos original (compartilhado)
+├── qmsum_product/                     # reuniões reais (QMSum/AMI), sem gabarito ainda
+│   ├── json/<série>/<reunião>.json
+│   └── txt/<série>/<reunião>.txt      # mesmo conteúdo do .json
 └── gerador_reunioes/                  # código do gerador (pureprep), testes e cache do LLM
 ```
 
