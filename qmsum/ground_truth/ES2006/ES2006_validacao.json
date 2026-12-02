@@ -1,0 +1,30 @@
+{
+  "series": "ES2006",
+  "n_requirements": 60,
+  "n_open_alternatives": 2,
+  "n_new_in_second_pass": 12,
+  "new_in_second_pass": [
+    "N49",
+    "N50",
+    "N51",
+    "N52",
+    "N53",
+    "N54",
+    "N55",
+    "N56",
+    "N57",
+    "N58",
+    "N59",
+    "N60"
+  ],
+  "n_restored_after_second_pass": 0,
+  "by_status": {
+    "accepted": 38,
+    "proposed": 10,
+    "rejected": 11,
+    "open": 1
+  },
+  "n_evidence": 87,
+  "n_evidence_problems": 0,
+  "problems": []
+}

@@ -1,0 +1,26 @@
+{
+  "series": "ES2015",
+  "n_requirements": 70,
+  "n_open_alternatives": 4,
+  "n_new_in_second_pass": 8,
+  "new_in_second_pass": [
+    "N63",
+    "N64",
+    "N65",
+    "N66",
+    "N67",
+    "N68",
+    "N69",
+    "N70"
+  ],
+  "n_restored_after_second_pass": 0,
+  "by_status": {
+    "accepted": 44,
+    "proposed": 6,
+    "rejected": 17,
+    "open": 3
+  },
+  "n_evidence": 134,
+  "n_evidence_problems": 0,
+  "problems": []
+}

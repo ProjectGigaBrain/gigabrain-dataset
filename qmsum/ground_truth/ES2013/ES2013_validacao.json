@@ -1,0 +1,28 @@
+{
+  "series": "ES2013",
+  "n_requirements": 63,
+  "n_open_alternatives": 2,
+  "n_new_in_second_pass": 10,
+  "new_in_second_pass": [
+    "N54",
+    "N55",
+    "N56",
+    "N57",
+    "N58",
+    "N59",
+    "N60",
+    "N61",
+    "N62",
+    "N63"
+  ],
+  "n_restored_after_second_pass": 0,
+  "by_status": {
+    "accepted": 42,
+    "proposed": 8,
+    "rejected": 13,
+    "open": 0
+  },
+  "n_evidence": 102,
+  "n_evidence_problems": 0,
+  "problems": []
+}

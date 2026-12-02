@@ -1,0 +1,24 @@
+{
+  "series": "ES2002",
+  "n_requirements": 68,
+  "n_open_alternatives": 3,
+  "n_new_in_second_pass": 6,
+  "new_in_second_pass": [
+    "N63",
+    "N64",
+    "N65",
+    "N66",
+    "N67",
+    "N68"
+  ],
+  "n_restored_after_second_pass": 0,
+  "by_status": {
+    "accepted": 48,
+    "proposed": 11,
+    "rejected": 7,
+    "open": 2
+  },
+  "n_evidence": 109,
+  "n_evidence_problems": 0,
+  "problems": []
+}

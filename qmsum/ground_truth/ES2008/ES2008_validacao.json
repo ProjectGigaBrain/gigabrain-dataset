@@ -1,0 +1,29 @@
+{
+  "series": "ES2008",
+  "n_requirements": 56,
+  "n_open_alternatives": 3,
+  "n_new_in_second_pass": 11,
+  "new_in_second_pass": [
+    "N46",
+    "N47",
+    "N48",
+    "N49",
+    "N50",
+    "N51",
+    "N52",
+    "N53",
+    "N54",
+    "N55",
+    "N56"
+  ],
+  "n_restored_after_second_pass": 0,
+  "by_status": {
+    "accepted": 36,
+    "proposed": 6,
+    "rejected": 13,
+    "open": 1
+  },
+  "n_evidence": 93,
+  "n_evidence_problems": 0,
+  "problems": []
+}

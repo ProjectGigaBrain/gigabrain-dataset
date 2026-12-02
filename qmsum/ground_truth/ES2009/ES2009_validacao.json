@@ -1,0 +1,27 @@
+{
+  "series": "ES2009",
+  "n_requirements": 57,
+  "n_open_alternatives": 2,
+  "n_new_in_second_pass": 9,
+  "new_in_second_pass": [
+    "N49",
+    "N50",
+    "N51",
+    "N52",
+    "N53",
+    "N54",
+    "N55",
+    "N56",
+    "N57"
+  ],
+  "n_restored_after_second_pass": 0,
+  "by_status": {
+    "accepted": 40,
+    "proposed": 7,
+    "rejected": 8,
+    "open": 2
+  },
+  "n_evidence": 110,
+  "n_evidence_problems": 0,
+  "problems": []
+}

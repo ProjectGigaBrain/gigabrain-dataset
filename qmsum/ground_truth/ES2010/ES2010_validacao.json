@@ -1,0 +1,30 @@
+{
+  "series": "ES2010",
+  "n_requirements": 69,
+  "n_open_alternatives": 3,
+  "n_new_in_second_pass": 12,
+  "new_in_second_pass": [
+    "N58",
+    "N59",
+    "N60",
+    "N61",
+    "N62",
+    "N63",
+    "N64",
+    "N65",
+    "N66",
+    "N67",
+    "N68",
+    "N69"
+  ],
+  "n_restored_after_second_pass": 0,
+  "by_status": {
+    "accepted": 45,
+    "proposed": 13,
+    "rejected": 8,
+    "open": 3
+  },
+  "n_evidence": 97,
+  "n_evidence_problems": 0,
+  "problems": []
+}

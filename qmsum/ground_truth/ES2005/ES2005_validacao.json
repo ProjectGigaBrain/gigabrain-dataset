@@ -1,0 +1,28 @@
+{
+  "series": "ES2005",
+  "n_requirements": 54,
+  "n_open_alternatives": 2,
+  "n_new_in_second_pass": 10,
+  "new_in_second_pass": [
+    "N45",
+    "N46",
+    "N47",
+    "N48",
+    "N49",
+    "N50",
+    "N51",
+    "N52",
+    "N53",
+    "N54"
+  ],
+  "n_restored_after_second_pass": 0,
+  "by_status": {
+    "accepted": 32,
+    "proposed": 14,
+    "rejected": 7,
+    "open": 1
+  },
+  "n_evidence": 102,
+  "n_evidence_problems": 0,
+  "problems": []
+}

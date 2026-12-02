@@ -1,0 +1,1381 @@
+{
+  "doc_id": "2007-get-real-0-2",
+  "source": "pure/originais/2007-get-real-0-2.pdf",
+  "n_requirements": 59,
+  "by_class": {
+    "FR": 43,
+    "NFR": 16
+  },
+  "n_flagged_not_requirement": 0,
+  "requirements": [
+    {
+      "id": "2007-get-real-0-2:E0001",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Scope/goal statement in 1.1 Purpose defining the target audience and objective of the website.",
+      "parts": [],
+      "section": "1.1 Purpose",
+      "subtype": null,
+      "text": "The scope of the Get Real website is limited to attracting and encouraging Oregon high school students to take coursework leading toward a baccalaureate degree in computer science (CS) at one of the seven Oregon University System campuses.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0002",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Combines usability/look-and-feel qualities (teen friendly, easy to navigate) and content scope (information about careers in CS).",
+      "parts": [
+        "provide a high school teen friendly set of web pages",
+        "that are easy to navigate",
+        "provides sufficient depth and information about careers in computer science"
+      ],
+      "section": "1.4 Project Scope",
+      "subtype": null,
+      "text": "The scope of the Get Real website is to provide a high school teen friendly set of web pages that are easy to navigate and at the same time provides sufficient depth and information about careers in computer science.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0003",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "High-level project goal statement in 1.4 Project Scope; included for completeness.",
+      "parts": [],
+      "section": "1.4 Project Scope",
+      "subtype": null,
+      "text": "The goal of Get Real is to encourage more Oregon students to choose computer science and related majors, eventually increasing the number of computer science graduates from Oregon universities.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0004",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "States high priority of usability/look-and-feel (maintaining a teen friendly site).",
+      "parts": [],
+      "section": "1.4 Project Scope",
+      "subtype": "US",
+      "text": "Maintaining a teen friendly site is deemed of highest importance in order to hold student attention and guide the viewer to information that will lead to a decision to pursue a career in CS.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0005",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "Bullet item under lead-in: \"Benefits for using the site should include:\".",
+      "parts": [],
+      "section": "1.4 Project Scope",
+      "subtype": null,
+      "text": "Personal and Career information from a broad spectrum of CS professionals",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0006",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "Bullet item under lead-in: \"Benefits for using the site should include:\".",
+      "parts": [],
+      "section": "1.4 Project Scope",
+      "subtype": null,
+      "text": "CS course and other information from OUS campuses",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0007",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "Bullet item under lead-in: \"Benefits for using the site should include:\". Also uses \"may\" for Q & A.",
+      "parts": [
+        "Timely and up to date information that encourages readers to return to the site",
+        "may include Q & A"
+      ],
+      "section": "1.4 Project Scope",
+      "subtype": null,
+      "text": "Timely and up to date information that encourages readers to return to the site, may include Q & A",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0008",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "Bullet item under lead-in: \"Benefits for using the site should include:\".",
+      "parts": [
+        "Call to action",
+        "plans for students to follow to prepare for a CS career"
+      ],
+      "section": "1.4 Project Scope",
+      "subtype": null,
+      "text": "Call to action, and plans for students to follow to prepare for a CS career",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0009",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Development/environment instruction in 1.5 References; imperative phrasing (\"use\").",
+      "parts": [],
+      "section": "1.5 References",
+      "subtype": "OT",
+      "text": "For web page development at the Capital Center, use the local site files for Dreamweaver on ~cn-capctr/share/Get_Real_website/~",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0010",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Development process instruction in 1.5 References; imperative phrasing (\"use\").",
+      "parts": [],
+      "section": "1.5 References",
+      "subtype": "OT",
+      "text": "Always use Dreamweaver check in/out feature.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0011",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Style/CSS constraint in 1.5 References; imperative phrasing (\"Adhere to\").",
+      "parts": [],
+      "section": "1.5 References",
+      "subtype": "LF",
+      "text": "Adhere to CSS and other style conventions established in Get Real version 1.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0012",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"Major features of the Get Real website include the following pages/subsections: (existing pages/sections)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "Exploring College",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0013",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"Major features of the Get Real website include the following pages/subsections: (existing pages/sections)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "Jobs & Money",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0014",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"Major features of the Get Real website include the following pages/subsections: (existing pages/sections)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "Real People",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0015",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"Major features of the Get Real website include the following pages/subsections: (existing pages/sections)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "Women in Computing",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0016",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"Major features of the Get Real website include the following pages/subsections: (existing pages/sections)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "Resources",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0017",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"Major features of the Get Real website include the following pages/subsections: (existing pages/sections)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "I’m Looking For…",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0018",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"Major features of the Get Real website include the following pages/subsections: (existing pages/sections)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "Articles",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0019",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"(proposed new pages/sections, need to prototype and prioritize list)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "High School Courses",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0020",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"(proposed new pages/sections, need to prototype and prioritize list)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "Search for additional information",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0021",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"(proposed new pages/sections, need to prototype and prioritize list)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "Professional Organizations",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0022",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"(proposed new pages/sections, need to prototype and prioritize list)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "RSS feeds of current CS information",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0023",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"(proposed new pages/sections, need to prototype and prioritize list)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "Ask an Engineer, Ask a Prof – FAQ",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0024",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under lead-in: \"(proposed new pages/sections, need to prototype and prioritize list)\".",
+      "parts": [],
+      "section": "2.2 Produce Features",
+      "subtype": null,
+      "text": "Consider a CS minor in other professions",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0025",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Modality is \"could\"; phrased as a feature suggestion for students interested in non-CS careers.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": null,
+      "text": "A “Consider a CS minor” section could provide helpful information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0026",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "Usability/readability requirement for version 2 design changes.",
+      "parts": [
+        "design changes to all existing pages to shorten up paragraphs",
+        "add bullets and charts where possible to accommodate faster page reading and shorter reader attention span"
+      ],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": "US",
+      "text": "Changes to version 2 should include design changes to all existing pages to shorten up paragraphs and add bullets and charts where possible to accommodate faster page reading and shorter reader attention span.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.9,
+      "literal_status": "alterado"
+    },
+    {
+      "id": "2007-get-real-0-2:E0027",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Operating environment / platform constraint for the Get Real site.",
+      "parts": [],
+      "section": "2.4 Operating Environment",
+      "subtype": "OT",
+      "text": "The Get Real site runs as an extension of the OUS site e.g. ~getreal.ous.edu~",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0028",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Operating environment / hosting constraint; subject is the Get Real site.",
+      "parts": [],
+      "section": "2.4 Operating Environment",
+      "subtype": "OT",
+      "text": "The site runs on OSU servers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0029",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under 'Constraints for the website include:'.",
+      "parts": [],
+      "section": "2.5 Design and Implementation Constraints",
+      "subtype": "OT",
+      "text": "Space",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0030",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under 'Constraints for the website include:'.",
+      "parts": [],
+      "section": "2.5 Design and Implementation Constraints",
+      "subtype": "PE",
+      "text": "Bandwidth for video streaming",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0031",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "List item under 'Constraints for the website include:'.",
+      "parts": [],
+      "section": "2.5 Design and Implementation Constraints",
+      "subtype": "OT",
+      "text": "Limited availability of Chancellor’s Office resources",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0032",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "States that no user documentation is required or provided; included as low confidence in case treated as a documentation constraint.",
+      "parts": [],
+      "section": "2.6 User Documentation",
+      "subtype": "OT",
+      "text": "There are no user documents.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0033",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Feature description for the 'Exploring College' page/section.",
+      "parts": [],
+      "section": "3.1 Exploring College (existing)",
+      "subtype": null,
+      "text": "A listing of the computer science offerings from Oregon university System campuses and other Oregon colleges.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0034",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Feature description; subject is the 'Jobs & Money' page/section.",
+      "parts": [],
+      "section": "3.2 Jobs & Money (existing)",
+      "subtype": null,
+      "text": "Offers answers to the questions: “how can I contribute to society and how much money can I make with a computer science degree?”",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0035",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Feature description for the 'Real People' page/section.",
+      "parts": [],
+      "section": "3.3 Real People (existing)",
+      "subtype": null,
+      "text": "A people section outlining recent CS graduates and more experienced professionals in CS and related careers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0036",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Content requirement/goal for the 'Real People' section.",
+      "parts": [],
+      "section": "3.3 Real People (existing)",
+      "subtype": null,
+      "text": "A key point is to show real people using their CS knowledge in diverse fields, and not cooped up in a cubicle.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0037",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Phrased as a suggestion ('could help') for using video or audio in the 'Real People' section.",
+      "parts": [],
+      "section": "3.3 Real People (existing)",
+      "subtype": null,
+      "text": "The use of video or audio could help convey a personal message that could “push” some students to pursue a CS degree.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0038",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Goal/content description for the 'Women in Computer Science' section.",
+      "parts": [],
+      "section": "3.4 Women in Computer Science (existing with new name)",
+      "subtype": null,
+      "text": "The intent is to profile women computer scientists and engineers as people who work every day to solve problems and make the world a better, cleaner, safer place.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0039",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Suggested feature ('might use') referring to a list similar to www.cis.upenn.edu/acg/wicarch.html.",
+      "parts": [],
+      "section": "3.4.1 Other resources for women in computer science",
+      "subtype": null,
+      "text": "Get Real might use a similar list for girls interested in contacting recent grads or women CS professionals.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0040",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Feature description for the 'Resources' page/section.",
+      "parts": [],
+      "section": "3.5 Resources (existing)",
+      "subtype": null,
+      "text": "Explore a wide range of pre-college technology programs and courses for high school students.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0041",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Feature description for the 'I’m Looking For…' page/section.",
+      "parts": [],
+      "section": "3.6 I’m Looking For… (existing)",
+      "subtype": null,
+      "text": "A list of focused questions and answers with links inside the Get Real site.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0042",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Specifies the topics for the list of focused questions and answers in the 'I’m Looking For…' section.",
+      "parts": [],
+      "section": "3.6 I’m Looking For… (existing)",
+      "subtype": null,
+      "text": "topics include: money, people, and colleges.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0043",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Feature description for the 'Articles' page/section.",
+      "parts": [],
+      "section": "3.7 Articles (existing)",
+      "subtype": null,
+      "text": "A list of articles outside the Get Real site including “50 best jobs in America, Dream Jobs 2007, etc.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0044",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Goal/content description for the 'High School Courses' section.",
+      "parts": [],
+      "section": "3.8 High School Courses (new)",
+      "subtype": null,
+      "text": "The intent of this section is to show recommended curricula for high school students interested in CS and related careers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0045",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "Subject is the 'High School Courses' page.",
+      "parts": [],
+      "section": "3.8 High School Courses (new)",
+      "subtype": null,
+      "text": "This page should provide pointers to curricula recommendations from OUS campuses and other university sources.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-get-real-0-2:R0005"
+      ],
+      "gabarito_ids": [
+        "2007-get-real-0-2:R0005"
+      ]
+    },
+    {
+      "id": "2007-get-real-0-2:E0046",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Uses 'are needed'; specifies two required search capabilities.",
+      "parts": [
+        "internal search of the Get Real site",
+        "external search of CS related outside sites such as OUS campuses, articles on CS etc."
+      ],
+      "section": "3.9 Search for additional information (new)",
+      "subtype": null,
+      "text": "At least two kinds of searches are needed, 1) internal search of the Get Real site, and 2) external search of CS related outside sites such as OUS campuses, articles on CS etc.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0047",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Feature description for the 'Professional Organizations' page/section.",
+      "parts": [],
+      "section": "3.10 Professional Organizations (new)",
+      "subtype": null,
+      "text": "A listing with links to ACM, IEEE, and key sub groups such as SIGGRAPH, to show students the national and international strength of CS organizations.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0048",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "Refers to the links/pointers to ACM, IEEE, and key sub groups in the 'Professional Organizations' section.",
+      "parts": [],
+      "section": "3.10 Professional Organizations (new)",
+      "subtype": null,
+      "text": "Pointers should lead to student sections of these organizations.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-get-real-0-2:R0006"
+      ],
+      "gabarito_ids": [
+        "2007-get-real-0-2:R0006"
+      ]
+    },
+    {
+      "id": "2007-get-real-0-2:E0049",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Feature description for the 'RSS feeds of current CS information' section.",
+      "parts": [],
+      "section": "3.11 RSS feeds of current CS information (new)",
+      "subtype": null,
+      "text": "Selected articles from the chancellor’s office daily communications distribution, fed to RSS subscribers on the Get Real site.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0050",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Operational/maintenance resource constraint with placeholder 'X'; refers to the RSS feeds feature.",
+      "parts": [],
+      "section": "3.11 RSS feeds of current CS information (new)",
+      "subtype": "OT",
+      "text": "This feature requires X hours per week of web design resource for editing the URLs to the DSS feed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0051",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes a feature of the Ask a Grad or Prof – FAQ section without a modal verb.",
+      "parts": [],
+      "section": "3.12 Ask a Grad or Prof – FAQ (new)",
+      "subtype": null,
+      "text": "Get fast feedback from the Oregon University System on questions asked in a Q and A format.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0052",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes what the FAQ feature does without a modal verb.",
+      "parts": [],
+      "section": "3.12 Ask a Grad or Prof – FAQ (new)",
+      "subtype": null,
+      "text": "Answers are posted in an FAQ section for all to read.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0053",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Phrased as a suggestion/alternative (\"would also work here\").",
+      "parts": [],
+      "section": "3.12 Ask a Grad or Prof – FAQ (new)",
+      "subtype": null,
+      "text": "A Grad or Prof BLOG on CS careers would also work here.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0054",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes content/purpose of the Consider a CS Minor section without a modal verb.",
+      "parts": [],
+      "section": "3.13 Consider a CS Minor (new)",
+      "subtype": null,
+      "text": "Information for students in medicine, law, business, and other professions to provide students visibility of the high value of having a CS minor.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-get-real-0-2:E0055",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "Covers both browser compatibility and testing against IE, Firefox, and Netscape.",
+      "parts": [
+        "The Get Real site should work against IE, Firefox and Netscape.",
+        "The Get Real site should be tested against IE, Firefox and Netscape."
+      ],
+      "section": "4.1 User Interfaces",
+      "subtype": "PO",
+      "text": "The Get Real site should work and be tested against IE, Firefox and Netscape.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-get-real-0-2:R0007"
+      ],
+      "gabarito_ids": [
+        "2007-get-real-0-2:R0007"
+      ]
+    },
+    {
+      "id": "2007-get-real-0-2:E0056",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "5.1 Performance Requirements",
+      "subtype": "PE",
+      "text": "The Get Real site should be hosted on a server that can provide adequate response time.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-get-real-0-2:R0008"
+      ],
+      "gabarito_ids": [
+        "2007-get-real-0-2:R0008"
+      ]
+    },
+    {
+      "id": "2007-get-real-0-2:E0057",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "Also covers copyright (legal) alongside other security measures.",
+      "parts": [],
+      "section": "5.2 Security Requirements",
+      "subtype": "SE",
+      "text": "Copyright and other security measures for Get Real should be the same as the OUS site.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-get-real-0-2:R0009"
+      ],
+      "gabarito_ids": [
+        "2007-get-real-0-2:R0009"
+      ]
+    },
+    {
+      "id": "2007-get-real-0-2:E0058",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Uses \"There is a need to\"; first part is a tracking/analytics function, second part is an operational/maintenance action based on hit evaluation.",
+      "parts": [
+        "There is a need to track and evaluate the “hits” and time spent on the student-focused website over time",
+        "make content, design, and navigation changes as needed based on evaluation of hits"
+      ],
+      "section": "5.3",
+      "subtype": null,
+      "text": "There is a need to track and evaluate the “hits” and time spent on the student-focused website over time; and make content, design, and navigation changes as needed based on evaluation of hits.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-get-real-0-2:R0010"
+      ],
+      "gabarito_ids": [
+        "2007-get-real-0-2:R0010"
+      ]
+    },
+    {
+      "id": "2007-get-real-0-2:E0059",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "5.3 Software Quality Attributes",
+      "subtype": "LF",
+      "text": "Web design conventions should be consistent with the standards and conventions used on the OUS site.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-get-real-0-2:R0011"
+      ],
+      "gabarito_ids": [
+        "2007-get-real-0-2:R0011"
+      ]
+    }
+  ],
+  "open_items": [
+    {
+      "note": "Unresolved input needed from students and high school counselors.",
+      "section": "1.4 Project Scope",
+      "text": "(need more input from students and from HS counselors)"
+    },
+    {
+      "note": "Action item to prototype and prioritize proposed new pages/sections.",
+      "section": "2.2 Produce Features",
+      "text": "(proposed new pages/sections, need to prototype and prioritize list)"
+    },
+    {
+      "note": "Unresolved scope question regarding community and private colleges.",
+      "section": "3.1 Exploring College (existing)",
+      "text": ">Need to determine extent of community and private colleges in Oregon"
+    },
+    {
+      "note": "Action/reference note to check UW CS video examples.",
+      "section": "3.3 Real People (existing)",
+      "text": ">see examples from UW CS videos"
+    },
+    {
+      "note": "Action item for document reviewers.",
+      "section": "3.3.1 Example video “real people” profiles",
+      "text": ">reviewers of this document should review these videos – click link above then “Video Downloads Available”"
+    },
+    {
+      "note": "Work in progress / unresolved status for HS course recommendations across campuses.",
+      "section": "3.8 High School Courses (new)",
+      "text": ">UO is working on this area, no other campus has recommended HS courses"
+    },
+    {
+      "note": "Unresolved placeholder 'X' for weekly web design resource hours.",
+      "section": "3.11 RSS feeds of current CS information (new)",
+      "text": "This feature requires X hours per week of web design resource for editing the URLs to the DSS feed."
+    },
+    {
+      "note": "Unfinished placeholder section for additional page ideas.",
+      "section": "3.14",
+      "text": "Other new page ideas here…"
+    }
+  ],
+  "validation": {
+    "problems": [
+      "2007-get-real-0-2:E0026: texto alterado em relação ao PDF (90% das sequências encontradas): \"Changes to version 2 should include design changes to all existing pages to shor\""
+    ],
+    "coverage": {
+      "declared": {
+        "sections": [
+          "1.1 Purpose",
+          "1.4 Project Scope",
+          "1.5 References",
+          "2.1 Product Perspective",
+          "2.2 Produce Features",
+          "2.3 User Classes and Characteristics",
+          "2.4 Operating Environment",
+          "2.5 Design and Implementation Constraints",
+          "2.6 User Documentation",
+          "3.1 Exploring College (existing)",
+          "3.2 Jobs & Money (existing)",
+          "3.3 Real People (existing)",
+          "3.3.1 Example video “real people” profiles",
+          "3.4 Women in Computer Science (existing with new name)",
+          "3.4.1 Other resources for women in computer science",
+          "3.5 Resources (existing)",
+          "3.6 I’m Looking For… (existing)",
+          "3.7 Articles (existing)",
+          "3.8 High School Courses (new)",
+          "3.9 Search for additional information (new)",
+          "3.10 Professional Organizations (new)",
+          "3.11 RSS feeds of current CS information (new)",
+          "3.12 Ask a Grad or Prof – FAQ (new)",
+          "3.13 Consider a CS Minor (new)",
+          "3.14 ",
+          "4.1 User Interfaces",
+          "4.2 Hardware Interfaces",
+          "4.3 Software Interfaces",
+          "4.4 Communications Interfaces",
+          "5.1 Performance Requirements",
+          "5.2 Security Requirements",
+          "5.3 ",
+          "5.3 Software Quality Attributes",
+          "6.1 Knowledge base"
+        ],
+        "last_section": "6.1"
+      },
+      "secoes_declaradas_sem_requisitos": [
+        "2.1 Product Perspective",
+        "3.14 ",
+        "4.2 Hardware Interfaces",
+        "4.3 Software Interfaces",
+        "4.4 Communications Interfaces",
+        "6.1 Knowledge base"
+      ],
+      "secoes_do_xml_sem_requisitos": {}
+    },
+    "lista_xml": {
+      "n_referencia": 10,
+      "encontrados": 7,
+      "encontrados_inteiros": 7,
+      "encontrados_divididos": 0,
+      "recall": 0.7,
+      "faltando": [
+        {
+          "id": "2007-get-real-0-2:R0003",
+          "text": "A listing of the computer science offerings from Oregon university System campuses and other Oregon colleges. >Need to determine extent of community and private colleges in Oregon",
+          "class": "FR",
+          "best_score": 0.73
+        },
+        {
+          "id": "2007-get-real-0-2:R0004",
+          "text": "Computer science students and young professionals are presented here: \"a day in the life of\" \"power to change the world\" and Pathways in computer science\" http://www.cs.washington.edu/education/ugrad/prospective/download.html >reviewers of this document should review these videos – click link above then \"Video Downloads Available\" These profiles convey clear messages of CS majors using their degrees in a variety of diverse careers.",
+          "class": "FR",
+          "best_score": 0.22
+        },
+        {
+          "id": "2007-get-real-0-2:R0012",
+          "text": "\"Specify any additional quality characteristics for the product that will be important to either the customers or the developers.",
+          "class": "NFR",
+          "best_score": 0.24
+        }
+      ],
+      "so_na_extracao": [
+        {
+          "id": "2007-get-real-0-2:E0001",
+          "text": "The scope of the Get Real website is limited to attracting and encouraging Oregon high school students to take coursework leading toward a baccalaureate degree in computer science (CS) at one of the seven Oregon University System campuses."
+        },
+        {
+          "id": "2007-get-real-0-2:E0002",
+          "text": "The scope of the Get Real website is to provide a high school teen friendly set of web pages that are easy to navigate and at the same time provides sufficient depth and information about careers in computer science."
+        },
+        {
+          "id": "2007-get-real-0-2:E0003",
+          "text": "The goal of Get Real is to encourage more Oregon students to choose computer science and related majors, eventually increasing the number of computer science graduates from Oregon universities."
+        },
+        {
+          "id": "2007-get-real-0-2:E0004",
+          "text": "Maintaining a teen friendly site is deemed of highest importance in order to hold student attention and guide the viewer to information that will lead to a decision to pursue a career in CS."
+        },
+        {
+          "id": "2007-get-real-0-2:E0005",
+          "text": "Personal and Career information from a broad spectrum of CS professionals"
+        },
+        {
+          "id": "2007-get-real-0-2:E0006",
+          "text": "CS course and other information from OUS campuses"
+        },
+        {
+          "id": "2007-get-real-0-2:E0007",
+          "text": "Timely and up to date information that encourages readers to return to the site, may include Q & A"
+        },
+        {
+          "id": "2007-get-real-0-2:E0008",
+          "text": "Call to action, and plans for students to follow to prepare for a CS career"
+        },
+        {
+          "id": "2007-get-real-0-2:E0009",
+          "text": "For web page development at the Capital Center, use the local site files for Dreamweaver on ~cn-capctr/share/Get_Real_website/~"
+        },
+        {
+          "id": "2007-get-real-0-2:E0010",
+          "text": "Always use Dreamweaver check in/out feature."
+        },
+        {
+          "id": "2007-get-real-0-2:E0011",
+          "text": "Adhere to CSS and other style conventions established in Get Real version 1."
+        },
+        {
+          "id": "2007-get-real-0-2:E0012",
+          "text": "Exploring College"
+        },
+        {
+          "id": "2007-get-real-0-2:E0013",
+          "text": "Jobs & Money"
+        },
+        {
+          "id": "2007-get-real-0-2:E0014",
+          "text": "Real People"
+        },
+        {
+          "id": "2007-get-real-0-2:E0015",
+          "text": "Women in Computing"
+        },
+        {
+          "id": "2007-get-real-0-2:E0016",
+          "text": "Resources"
+        },
+        {
+          "id": "2007-get-real-0-2:E0017",
+          "text": "I’m Looking For…"
+        },
+        {
+          "id": "2007-get-real-0-2:E0018",
+          "text": "Articles"
+        },
+        {
+          "id": "2007-get-real-0-2:E0019",
+          "text": "High School Courses"
+        },
+        {
+          "id": "2007-get-real-0-2:E0020",
+          "text": "Search for additional information"
+        },
+        {
+          "id": "2007-get-real-0-2:E0021",
+          "text": "Professional Organizations"
+        },
+        {
+          "id": "2007-get-real-0-2:E0022",
+          "text": "RSS feeds of current CS information"
+        },
+        {
+          "id": "2007-get-real-0-2:E0023",
+          "text": "Ask an Engineer, Ask a Prof – FAQ"
+        },
+        {
+          "id": "2007-get-real-0-2:E0024",
+          "text": "Consider a CS minor in other professions"
+        },
+        {
+          "id": "2007-get-real-0-2:E0025",
+          "text": "A “Consider a CS minor” section could provide helpful information."
+        },
+        {
+          "id": "2007-get-real-0-2:E0026",
+          "text": "Changes to version 2 should include design changes to all existing pages to shorten up paragraphs and add bullets and charts where possible to accommodate faster page reading and shorter reader attention span."
+        },
+        {
+          "id": "2007-get-real-0-2:E0027",
+          "text": "The Get Real site runs as an extension of the OUS site e.g. ~getreal.ous.edu~"
+        },
+        {
+          "id": "2007-get-real-0-2:E0028",
+          "text": "The site runs on OSU servers."
+        },
+        {
+          "id": "2007-get-real-0-2:E0029",
+          "text": "Space"
+        },
+        {
+          "id": "2007-get-real-0-2:E0030",
+          "text": "Bandwidth for video streaming"
+        },
+        {
+          "id": "2007-get-real-0-2:E0031",
+          "text": "Limited availability of Chancellor’s Office resources"
+        },
+        {
+          "id": "2007-get-real-0-2:E0032",
+          "text": "There are no user documents."
+        },
+        {
+          "id": "2007-get-real-0-2:E0033",
+          "text": "A listing of the computer science offerings from Oregon university System campuses and other Oregon colleges."
+        },
+        {
+          "id": "2007-get-real-0-2:E0034",
+          "text": "Offers answers to the questions: “how can I contribute to society and how much money can I make with a computer science degree?”"
+        },
+        {
+          "id": "2007-get-real-0-2:E0035",
+          "text": "A people section outlining recent CS graduates and more experienced professionals in CS and related careers."
+        },
+        {
+          "id": "2007-get-real-0-2:E0036",
+          "text": "A key point is to show real people using their CS knowledge in diverse fields, and not cooped up in a cubicle."
+        },
+        {
+          "id": "2007-get-real-0-2:E0037",
+          "text": "The use of video or audio could help convey a personal message that could “push” some students to pursue a CS degree."
+        },
+        {
+          "id": "2007-get-real-0-2:E0038",
+          "text": "The intent is to profile women computer scientists and engineers as people who work every day to solve problems and make the world a better, cleaner, safer place."
+        },
+        {
+          "id": "2007-get-real-0-2:E0039",
+          "text": "Get Real might use a similar list for girls interested in contacting recent grads or women CS professionals."
+        },
+        {
+          "id": "2007-get-real-0-2:E0040",
+          "text": "Explore a wide range of pre-college technology programs and courses for high school students."
+        },
+        {
+          "id": "2007-get-real-0-2:E0041",
+          "text": "A list of focused questions and answers with links inside the Get Real site."
+        },
+        {
+          "id": "2007-get-real-0-2:E0042",
+          "text": "topics include: money, people, and colleges."
+        },
+        {
+          "id": "2007-get-real-0-2:E0043",
+          "text": "A list of articles outside the Get Real site including “50 best jobs in America, Dream Jobs 2007, etc."
+        },
+        {
+          "id": "2007-get-real-0-2:E0044",
+          "text": "The intent of this section is to show recommended curricula for high school students interested in CS and related careers."
+        },
+        {
+          "id": "2007-get-real-0-2:E0046",
+          "text": "At least two kinds of searches are needed, 1) internal search of the Get Real site, and 2) external search of CS related outside sites such as OUS campuses, articles on CS etc."
+        },
+        {
+          "id": "2007-get-real-0-2:E0047",
+          "text": "A listing with links to ACM, IEEE, and key sub groups such as SIGGRAPH, to show students the national and international strength of CS organizations."
+        },
+        {
+          "id": "2007-get-real-0-2:E0049",
+          "text": "Selected articles from the chancellor’s office daily communications distribution, fed to RSS subscribers on the Get Real site."
+        },
+        {
+          "id": "2007-get-real-0-2:E0050",
+          "text": "This feature requires X hours per week of web design resource for editing the URLs to the DSS feed."
+        },
+        {
+          "id": "2007-get-real-0-2:E0051",
+          "text": "Get fast feedback from the Oregon University System on questions asked in a Q and A format."
+        },
+        {
+          "id": "2007-get-real-0-2:E0052",
+          "text": "Answers are posted in an FAQ section for all to read."
+        },
+        {
+          "id": "2007-get-real-0-2:E0053",
+          "text": "A Grad or Prof BLOG on CS careers would also work here."
+        },
+        {
+          "id": "2007-get-real-0-2:E0054",
+          "text": "Information for students in medicine, law, business, and other professions to provide students visibility of the high value of having a CS minor."
+        }
+      ]
+    },
+    "gabarito_reunioes": {
+      "n_referencia": 10,
+      "encontrados": 7,
+      "encontrados_inteiros": 7,
+      "encontrados_divididos": 0,
+      "recall": 0.7,
+      "faltando": [
+        {
+          "id": "2007-get-real-0-2:R0003",
+          "text": "A listing of the computer science offerings from Oregon university System campuses and other Oregon colleges. >Need to determine extent of community and private colleges in Oregon",
+          "class": "FR",
+          "best_score": 0.73
+        },
+        {
+          "id": "2007-get-real-0-2:R0004",
+          "text": "Computer science students and young professionals are presented here: \"a day in the life of\" \"power to change the world\" and Pathways in computer science\" http://www.cs.washington.edu/education/ugrad/prospective/download.html >reviewers of this document should review these videos – click link above then \"Video Downloads Available\" These profiles convey clear messages of CS majors using their degrees in a variety of diverse careers.",
+          "class": "FR",
+          "best_score": 0.22
+        },
+        {
+          "id": "2007-get-real-0-2:R0012",
+          "text": "\"Specify any additional quality characteristics for the product that will be important to either the customers or the developers.",
+          "class": "NFR",
+          "best_score": 0.24
+        }
+      ]
+    }
+  }
+}

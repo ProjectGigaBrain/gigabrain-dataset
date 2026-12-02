@@ -1,0 +1,4108 @@
+{
+  "doc_id": "0000-cctns",
+  "source": "pure/originais/0000-cctns.pdf",
+  "n_requirements": 181,
+  "by_class": {
+    "FR": 56,
+    "NFR": 125
+  },
+  "n_flagged_not_requirement": 0,
+  "requirements": [
+    {
+      "id": "0000-cctns:E0001",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Combines a user capability ('Citizens can register their complaints with police') and a police workflow action ('police shall take the complaint forward'). Included for completeness.",
+      "parts": [],
+      "section": "Registration",
+      "subtype": null,
+      "text": "Citizens can register their complaints with police and then based on the evidence, facts and following investigation, police shall take the complaint forward.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0001"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0002",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Module description stating what the Registration module does.",
+      "parts": [],
+      "section": "Registration",
+      "subtype": null,
+      "text": "The Registration module acts as an interface between the police and citizens and it eases the approach, interaction and information exchange between police and complainants.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0003",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Module description stating what the Investigation module does.",
+      "parts": [],
+      "section": "Investigation",
+      "subtype": null,
+      "text": "The Investigation module of the CCTNS facilitates the investigation process and introduces operational efficiencies by automating most of the tasks that take place after initial entries are made during Registration.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0004",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Module description stating what the Prosecution module does.",
+      "parts": [],
+      "section": "Prosecution",
+      "subtype": null,
+      "text": "The Prosecution module of the CCTNS aids this interfacing by providing a platform to record entries of the court interactions.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0005",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Module description stating what the Search module enables users to do.",
+      "parts": [],
+      "section": "Search",
+      "subtype": null,
+      "text": "The Search module of the CCTNS gives police personnel the ability to execute a basic or advanced search on cases.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0006",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes what police personnel can do using the search functionality.",
+      "parts": [],
+      "section": "Search",
+      "subtype": null,
+      "text": "Using the search functionality, police personnel can search for a particular person, type of crime, modus operandi, property etc.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0007",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject 'It' refers to the Search module of the CCTNS.",
+      "parts": [],
+      "section": "Search",
+      "subtype": null,
+      "text": "It also gives the user the ability to customize the results view by criminal/accused or by cases.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0008",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject 'It' refers to the Search module of the CCTNS.",
+      "parts": [],
+      "section": "Search",
+      "subtype": null,
+      "text": "It makes reporting easy for police by enabling them to execute different types of queries such as monthly reporting, RTI related etc.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0009",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Module description stating what the Citizen Interface module does.",
+      "parts": [],
+      "section": "Citizen Interface",
+      "subtype": null,
+      "text": "The Citizen Interface module of the CCTNS acts as a conduit for the information exchange between citizens and police units/personnel.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0010",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "'it' refers to the Citizen Interface module of the CCTNS.",
+      "parts": [],
+      "section": "Citizen Interface",
+      "subtype": null,
+      "text": "Citizens can use it as a tool to get information or acknowledgements from police.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0011",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "'it' refers to the Citizen Interface module of the CCTNS.",
+      "parts": [],
+      "section": "Citizen Interface",
+      "subtype": null,
+      "text": "The police in turn can use it to respond to citizens with very little turnaround time.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0012",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject 'It' refers to the Citizen Interface module of the CCTNS. Describes a benefit/rationale of the module; included for completeness.",
+      "parts": [],
+      "section": "Citizen Interface",
+      "subtype": null,
+      "text": "It improves overall productivity by helping citizens and police to cut short the drudgery of large amounts of paperwork.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0013",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Module description stating what the Navigation module provides.",
+      "parts": [],
+      "section": "Navigation",
+      "subtype": null,
+      "text": "The Navigation module of the CCTNS provides role based landing pages which help in navigating through the CCTNS application.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0014",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject 'It' refers to the Navigation module of the CCTNS.",
+      "parts": [],
+      "section": "Navigation",
+      "subtype": null,
+      "text": "It shows information such as cases assigned, alerts, pending tasks etc hence helping police personnel to plan better and execute with greater efficiency.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0015",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Module description stating what the Configuration module does.",
+      "parts": [],
+      "section": "Application Configuration",
+      "subtype": null,
+      "text": "The Configuration module of the CCTNS helps keep the application configured according to the states’ requirements in addition to keeping data elements/rules up to date.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0016",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes data management capabilities enabled by configuration in the Application Configuration module.",
+      "parts": [],
+      "section": "Application Configuration",
+      "subtype": null,
+      "text": "With a proper configuration, information such as act and sections, state specific data, castes, tribes, property information etc. can be created updated and deleted.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0017",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Help Module",
+      "subtype": "US",
+      "text": "The solution should provide detailed context-sensitive help material for all the possible actions and scenarios on all user interfaces in the application.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0002"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0002"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0018",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Help Module",
+      "subtype": "US",
+      "text": "The help should be accessible to the users both in the offline and online mode",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0019",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "should",
+      "note": "Listed under Section 4. NON-FUNCTIONAL REQUIREMENTS (Support Module), but specifies a functional capability.",
+      "parts": [],
+      "section": "Support Module",
+      "subtype": null,
+      "text": "The solution should provide an interface for the user to log any defects or enhancement requests on the application and track thereafter.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0003"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0020",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "should",
+      "note": "Listed under Section 4. NON-FUNCTIONAL REQUIREMENTS (Support Module), but specifies a functional capability.",
+      "parts": [],
+      "section": "Support Module",
+      "subtype": null,
+      "text": "The solution should send alerts (e.g., email, SMS) to the user if the user chooses to whenever any action has been taken on the alert",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0004"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0004"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0021",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "should",
+      "note": "Listed under Section 4. NON-FUNCTIONAL REQUIREMENTS (Support Module), but specifies a functional capability.",
+      "parts": [],
+      "section": "Support Module",
+      "subtype": null,
+      "text": "The solution should enable the user to track the submitted defect or enhancement request.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0005"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0005"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0022",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "should",
+      "note": "Listed under Section 4. NON-FUNCTIONAL REQUIREMENTS (Support Module), but specifies a functional capability.",
+      "parts": [],
+      "section": "Support Module",
+      "subtype": null,
+      "text": "The solution should enable the help-desk user to view the reports on the submitted defects or enhancement requests category-wise, status-wise, and age-wise.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "0000-cctns:R0006"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0006"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0023",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Support Module",
+      "subtype": "US",
+      "text": "The support solution should be accessible to the users both from within the application and also outside the application through a browser interface.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0007"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0024",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "must",
+      "note": "",
+      "parts": [
+        "All the actions (create/read/update/delete) that are taken upon the critical entities (case, suspect, property,…) in the system",
+        "The user initiating and or carrying out the action;",
+        "The date and time of the event.",
+        "Administrative parameters"
+      ],
+      "section": "Audit Module",
+      "subtype": null,
+      "text": "The System must keep an unalterable audit trail capable of automatically capturing and storing information about: • All the actions (create/read/update/delete) that are taken upon the critical entities (case, suspect, property,…) in the system • The user initiating and or carrying out the action; • The date and time of the event. • Administrative parameters",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.96,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "0000-cctns:R0008"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0008"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0025",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "1",
+      "modality": "may",
+      "note": "Defines \"unalterable\" from the previous sentence and states constraints on audit trail data (cannot be modified/deleted by any user; contents must remain unchanged if copied or re-departmented).",
+      "parts": [],
+      "section": "Audit Module",
+      "subtype": "SE",
+      "text": "The word “unalterable” is to mean that the audit trail data cannot be modified in any way or deleted by any user; it may be subject to re-department and copying to removable media if required, so long as its contents remain unchanged.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0008"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0008"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0026",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "must",
+      "note": "",
+      "parts": [
+        "Once the audit trail functionality has been activated, the System must track events without manual intervention",
+        "store in the audit trail information about them."
+      ],
+      "section": "Audit Module",
+      "subtype": null,
+      "text": "Once the audit trail functionality has been activated, the System must track events without manual intervention, and store in the audit trail information about them.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0009"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0009"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0027",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "must",
+      "note": "Audit trail retention period constraint.",
+      "parts": [],
+      "section": "Audit Module",
+      "subtype": "OT",
+      "text": "The System must maintain the audit trail for as long as required, which will be at least for the life of the case to which it refers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0010"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0010"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0028",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "must",
+      "note": "",
+      "parts": [
+        "The System must ensure that audit trail data is available for inspection on request, so that a specific event can be identified and all related data made accessible",
+        "and that this can be achieved by authorised external personnel who have little or no familiarity with the system."
+      ],
+      "section": "Audit Module",
+      "subtype": null,
+      "text": "The System must ensure that audit trail data is available for inspection on request, so that a specific event can be identified and all related data made accessible, and that this can be achieved by authorised external personnel who have little or no familiarity with the system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0011"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0011"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0029",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Audit Module",
+      "subtype": null,
+      "text": "The System must be able to export audit trails for specified cases (without affecting the audit trail stored by the System).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0030",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "6",
+      "modality": "must",
+      "note": "",
+      "parts": [
+        "The System must be able to capture and store violations (i.e. A user’s attempts to access a case to which he is denied access)",
+        "and (where violations can validly be attempted) attempted violations, of access control mechanisms."
+      ],
+      "section": "Audit Module",
+      "subtype": null,
+      "text": "The System must be able to capture and store violations (i.e. A user’s attempts to access a case to which he is denied access), and (where violations can validly be attempted) attempted violations, of access control mechanisms.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0013"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0031",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "7",
+      "modality": "must",
+      "note": "",
+      "parts": [
+        "provide reports for actions on cases organised: By case;",
+        "provide reports for actions on cases organised: By user;",
+        "provide reports for actions on cases organised: In chronological sequence."
+      ],
+      "section": "Audit Module",
+      "subtype": null,
+      "text": "The System must at a minimum be able to provide reports for actions on cases organised: • By case; • By user; • In chronological sequence.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0014"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0014"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0032",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "8",
+      "modality": "should",
+      "note": "",
+      "parts": [
+        "The System should be able to provide reports for actions on cases organised by workstation",
+        "and (where technically appropriate) by network address."
+      ],
+      "section": "Audit Module",
+      "subtype": null,
+      "text": "The System should be able to provide reports for actions on cases organised by workstation and (where technically appropriate) by network address.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0015"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0033",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Access Module",
+      "subtype": null,
+      "text": "The System must allow the user to limit access to cases to specified users or user groups.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0016"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0034",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Access Module",
+      "subtype": null,
+      "text": "The system should provide for role-based control for the functionality within the system.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.82,
+      "literal_status": "alterado",
+      "xml_ids": [
+        "0000-cctns:R0017"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0035",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Access Module",
+      "subtype": null,
+      "text": "The System must allow a user to be a member of more than one group.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0018"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0036",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "must",
+      "note": "",
+      "parts": [
+        "The System must allow only admin-users to set up user profiles",
+        "allocate users to groups."
+      ],
+      "section": "Access Module",
+      "subtype": null,
+      "text": "The System must allow only admin-users to set up user profiles and allocate users to groups.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0019"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0037",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Access Module",
+      "subtype": null,
+      "text": "The System should allow a user to stipulate which other users or groups can access cases.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0020"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0038",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "6",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Access Module",
+      "subtype": null,
+      "text": "The System must allow changes to security attributes for groups or users (such as access rights, security level, privileges, password allocation and management) to be made only by super-user.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0021"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0021"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0039",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "7",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Access Module",
+      "subtype": null,
+      "text": "If a user requests access to, or searches for, a case which he does not have the right to access, the System must provide one of the following responses (selectable at configuration time): • display title and metadata; • display the existence of a case but not its title or other metadata; • do not display any case information or indicate its existence in any way.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0022"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0022"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0040",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "7",
+      "modality": "must",
+      "note": "Elaborates on the third configuration option of requirement 7.",
+      "parts": [],
+      "section": "Access Module",
+      "subtype": null,
+      "text": "Note that the requirement in the third option (i.e. the most stringent) implies that the System must not include such cases in any count of search results; this level of security is normally appropriate for cases dealing with matters such as national security.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0022"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0022"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0041",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "8",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Access Module",
+      "subtype": null,
+      "text": "If a user performs a quick or advanced search, the System must never include in the search result list any record which the user does not have the right to access.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0023"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0023"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0042",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "9",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Access Module",
+      "subtype": null,
+      "text": "If the System allows users to make unauthorised attempts to access cases, it must log these in the audit trail.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0024"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0043",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "10",
+      "modality": "should",
+      "note": "",
+      "parts": [
+        "Any access to cases should also need to be stored in the audit trail to ensure legal admissibility and to assist in data recovery.",
+        "all other activities involving the cases and related documents or data should also need to be stored in the audit trail to ensure legal admissibility and to assist in data recovery."
+      ],
+      "section": "Access Module",
+      "subtype": null,
+      "text": "Any access to cases, and all other activities involving the cases and related documents or data should also need to be stored in the audit trail to ensure legal admissibility and to assist in data recovery.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0025"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0044",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Ease of Use",
+      "subtype": "US",
+      "text": "All error messages produced by the System must be meaningful, so that they can be appropriately acted upon by the users who are likely to see them.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0026"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0026"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0045",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": "1",
+      "modality": "will",
+      "note": "Hedged with \"Ideally\", indicating a desirable quality.",
+      "parts": [
+        "Ideally, each error message will be accompanied by explanatory text",
+        "and an indication of the action(s) which the user can take in response to the error."
+      ],
+      "section": "Ease of Use",
+      "subtype": "US",
+      "text": "Ideally, each error message will be accompanied by explanatory text and an indication of the action(s) which the user can take in response to the error.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0026"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0026"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0046",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Ease of Use",
+      "subtype": "LF",
+      "text": "The System must employ a single set of user interface rules, or a small number of sets to provide a familiar and common look and feel for the application.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0027"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0047",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Ease of Use",
+      "subtype": null,
+      "text": "The System must be able to display several entities (cases, suspects) simultaneously.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0028"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0048",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "must",
+      "note": "Includes the parenthetical example attached to the sentence in the document.",
+      "parts": [],
+      "section": "Ease of Use",
+      "subtype": "US",
+      "text": "The interfaces must be made customizable or user-configurable to the extent possible. (e.g., the displayed columns in the table, move, resize, modify the appearance).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0029"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0049",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "must",
+      "note": "\"Such configurations\" refers to the customizable or user-configurable interface settings from the previous sentence.",
+      "parts": [],
+      "section": "Ease of Use",
+      "subtype": null,
+      "text": "Such configurations must be saved in the user profile.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0050",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "must",
+      "note": "",
+      "parts": [
+        "The System user interface must be suitable for users with special needs",
+        "compatible with specialist software that may be used",
+        "with appropriate interface guidelines"
+      ],
+      "section": "Ease of Use",
+      "subtype": "US",
+      "text": "The System user interface must be suitable for users with special needs; that is, compatible with specialist software that may be used and with appropriate interface guidelines",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0030"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0051",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "6",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Ease of Use",
+      "subtype": "US",
+      "text": "The System must provide End User and Administrator functions which are easy to use and intuitive throughout.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0031"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0031"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0052",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "7",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Ease of Use",
+      "subtype": null,
+      "text": "The System must allow persistent defaults for data entry where desirable.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0032"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0053",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "7",
+      "modality": "should",
+      "note": "\"These defaults\" refers to the persistent defaults for data entry from the previous sentence.",
+      "parts": [
+        "user-definable values;",
+        "values same as previous item;",
+        "values derived from context, e.g. date, file reference, user identifier;"
+      ],
+      "section": "Ease of Use",
+      "subtype": null,
+      "text": "These defaults should include: • user-definable values; • values same as previous item; • values derived from context, e.g. date, file reference, user identifier;",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0032"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0054",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "8",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Ease of Use",
+      "subtype": "US",
+      "text": "Frequently-executed System transactions must be designed so that they can be completed with a small number of interactions (e.g. mouse clicks).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0033"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0055",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "9",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Ease of Use",
+      "subtype": "US",
+      "text": "Where the System employs a graphical user interface, it must allow users to customise it.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0034"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0056",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "9",
+      "modality": "should",
+      "note": "\"Customisation\" refers to customising the graphical user interface from the previous sentence.",
+      "parts": [
+        "menu contents;",
+        "layout of screens;",
+        "use of function keys;",
+        "on-screen colours, fonts and font sizes;"
+      ],
+      "section": "Ease of Use",
+      "subtype": "US",
+      "text": "Customisation should include, but need not be limited to the following changes: • menu contents; • layout of screens; • use of function keys; • on-screen colours, fonts and font sizes;",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0034"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0057",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "The user interfaces should be designed to make them user-intuitive.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0035"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0035"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0058",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "The user interfaces of the system should comply with Standard ISO 9241.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0036"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0036"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0059",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "ICT accessibility: ISO 9241-20 shall be the standard for guidance on ICT accessibility.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0060",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "3",
+      "modality": "none",
+      "note": "Refers to ISO 9241-20 from the previous sentence ('its requirements and recommendations'). Elliptical 'to meet' without modal verb.",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Application user interfaces to meet its requirements and recommendations.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0061",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Software accessibility ISO 9241-171 shall be the standard for guidance on software accessibility.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0062",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "should",
+      "note": "Refers to ISO 9241-171 from the previous sentence ('its requirements and recommendations').",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "User interfaces should meet its requirements and recommendations.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0063",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Content accessibility WCAG 1.0 shall be the standard used for guidance on content accessibility.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0064",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "3",
+      "modality": "none",
+      "note": "Elliptical 'to be available' without modal verb.",
+      "parts": [],
+      "section": "Usability",
+      "subtype": null,
+      "text": "The application logo to be available on all pages as a link to the home page.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0065",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Providing text equivalents for non-text media objects: All non-text media objects, such as graphical images or video, should be provided with alternative equivalent textual descriptions and/or with equivalent text-based functionality.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0038"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0038"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0066",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Making navigation self-descriptive: Navigation should be designed to help users understand where they are, where they have been and where they can go next.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0067",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "6",
+      "modality": "should",
+      "note": "",
+      "parts": [
+        "Each presentation segment (page or window) should provide the user with a clear and sufficient indication of where he or she is in the navigation structure",
+        "Each presentation segment (page or window) should provide the user with a clear and sufficient indication of the current segment position with respect to the overall structure"
+      ],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Showing users where they are: Each presentation segment (page or window) should provide the user with a clear and sufficient indication of where he or she is in the navigation structure and of the current segment position with respect to the overall structure.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0040"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0068",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "7",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Offering alternative access paths: Alternative access paths for navigating to a specific unit of content should be offered to support different navigation strategies.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0041"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0069",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "8",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Minimizing navigation effort: The number of navigation steps needed to reach a certain piece of content should be minimized as long as different mental models, navigation strategies and tasks of the user are taken into account.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0042"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0042"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0070",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "9",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Splash screens should be avoided unless they provide useful content or feedback about the application state to the user.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0043"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0043"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0071",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "9",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": null,
+      "text": "If a splash screen is used, a navigation option to skip it should be offered.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0043"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0043"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0072",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "10",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Avoiding opening unnecessary windows: Additional windows such as new browser windows or pop-up windows should only be opened if this supports the user’s task.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0073",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "11",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Vertical scrolling should be minimized.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0045"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0074",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "11",
+      "modality": "may",
+      "note": "Explanatory suggestion ('This may be done by...') referring to minimizing vertical scrolling in the previous sentence.",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "This may be done by placing important information at the top and providing links to information that is further down the page.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0045"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0075",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "11",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Horizontal scrolling should be avoided wherever possible.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0045"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0076",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "12",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Designing for input device independence: User interfaces should be designed to allow activation of controls by a variety of input devices.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0077",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "13",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Making user interfaces robust: User interfaces should be designed to be as robust as possible in the face of changing technology.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0047"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0047"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0078",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "13",
+      "modality": "none",
+      "note": "Elaboration of 'robust' from the previous sentence ('This encompasses...').",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "This encompasses being able to present content containing newer technologies by older user agents as well as designing content to be usable with future technologies.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.86,
+      "literal_status": "alterado",
+      "xml_ids": [
+        "0000-cctns:R0047"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0047"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0079",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "14",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "PE",
+      "text": "Acceptable opening / download times: Application pages should be designed and implemented so that there are acceptable opening times and download times for the expected range of technical contexts of use (e.g. bandwidth between the application and the user).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0080",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "15",
+      "modality": "should",
+      "note": "",
+      "parts": [
+        "Potential user errors should be minimized",
+        "The effort needed to recover from errors should be minimized"
+      ],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Minimizing user errors:  Potential user errors as well as the effort needed to recover from errors should be minimized.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0049"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0081",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "16",
+      "modality": "should",
+      "note": "",
+      "parts": [
+        "The content of error messages shown on the pages or special error pages should clearly state the reason why the error occurred",
+        "The content of error messages shown on the pages or special error pages should state, if possible, actions the user can take to resolve the error"
+      ],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Providing clear error messages: The content of error messages shown on the pages or special error pages should clearly state the reason why the error occurred and, if possible, actions the user can take to resolve the error.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0050"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0050"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0082",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "16",
+      "modality": "none",
+      "note": "Phrased as a user expectation ('Users expect...') rather than a modal requirement.",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Users expect error messages to be in the same language as the user interface.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0050"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0050"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0083",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "17",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Using appropriate formats, units of measurement or currency:  When designing user interfaces for use by diverse groups, input and output of information elements such as currency, units of measurement, temperatures, date and time, phone numbers, address or postal codes should be designed so that they are usable.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0051"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0084",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "18",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Making text resizable by the user: Text should be able to be resized by the user, using functions provided by the user agent or other appropriate means i.e. see ISO 9241-171.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0052"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0085",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "19",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Text quality: The quality of textual content with respect to spelling and grammar should be sufficient so as not to impede readability.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0053"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0053"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0086",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "20",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Writing style: The reading and understanding of the textual content on the screen should be supported by suitable means, including the use of short sentences, the division of the text into shorter chunks or the presentation of content items in the form of bullet points.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0054"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0087",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "21",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Supporting text skimming: Fast skimming of text should be supported by the provision of clear links, bulleted lists, highlighted keywords, logical headings, and short phrases and sentences.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0055"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0088",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "22",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Readability of text: Text presented on the pages should be readable taking into account the expected display characteristics and spatial arrangement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0056"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0089",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "22",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "ISO 9241-303 shall be consulted for screen text legibility requirements.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0056"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0090",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "23",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Distinguishable within-page links: Within-page links should be clearly distinguishable from other links that lead to a different page.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0091",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "24",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Avoiding link overload:  Text pages containing large proportions of links should be formatted so that the presence of links does not impede the readability of the text.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.88,
+      "literal_status": "alterado",
+      "xml_ids": [
+        "0000-cctns:R0058"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0092",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "25",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Using familiar terminology for navigation links: Navigation links — particularly links representing the main navigation structure — should be labelled with terms that are familiar to the user, based on his/her general knowledge, prior experience in the application domain or experience of using other systems.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0059"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0093",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "26",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Using descriptive link labels: The target or purpose of a link should be directly indicated by its label, avoiding generic labels such as “go” or “click here” except where the purpose of the link is clear from its context on the page or the labels have commonly understood semantics in the particular application domain.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0094",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "27",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Marking links opening new windows: Links that open new browser windows or pop-up windows should be clearly marked.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0061"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0095",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "28",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Distinguishing navigation links from controls: Navigation links should be clearly distinguishable from controls activating some action.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0096",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "29",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": null,
+      "text": "Providing printable document versions: If a document is either too long, dispersed over several pages or in a specific layout that is not suitable for online reading, a printer-friendly version of the document should be provided that prints the content in a form acceptable to the user (e.g. in the expected layout, paper format, or orientation).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0063"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0063"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0097",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "30",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Use of “white space”:  “White space” on a page i.e. space filled only with the background color should be used in such a way that it does not impair the visual skimming of the page.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0098",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "31",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Selecting appropriate page lengths The length of a page should be selected so as to support the primary purpose and use of the page.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0099",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "32",
+      "modality": "should",
+      "note": "",
+      "parts": [
+        "Colour should be used with care, taking into account human capabilities and restrictions in perceiving colour",
+        "Colour should not be used as the only means of conveying information"
+      ],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Using colour: Colour should be used with care, taking into account human capabilities and restrictions in perceiving colour, and not as the only means of conveying information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0100",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "32",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Color should never be the only means of coding.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0101",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "33",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Using frames with care: If frames are used, care should be taken to avoid possible problems, for example, those involving the use of the back button, bookmarking of pages, or scrolling of information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0067"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0067"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0102",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": "33",
+      "modality": "none",
+      "note": "Phrased with 'it is important to' without a modal verb.",
+      "parts": [
+        "When frames are used, title each frame",
+        "When frames are used, describe each frame's purpose and how frames relate to one another"
+      ],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "When frames are used, it is important to title each frame, and to describe its purpose and how frames relate to one another other.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0067"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0067"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0103",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "34",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Providing alternatives to frame-based presentation: If frames are used, an alternative way of presenting relevant information without frames should be provided.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0068"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0104",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "34",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Providing alternative text-only pages: When style sheets and/or frames are turned off it should be possible for the user to read and understand the page; alternatively, the user should be provided with an equivalent alternative text-only page.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0068"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0105",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "35",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "LF",
+      "text": "Consistent page layout: Pages should be designed using consistent layout schemes, supporting the user in finding similar information at the same position on different pages.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0106",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "36",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "LF",
+      "text": "Placing title information consistently: Page titles should be placed in a consistent location on the different pages.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0070"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0107",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "37",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Observing principles of human perception When designing application pages, the general principles of human perception should be taken into account.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0108",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "37",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "The International Standards mentioned below shall be consulted for guidance.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0109",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "37",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "In addition, when designing multimedia information presentations, the design principles and recommendations described in ISO 14915-1 to ISO 14915-3 should be taken into account.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0110",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "38",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": null,
+      "text": "Linking back to the home page or landmark pages: Each page should contain a link leading to the home page of the application or to a landmark page that is easy to recognize for the user.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0072"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0072"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0111",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "39",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": null,
+      "text": "Providing a site map: A separate navigation overview such as a site map should be provided for application showing the structure of the site in an overview form.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0073"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0073"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0112",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "40",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Consistency between navigation components and content: If navigation components (or overviews) are shown in conjunction with associated content, consistency between the navigation component and the content shown should be maintained by indicating in the navigation  component (e.g. highlighting) the topic currently visible in the content area.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.93,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "0000-cctns:R0074"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0113",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "41",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Placing navigation components consistently: Navigation components should be placed consistently on the pages or in the framesets in the pages of the application.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0075"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0075"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0114",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "43",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Taking account of the users’ tasks and information needs: When providing different access paths or navigation structures for different user groups, the tasks and information needs of these user groups should be taken into consideration.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0077"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0077"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0115",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "44",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Making individualization and adaptation evident: It should be made evident to the user when individualization and/or adaptation are used.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0078"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0078"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0116",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "45",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "Making user profiles evident: If predefined user profiles or user-specified profiles are used for individualizing or adapting content, the profile currently used should be made evident.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0079"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0079"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0117",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "45",
+      "modality": "none",
+      "note": "Phrased with 'it is important to' without a modal verb.",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "If profiles are used, it is important to provide users with information about this concept and its implications.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0079"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0079"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0118",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "46",
+      "modality": "should",
+      "note": "",
+      "parts": [
+        "If user-specified profiles are used, users should be able to see that profile on demand",
+        "If user-specified profiles are used, users should be able to modify that profile on demand",
+        "If user-specified profiles are used, users should be able to delete that profile on demand"
+      ],
+      "section": "Usability",
+      "subtype": null,
+      "text": "Allowing users to see and change profiles: If user-specified profiles are used, users should be able to see, modify and delete that profile on demand.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0080"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0080"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0119",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "47",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "Usability",
+      "subtype": "US",
+      "text": "The user interfaces of the system should follow the guidelines specified under www.usability.gov",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0081"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0120",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "must",
+      "note": "Contains document placeholders (<xx:00>, <all weekdays/xxx days per year>).",
+      "parts": [],
+      "section": "System Availability",
+      "subtype": "A",
+      "text": "The System must be available to users: • from <xx:00> to <xx:00>; • on <all weekdays/xxx days per year>.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0082"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0121",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "must",
+      "note": "Contains document placeholders (<xx>, <rolling three month period>). The following sentence in item 2 defines when the System is considered down and is excluded as a definition.",
+      "parts": [],
+      "section": "System Availability",
+      "subtype": "A",
+      "text": "The planned downtime for the System must not exceed <xx> hours per <rolling three month period>.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0122",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "must",
+      "note": "Contains document placeholders (<xx hours/minutes>, <rolling three month period>).",
+      "parts": [],
+      "section": "System Availability",
+      "subtype": "A",
+      "text": "Unplanned downtime for the System must not exceed <xx hours/minutes> per <rolling three month period>.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0084"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0084"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0123",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "must",
+      "note": "Contains document placeholders (<x>, <rolling three month period>).",
+      "parts": [],
+      "section": "System Availability",
+      "subtype": "A",
+      "text": "The number of incidents of unplanned downtime for the System must not exceed <x> per <rolling three month period>.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0085"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0085"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0124",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "must",
+      "note": "Contains document placeholder (<xx>). Could also be classified as FT (fault tolerance / recovery after failure).",
+      "parts": [],
+      "section": "System Availability",
+      "subtype": "A",
+      "text": "In the event of any software or hardware failure, it must be possible to restore the System (with inline synchronization) within no more than <xx> hours.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0086"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0086"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0125",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "Performance and Scalability",
+      "subtype": "PE",
+      "text": "The System must provide adequate response times for commonly performed functions under both standard and peak conditions",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0087"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0087"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0126",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "must",
+      "note": "The two following sentences in item 2 clarify the meaning of performing a search and are excluded as definitions/explanations.",
+      "parts": [
+        "The System must be able to perform a simple search within 5-8 seconds regardless of the storage capacity or number of cases in the system.",
+        "The System must be able to perform a advanced search (multiple search criteria) within 10-15 seconds regardless of the storage capacity or number of cases in the system."
+      ],
+      "section": "Performance and Scalability",
+      "subtype": "PE",
+      "text": "The System must be able to perform a simple search within 5-8 seconds and a advanced search (multiple search criteria) within 10-15 seconds regardless of the storage capacity or number of cases in the system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0127",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "must",
+      "note": "The second sentence in item 3 states the rationale for this requirement and is excluded.",
+      "parts": [],
+      "section": "Performance and Scalability",
+      "subtype": "PE",
+      "text": "The System must be able to retrieve and display within 5-8 seconds the case which has been accessed within the previous 2 months, regardless of storage capacity or number of cases in the system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0128",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "must",
+      "note": "The second sentence in item 4 states the rationale for this requirement and is excluded.",
+      "parts": [],
+      "section": "Performance and Scalability",
+      "subtype": "PE",
+      "text": "The System must be able to retrieve and display within 20 seconds the case which has not been accessed within the previous 2 months, regardless of storage capacity or number of cases in the system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0129",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "must",
+      "note": "Verbatim text omits 'must' before 'be scaleable'.",
+      "parts": [
+        "The System be scaleable",
+        "The System must not have any features which would preclude use in small or large police stations, with varying numbers of cases handled."
+      ],
+      "section": "Performance and Scalability",
+      "subtype": "SC",
+      "text": "The System be scaleable and must not have any features which would preclude use in small or large police stations, with varying numbers of cases handled.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0091"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0091"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0130",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "High-level guiding principle / design goal from the Introduction section rather than a concrete functional requirement.",
+      "parts": [],
+      "section": "1. INTRODUCTION",
+      "subtype": null,
+      "text": "The key guiding principle behind the functional design of CCTNS V1.0 is to focus on the critical functionality that provides value to the police personnel at the cutting edge which in turn can improve the outcomes in the areas of “Investigation of Crime” and “Detection of Criminals”.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0131",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "High-level overview statement describing the target users and focus of CCTNS V1.0 functionality.",
+      "parts": [],
+      "section": "2. FUNCTIONAL OVERVIEW",
+      "subtype": null,
+      "text": "CCTNS V1.0 functionality is designed to focus on delivering value to IOs, records room staff and citizens within the broad crime investigation area.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0132",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "1)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "US",
+      "text": "The system should support multilingual interface",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0094"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0094"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0133",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "FT",
+      "text": "The system should be designed in manner that operational data is not lost in case of any failure of equipment or communication network.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0095"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0095"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0134",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "A",
+      "text": "The system should work even in an offline mode with the critical functionality",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0096"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0096"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0135",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "PE",
+      "text": "The system should be designed to have satisfactory performance even in Police Stations connected on low-bandwidth",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0097"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0136",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "5)",
+      "modality": "should",
+      "note": "Architectural and maintainability requirement.",
+      "parts": [
+        "The system should be implemented using Service Oriented Architecture (SOA)",
+        "have a modular design"
+      ],
+      "section": "System Functionality",
+      "subtype": "MN",
+      "text": "The system should be implemented using Service Oriented Architecture (SOA) and have a modular design",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0098"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0098"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0137",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "6)",
+      "modality": "should",
+      "note": "Standards constraint.",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "OT",
+      "text": "The system should be developed on Open Standards",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0099"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0138",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "7)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "SE",
+      "text": "The system should be built on a common User Access and Authentication Service to ensure Single-Sign on for the end-user",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0100"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0139",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "8)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "MN",
+      "text": "The system should be developed for a centralized deployment and maintenance",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0101"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0101"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0140",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "9)",
+      "modality": "should",
+      "note": "Deployment architecture constraint.",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "OT",
+      "text": "The system should be developed to be deployed in a 3-tier datacenter architecture",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0102"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0102"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0141",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "10)",
+      "modality": "should",
+      "note": "Architectural and maintainability requirement.",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "MN",
+      "text": "The system should be designed to have a n-tier architecture with the presentation logic separated from the business logic that is again separated from the data-access logic",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0103"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0142",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "11)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "PO",
+      "text": "The system should be extensible to provide access to the interfaces through PDA’s and mobile data terminals",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0104"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0104"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0143",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "12)",
+      "modality": "should",
+      "note": "Standards and data format constraint.",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "OT",
+      "text": "The system should adopt standardized formats and common metadata elements",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0105"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0105"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0144",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "13)",
+      "modality": "should",
+      "note": "First clause uses 'should' and second clause uses 'must'.",
+      "parts": [
+        "The system should be designed for access through browser-based systems",
+        "must impose minimal requirements on the client device"
+      ],
+      "section": "System Functionality",
+      "subtype": "PO",
+      "text": "The system should be designed for access through browser-based systems and must impose minimal requirements on the client device",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0106"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0106"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0145",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "14)",
+      "modality": "must",
+      "note": "Remote access communication interface constraint.",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "OT",
+      "text": "The system must support multiple types of communication services for remote access",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0107"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0107"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0146",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "15)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": null,
+      "text": "The system should have capability to support public access to a subset of data and functionality",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0108"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0108"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0147",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "16)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "SE",
+      "text": "The system should support multi-tier authentication where required",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0109"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0148",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "17)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "SE",
+      "text": "The system should support SSL encrypted connections",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0110"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0110"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0149",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "18)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "SE",
+      "text": "The system should support secure virtual private network connections",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0111"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0111"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0150",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "19)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "SE",
+      "text": "The system should use HTTPS as the communication protocol, i.e., HTTP over an encrypted secure socket layer (SSL)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0112"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0151",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "20)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "PO",
+      "text": "The system should run on multiple browsers",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0113"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0152",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "21)",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "System Functionality",
+      "subtype": "SE",
+      "text": "The system should support selective encryption of the stored data",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0114"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0153",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "22)",
+      "modality": "should",
+      "note": "",
+      "parts": [
+        "The system should ensure secure transmission of data over the network",
+        "utilize SSL and 2-way digital signatures"
+      ],
+      "section": "System Functionality",
+      "subtype": "SE",
+      "text": "The system should ensure secure transmission of data over the network and utilize SSL and 2-way digital signatures",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0115"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0154",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "23)",
+      "modality": "should",
+      "note": "",
+      "parts": [
+        "a) Prevent cross-site scripting",
+        "b) Validate the incoming data / user request",
+        "c) Encode the incoming data / user request",
+        "d) Prevent SQL Injection",
+        "e) Utilize parameterized queries",
+        "f) Sanitize the user-inputs",
+        "g) Validate the data both at the client and server",
+        "h) Do not allow hard delete and perform only soft tagging the row for deletion"
+      ],
+      "section": "System Functionality",
+      "subtype": "SE",
+      "text": "The system should ensure high standards of security and access control through: a) Prevent cross-site scripting b) Validate the incoming data / user request c) Encode the incoming data / user request d) Prevent SQL Injection e) Utilize parameterized queries f) Sanitize the user-inputs g) Validate the data both at the client and server h) Do not allow hard delete and perform only soft tagging the row for deletion",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0116"
+      ],
+      "gabarito_ids": [
+        "0000-cctns:R0116"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0155",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "24)",
+      "modality": "should",
+      "note": "Addresses both scalability (SC) and performance (PE).",
+      "parts": [
+        "a) Use of cache for storing frequent data",
+        "b) Use of AJAX based technology to improve user experience. Aggressive page loading to be considered based on the screen and estimate usage pattern",
+        "c) Leverage Asynchronous HTTP socket capabilities of web server for scalability and performance",
+        "d) Host all the static content (documents, images) on the web server",
+        "e) The search results should be fetched from the database in batches of 10 or 20 maximum as configured within the application",
+        "f) Display of records on the screen in batches/paged manner",
+        "g) The search should fetch only the fields that need to be displayed to the user. Only when the user clicks on a particular record to view its further details should a query be fired to fetch the additional details for this particular record only",
+        "h) A hierarchical cache should be configured and used for caching of results of most frequently used searches",
+        "i) Database Indexes should be applied on the key columns used for searching"
+      ],
+      "section": "System Functionality",
+      "subtype": "SC",
+      "text": "The system should ensure high scalability and performance through: a) Use of cache for storing frequent data b) Use of AJAX based technology to improve user experience. Aggressive page loading to be considered based on the screen and estimate usage pattern c) Leverage Asynchronous HTTP socket capabilities of web server for scalability and performance d) Host all the static content (documents, images) on the web server e) The search results should be fetched from the database in batches of 10 or 20 maximum as configured within the application f) Display of records on the screen in batches/paged manner g) The search should fetch only the fields that need to be displayed to the user. Only when the user clicks on a particular record to view its further details should a query be fired to fetch the additional details for this particular record only h) A hierarchical cache should be configured and used for caching of results of most frequently used searches i) Database Indexes should be applied on the key columns used for searching",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.98,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "0000-cctns:R0117"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0156",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Overview statement describing the proposed functional architecture's centralized deployment, ease of maintenance, and use of open standards and web technologies.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "MN",
+      "text": "The proposed functional architecture is modeled around centralized deployment to facilitate ease of maintenance and leverage advancement in open standards and web technologies.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0157",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Architectural description of the system's component structure and SOA basis.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "OT",
+      "text": "The functional architecture is composed of 4 major components based on SOA principles.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0158",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Deployment capability statement for core services, support layer, and security and access control components.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "OT",
+      "text": "The core services, support layer and security and access control components can be deployed as standard components with necessary configuration changes.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0159",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes capabilities of the customization layer module.",
+      "parts": [
+        "The customization layer can override and add to the core services based on the specific state requirements",
+        "can be plugged with the core services"
+      ],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": null,
+      "text": "The customization layer can override and add to the core services based on the specific state requirements and can be plugged with the core services.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0160",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "State-level deployment and configuration/customization requirement.",
+      "parts": [
+        "The deployment of the application will be at state level",
+        "will be configured and customized as per the state specific extensions"
+      ],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "OT",
+      "text": "The deployment of the application will be at state level and will be configured and customized as per the state specific extensions.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "0000-cctns:R0092"
+      ]
+    },
+    {
+      "id": "0000-cctns:E0161",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "23)",
+      "modality": "should",
+      "note": "Lead-in statement for sub-items 23) a) through 23) h).",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "SE",
+      "text": "The system should ensure high standards of security and access control through:",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0162",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "23) a)",
+      "modality": "none",
+      "note": "Sub-item of 23): 'The system should ensure high standards of security and access control through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "SE",
+      "text": "Prevent cross-site scripting",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0163",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "23) b)",
+      "modality": "none",
+      "note": "Sub-item of 23): 'The system should ensure high standards of security and access control through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "SE",
+      "text": "Validate the incoming data / user request",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0164",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "23) c)",
+      "modality": "none",
+      "note": "Sub-item of 23): 'The system should ensure high standards of security and access control through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "SE",
+      "text": "Encode the incoming data / user request",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0165",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "23) d)",
+      "modality": "none",
+      "note": "Sub-item of 23): 'The system should ensure high standards of security and access control through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "SE",
+      "text": "Prevent SQL Injection",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0166",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "23) e)",
+      "modality": "none",
+      "note": "Sub-item of 23): 'The system should ensure high standards of security and access control through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "SE",
+      "text": "Utilize parameterized queries",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0167",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "23) f)",
+      "modality": "none",
+      "note": "Sub-item of 23): 'The system should ensure high standards of security and access control through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "SE",
+      "text": "Sanitize the user-inputs",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0168",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "23) g)",
+      "modality": "none",
+      "note": "Sub-item of 23): 'The system should ensure high standards of security and access control through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "SE",
+      "text": "Validate the data both at the client and server",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0169",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "23) h)",
+      "modality": "none",
+      "note": "Sub-item of 23): 'The system should ensure high standards of security and access control through:'.",
+      "parts": [
+        "Do not allow hard delete",
+        "perform only soft tagging the row for deletion"
+      ],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "SE",
+      "text": "Do not allow hard delete and perform only soft tagging the row for deletion",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0170",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": "24)",
+      "modality": "should",
+      "note": "Lead-in statement for sub-items 24) a) through 24) i). Covers both scalability and performance.",
+      "parts": [
+        "The system should ensure high scalability",
+        "performance"
+      ],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "SC",
+      "text": "The system should ensure high scalability and performance through:",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0171",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "24) a)",
+      "modality": "none",
+      "note": "Sub-item of 24): 'The system should ensure high scalability and performance through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "PE",
+      "text": "Use of cache for storing frequent data",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0172",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "24) b)",
+      "modality": "none",
+      "note": "First sentence of sub-item 24) b) under 24): 'The system should ensure high scalability and performance through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "US",
+      "text": "Use of AJAX based technology to improve user experience.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0173",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "24) b)",
+      "modality": "none",
+      "note": "Second sentence of sub-item 24) b) under 24); phrased as 'to be considered'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "PE",
+      "text": "Aggressive page loading to be considered based on the screen and estimate usage pattern",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0174",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "24) c)",
+      "modality": "none",
+      "note": "Sub-item of 24): 'The system should ensure high scalability and performance through:'.",
+      "parts": [
+        "Leverage Asynchronous HTTP socket capabilities of web server for scalability",
+        "performance"
+      ],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "SC",
+      "text": "Leverage Asynchronous HTTP socket capabilities of web server for scalability and performance",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0175",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "24) d)",
+      "modality": "none",
+      "note": "Sub-item of 24): 'The system should ensure high scalability and performance through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "PE",
+      "text": "Host all the static content (documents, images) on the web server",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0176",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "24) e)",
+      "modality": "should",
+      "note": "Sub-item of 24): 'The system should ensure high scalability and performance through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": null,
+      "text": "The search results should be fetched from the database in batches of 10 or 20 maximum as configured within the application",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0177",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "24) f)",
+      "modality": "none",
+      "note": "Sub-item of 24): 'The system should ensure high scalability and performance through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": null,
+      "text": "Display of records on the screen in batches/paged manner",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0178",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "24) g)",
+      "modality": "should",
+      "note": "First sentence of sub-item 24) g) under 24): 'The system should ensure high scalability and performance through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": null,
+      "text": "The search should fetch only the fields that need to be displayed to the user.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0179",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "24) g)",
+      "modality": "should",
+      "note": "Second sentence of sub-item 24) g) under 24): 'The system should ensure high scalability and performance through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": null,
+      "text": "Only when the user clicks on a particular record to view its further details should a query be fired to fetch the additional details for this particular record only",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "0000-cctns:E0180",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "24) h)",
+      "modality": "should",
+      "note": "Sub-item of 24): 'The system should ensure high scalability and performance through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "PE",
+      "text": "A hierarchical cache should be configured and used for caching of results of most frequently used searches",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.77,
+      "literal_status": "alterado"
+    },
+    {
+      "id": "0000-cctns:E0181",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "24) i)",
+      "modality": "should",
+      "note": "Sub-item of 24): 'The system should ensure high scalability and performance through:'.",
+      "parts": [],
+      "section": "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+      "subtype": "PE",
+      "text": "Database Indexes should be applied on the key columns used for searching",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    }
+  ],
+  "open_items": [
+    {
+      "note": "Unresolved time and day placeholders <xx:00> and <all weekdays/xxx days per year>",
+      "section": "System Availability",
+      "text": "The System must be available to users: • from <xx:00> to <xx:00>; • on <all weekdays/xxx days per year>."
+    },
+    {
+      "note": "Unresolved duration and period placeholders <xx> and <rolling three month period>",
+      "section": "System Availability",
+      "text": "The planned downtime for the System must not exceed <xx> hours per <rolling three month period>."
+    },
+    {
+      "note": "Unresolved duration and period placeholders <xx hours/minutes> and <rolling three month period>",
+      "section": "System Availability",
+      "text": "Unplanned downtime for the System must not exceed <xx hours/minutes> per <rolling three month period>."
+    },
+    {
+      "note": "Unresolved count and period placeholders <x> and <rolling three month period>",
+      "section": "System Availability",
+      "text": "The number of incidents of unplanned downtime for the System must not exceed <x> per <rolling three month period>."
+    },
+    {
+      "note": "Unresolved recovery time placeholder <xx>",
+      "section": "System Availability",
+      "text": "In the event of any software or hardware failure, it must be possible to restore the System (with inline synchronization) within no more than <xx> hours."
+    }
+  ],
+  "validation": {
+    "problems": [
+      "duplicado de 0000-cctns:E0132: \"The system should support multilingual interface\"",
+      "duplicado de 0000-cctns:E0133: \"The system should be designed in manner that operational data is not lost in cas\"",
+      "duplicado de 0000-cctns:E0134: \"The system should work even in an offline mode with the critical functionality\"",
+      "duplicado de 0000-cctns:E0135: \"The system should be designed to have satisfactory performance even in Police St\"",
+      "duplicado de 0000-cctns:E0136: \"The system should be implemented using Service Oriented Architecture (SOA) and h\"",
+      "duplicado de 0000-cctns:E0137: \"The system should be developed on Open Standards\"",
+      "duplicado de 0000-cctns:E0138: \"The system should be built on a common User Access and Authentication Service to\"",
+      "duplicado de 0000-cctns:E0139: \"The system should be developed for a centralized deployment and maintenance\"",
+      "duplicado de 0000-cctns:E0140: \"The system should be developed to be deployed in a 3-tier datacenter architectur\"",
+      "duplicado de 0000-cctns:E0141: \"The system should be designed to have a n-tier architecture with the presentatio\"",
+      "duplicado de 0000-cctns:E0142: \"The system should be extensible to provide access to the interfaces through PDA’\"",
+      "duplicado de 0000-cctns:E0143: \"The system should adopt standardized formats and common metadata elements\"",
+      "duplicado de 0000-cctns:E0144: \"The system should be designed for access through browser-based systems and must \"",
+      "duplicado de 0000-cctns:E0145: \"The system must support multiple types of communication services for remote acce\"",
+      "duplicado de 0000-cctns:E0146: \"The system should have capability to support public access to a subset of data a\"",
+      "duplicado de 0000-cctns:E0147: \"The system should support multi-tier authentication where required\"",
+      "duplicado de 0000-cctns:E0148: \"The system should support SSL encrypted connections\"",
+      "duplicado de 0000-cctns:E0149: \"The system should support secure virtual private network connections\"",
+      "duplicado de 0000-cctns:E0150: \"The system should use HTTPS as the communication protocol, i.e., HTTP over an en\"",
+      "duplicado de 0000-cctns:E0151: \"The system should run on multiple browsers\"",
+      "duplicado de 0000-cctns:E0152: \"The system should support selective encryption of the stored data\"",
+      "duplicado de 0000-cctns:E0153: \"The system should ensure secure transmission of data over the network and utiliz\"",
+      "0000-cctns:E0034: texto alterado em relação ao PDF (82% das sequências encontradas): \"The system should provide for role-based control for the functionality within th\"",
+      "0000-cctns:E0078: texto alterado em relação ao PDF (86% das sequências encontradas): \"This encompasses being able to present content containing newer technologies by \"",
+      "0000-cctns:E0091: texto alterado em relação ao PDF (88% das sequências encontradas): \"Avoiding link overload:  Text pages containing large proportions of links should\"",
+      "0000-cctns:E0180: texto alterado em relação ao PDF (77% das sequências encontradas): \"A hierarchical cache should be configured and used for caching of results of mos\""
+    ],
+    "coverage": {
+      "declared": {
+        "sections": [
+          "1. INTRODUCTION",
+          "2. FUNCTIONAL OVERVIEW",
+          " Registration",
+          " Investigation",
+          " Prosecution",
+          " Search",
+          " Citizen Interface",
+          " Navigation",
+          " Application Configuration",
+          " Help Module",
+          " Support Module",
+          " Audit Module",
+          " Access Module",
+          " Ease of Use",
+          " Usability",
+          " System Availability",
+          " Performance and Scalability",
+          "5. FUNCTIONAL ARCHITECTURE RECOMMENDATIONS",
+          " System Functionality"
+        ],
+        "last_section": ""
+      },
+      "secoes_declaradas_sem_requisitos": [
+        " Registration",
+        " Investigation",
+        " Prosecution",
+        " Search",
+        " Citizen Interface",
+        " Navigation",
+        " Application Configuration",
+        " Help Module",
+        " Support Module",
+        " Audit Module",
+        " Access Module",
+        " Ease of Use",
+        " Usability",
+        " System Availability",
+        " Performance and Scalability",
+        " System Functionality"
+      ],
+      "secoes_do_xml_sem_requisitos": {}
+    },
+    "lista_xml": {
+      "n_referencia": 117,
+      "encontrados": 97,
+      "encontrados_inteiros": 84,
+      "encontrados_divididos": 13,
+      "recall": 0.829,
+      "faltando": [
+        {
+          "id": "0000-cctns:R0012",
+          "text": "The System must be able to export audit trails for specified cases (without affecting the audit trail stored by the System). This functionality can be used by external auditors who wish to examine or analyse system activity.",
+          "class": "NFR",
+          "best_score": 0.76
+        },
+        {
+          "id": "0000-cctns:R0037",
+          "text": "ICT accessibility: ISO 9241-20 shall be the standard for guidance on ICT accessibility. Application user interfaces to meet its requirements and recommendations. Software accessibility ISO 9241-171 shall be the standard for guidance on software accessibility. User interfaces should meet its requirements and recommendations. Content accessibility WCAG 1.0 shall be the standard used for guidance on content accessibility. The application logo to be available on all pages as a link to the home page.",
+          "class": "NFR",
+          "best_score": 0.45
+        },
+        {
+          "id": "0000-cctns:R0039",
+          "text": "Making navigation self-descriptive: Navigation should be designed to help users understand where they are, where they have been and where they can go next. General guidance on achieving self-descriptiveness is given in ISO 9241-110.",
+          "class": "NFR",
+          "best_score": 0.71
+        },
+        {
+          "id": "0000-cctns:R0044",
+          "text": "Avoiding opening unnecessary windows: Additional windows such as new browser windows or pop-up windows should only be opened if this supports the user's task. Opening new windows can distract, confuse or impede users for a variety of reasons. They can superimpose the primary window, hiding relevant information. They could make it cognitively more difficult to understand the navigation structure with negative effects on both usability and accessibility. They also require additional user actions for closing unwanted windows.",
+          "class": "NFR",
+          "best_score": 0.37
+        },
+        {
+          "id": "0000-cctns:R0046",
+          "text": "Designing for input device independence: User interfaces should be designed to allow activation of controls by a variety of input devices. The ability to choose between different input devices for activating controls such as links, fields and buttons is important both for users who prefer a certain input mode, mobile users and users with disabilities. In general, device independence can be achieved if the functionality is operable via a keyboard.",
+          "class": "NFR",
+          "best_score": 0.43
+        },
+        {
+          "id": "0000-cctns:R0048",
+          "text": "Acceptable opening / download times: Application pages should be designed and implemented so that there are acceptable opening times and download times for the expected range of technical contexts of use (e.g. bandwidth between the application and the user). This is particularly important for frequently accessed pages or pages that are important for user navigation and exploration, such as the home page.",
+          "class": "NFR",
+          "best_score": 0.68
+        },
+        {
+          "id": "0000-cctns:R0057",
+          "text": "Distinguishable within-page links: Within-page links should be clearly distinguishable from other links that lead to a different page. EX. Within-page links are shown with dashed rather than solid underlines",
+          "class": "NFR",
+          "best_score": 0.61
+        },
+        {
+          "id": "0000-cctns:R0060",
+          "text": "Using descriptive link labels: The target or purpose of a link should be directly indicated by its label, avoiding generic labels such as \"go\" or \"click here\" except where the purpose of the link is clear from its context on the page or the labels have commonly understood semantics in the particular application domain. Using appropriate terminology specific to the user's tasks and information needs is important for making the content easy to understand.",
+          "class": "NFR",
+          "best_score": 0.79
+        },
+        {
+          "id": "0000-cctns:R0062",
+          "text": "Distinguishing navigation links from controls: Navigation links should be clearly distinguishable from controls activating some action. Typical action types in user interfaces include manipulating application data, performing searches, communication actions, such as opening a new e-mail window or starting a chat function, and presentation-related actions, such as sorting a list of search results.",
+          "class": "NFR",
+          "best_score": 0.36
+        },
+        {
+          "id": "0000-cctns:R0064",
+          "text": "Use of \"white space\": \"White space\" on a page i.e. space filled only with the background color should be used in such a way that it does not impair the visual skimming of the page. While white space is an important means of visually organizing the different content elements on a page, if the distance between the blocks of information displayed becomes too large, rapid skimming of the page can be impeded.",
+          "class": "NFR",
+          "best_score": 0.64
+        },
+        {
+          "id": "0000-cctns:R0065",
+          "text": "Selecting appropriate page lengths The length of a page should be selected so as to support the primary purpose and use of the page. Short pages are generally more appropriate for homepages, navigation pages, or overview pages that need to be read quickly. Longer pages can be more appropriate when users want to read the content without interruptions or when the page needs to match a paper counterpart.",
+          "class": "NFR",
+          "best_score": 0.56
+        },
+        {
+          "id": "0000-cctns:R0066",
+          "text": "Using colour: Colour should be used with care, taking into account human capabilities and restrictions in perceiving colour, and not as the only means of conveying information. Color should never be the only means of coding. Some users may have difficulties in perceiving certain colors or color combinations (color-blindness).",
+          "class": "NFR",
+          "best_score": 0.76
+        },
+        {
+          "id": "0000-cctns:R0069",
+          "text": "Consistent page layout: Pages should be designed using consistent layout schemes, supporting the user in finding similar information at the same position on different pages. Overall layout schemes apply to all pages and are preferable when all pages have a similar structure. Frequently, however, different pages have different purposes and types of content. In such cases, pages can usually be grouped in different categories, using one layout scheme for each category consistently.",
+          "class": "NFR",
+          "best_score": 0.56
+        },
+        {
+          "id": "0000-cctns:R0071",
+          "text": "Observing principles of human perception When designing application pages, the general principles of human perception should be taken into account. The International Standards mentioned below shall be consulted for guidance. Practical guidelines for presenting information to the user are to be found in ISO 9241-12. Guidance on selecting and using different forms of interaction techniques is to be found in ISO 9241-14 to ISO 9241-17. ISO 9241-14 gives guidance about menus, ISO 9241-15 about command dialogues, ISO 9241-16 about direct manipulation and ISO 9241-17 about forms. In addition, when designing multimedia information presentations, the design principles and recommendations described in ISO 14915-1 to ISO 14915-3 should be taken into account. Appropriate content presentation also plays a key role in accessibility.",
+          "class": "NFR",
+          "best_score": 0.31
+        },
+        {
+          "id": "0000-cctns:R0076",
+          "text": "Individualization and user adaptation : Adapting the content and the navigation of a user interface to individual users or user groups can be a useful mechanism for providing information that is of interest to the users and for making access to relevant information more efficient. User adaptation can also be important for making the user interface more accessible. Different approaches can be used for achieving these goals, like providing users with means for customizing the user interface to their personal needs i.e. individualization designing content and navigation differently for varying user groups or roles i.e. such as employees of different levels, citizens etc, monitoring the user's behaviour and adapting to the user's goals that are inferred from the behaviour observed, recommending information that is potentially more relevant or interesting to the specific user, based on the behaviour of all users or a user group.",
+          "class": "NFR",
+          "best_score": 0.26
+        },
+        {
+          "id": "0000-cctns:R0083",
+          "text": "The planned downtime for the System must not exceed <xx> hours per <rolling three month period>. The System is considered to be down if any user is unable to perform any normal System function and if this failure is attributed to any component of the System other than the workstation.",
+          "class": "NFR",
+          "best_score": 0.47
+        },
+        {
+          "id": "0000-cctns:R0088",
+          "text": "The System must be able to perform a simple search within 5-8 seconds and a advanced search (multiple search criteria) within 10-15 seconds regardless of the storage capacity or number of cases in the system. In this context, performing a search means returning a result list. It does not include retrieving the records themselves.",
+          "class": "NFR",
+          "best_score": 0.67
+        },
+        {
+          "id": "0000-cctns:R0089",
+          "text": "The System must be able to retrieve and display within 5-8 seconds the case which has been accessed within the previous 2 months, regardless of storage capacity or number of cases in the system. This requirement is intended to allow for rapid retrieval of frequently-used cases, on the understanding that frequency of use is typically correlated with recent use.",
+          "class": "NFR",
+          "best_score": 0.6
+        },
+        {
+          "id": "0000-cctns:R0090",
+          "text": "The System must be able to retrieve and display within 20 seconds the case which has not been accessed within the previous 2 months, regardless of storage capacity or number of cases in the system. This requirement is intended to allow for cases where cases used infrequently are stored on slower media than more active records.",
+          "class": "NFR",
+          "best_score": 0.62
+        },
+        {
+          "id": "0000-cctns:R0093",
+          "text": "The systems should be designed with the following broad guidelines:",
+          "class": "FR",
+          "best_score": 0.56
+        }
+      ],
+      "so_na_extracao": [
+        {
+          "id": "0000-cctns:E0002",
+          "text": "The Registration module acts as an interface between the police and citizens and it eases the approach, interaction and information exchange between police and complainants."
+        },
+        {
+          "id": "0000-cctns:E0003",
+          "text": "The Investigation module of the CCTNS facilitates the investigation process and introduces operational efficiencies by automating most of the tasks that take place after initial entries are made during Registration."
+        },
+        {
+          "id": "0000-cctns:E0004",
+          "text": "The Prosecution module of the CCTNS aids this interfacing by providing a platform to record entries of the court interactions."
+        },
+        {
+          "id": "0000-cctns:E0005",
+          "text": "The Search module of the CCTNS gives police personnel the ability to execute a basic or advanced search on cases."
+        },
+        {
+          "id": "0000-cctns:E0006",
+          "text": "Using the search functionality, police personnel can search for a particular person, type of crime, modus operandi, property etc."
+        },
+        {
+          "id": "0000-cctns:E0007",
+          "text": "It also gives the user the ability to customize the results view by criminal/accused or by cases."
+        },
+        {
+          "id": "0000-cctns:E0008",
+          "text": "It makes reporting easy for police by enabling them to execute different types of queries such as monthly reporting, RTI related etc."
+        },
+        {
+          "id": "0000-cctns:E0009",
+          "text": "The Citizen Interface module of the CCTNS acts as a conduit for the information exchange between citizens and police units/personnel."
+        },
+        {
+          "id": "0000-cctns:E0010",
+          "text": "Citizens can use it as a tool to get information or acknowledgements from police."
+        },
+        {
+          "id": "0000-cctns:E0011",
+          "text": "The police in turn can use it to respond to citizens with very little turnaround time."
+        },
+        {
+          "id": "0000-cctns:E0012",
+          "text": "It improves overall productivity by helping citizens and police to cut short the drudgery of large amounts of paperwork."
+        },
+        {
+          "id": "0000-cctns:E0013",
+          "text": "The Navigation module of the CCTNS provides role based landing pages which help in navigating through the CCTNS application."
+        },
+        {
+          "id": "0000-cctns:E0014",
+          "text": "It shows information such as cases assigned, alerts, pending tasks etc hence helping police personnel to plan better and execute with greater efficiency."
+        },
+        {
+          "id": "0000-cctns:E0015",
+          "text": "The Configuration module of the CCTNS helps keep the application configured according to the states’ requirements in addition to keeping data elements/rules up to date."
+        },
+        {
+          "id": "0000-cctns:E0016",
+          "text": "With a proper configuration, information such as act and sections, state specific data, castes, tribes, property information etc. can be created updated and deleted."
+        },
+        {
+          "id": "0000-cctns:E0018",
+          "text": "The help should be accessible to the users both in the offline and online mode"
+        },
+        {
+          "id": "0000-cctns:E0029",
+          "text": "The System must be able to export audit trails for specified cases (without affecting the audit trail stored by the System)."
+        },
+        {
+          "id": "0000-cctns:E0049",
+          "text": "Such configurations must be saved in the user profile."
+        },
+        {
+          "id": "0000-cctns:E0059",
+          "text": "ICT accessibility: ISO 9241-20 shall be the standard for guidance on ICT accessibility."
+        },
+        {
+          "id": "0000-cctns:E0060",
+          "text": "Application user interfaces to meet its requirements and recommendations."
+        },
+        {
+          "id": "0000-cctns:E0061",
+          "text": "Software accessibility ISO 9241-171 shall be the standard for guidance on software accessibility."
+        },
+        {
+          "id": "0000-cctns:E0062",
+          "text": "User interfaces should meet its requirements and recommendations."
+        },
+        {
+          "id": "0000-cctns:E0063",
+          "text": "Content accessibility WCAG 1.0 shall be the standard used for guidance on content accessibility."
+        },
+        {
+          "id": "0000-cctns:E0064",
+          "text": "The application logo to be available on all pages as a link to the home page."
+        },
+        {
+          "id": "0000-cctns:E0066",
+          "text": "Making navigation self-descriptive: Navigation should be designed to help users understand where they are, where they have been and where they can go next."
+        },
+        {
+          "id": "0000-cctns:E0072",
+          "text": "Avoiding opening unnecessary windows: Additional windows such as new browser windows or pop-up windows should only be opened if this supports the user’s task."
+        },
+        {
+          "id": "0000-cctns:E0076",
+          "text": "Designing for input device independence: User interfaces should be designed to allow activation of controls by a variety of input devices."
+        },
+        {
+          "id": "0000-cctns:E0079",
+          "text": "Acceptable opening / download times: Application pages should be designed and implemented so that there are acceptable opening times and download times for the expected range of technical contexts of use (e.g. bandwidth between the application and the user)."
+        },
+        {
+          "id": "0000-cctns:E0090",
+          "text": "Distinguishable within-page links: Within-page links should be clearly distinguishable from other links that lead to a different page."
+        },
+        {
+          "id": "0000-cctns:E0093",
+          "text": "Using descriptive link labels: The target or purpose of a link should be directly indicated by its label, avoiding generic labels such as “go” or “click here” except where the purpose of the link is clear from its context on the page or the labels have commonly understood semantics in the particular application domain."
+        },
+        {
+          "id": "0000-cctns:E0095",
+          "text": "Distinguishing navigation links from controls: Navigation links should be clearly distinguishable from controls activating some action."
+        },
+        {
+          "id": "0000-cctns:E0097",
+          "text": "Use of “white space”:  “White space” on a page i.e. space filled only with the background color should be used in such a way that it does not impair the visual skimming of the page."
+        },
+        {
+          "id": "0000-cctns:E0098",
+          "text": "Selecting appropriate page lengths The length of a page should be selected so as to support the primary purpose and use of the page."
+        },
+        {
+          "id": "0000-cctns:E0099",
+          "text": "Using colour: Colour should be used with care, taking into account human capabilities and restrictions in perceiving colour, and not as the only means of conveying information."
+        },
+        {
+          "id": "0000-cctns:E0100",
+          "text": "Color should never be the only means of coding."
+        },
+        {
+          "id": "0000-cctns:E0105",
+          "text": "Consistent page layout: Pages should be designed using consistent layout schemes, supporting the user in finding similar information at the same position on different pages."
+        },
+        {
+          "id": "0000-cctns:E0107",
+          "text": "Observing principles of human perception When designing application pages, the general principles of human perception should be taken into account."
+        },
+        {
+          "id": "0000-cctns:E0108",
+          "text": "The International Standards mentioned below shall be consulted for guidance."
+        },
+        {
+          "id": "0000-cctns:E0109",
+          "text": "In addition, when designing multimedia information presentations, the design principles and recommendations described in ISO 14915-1 to ISO 14915-3 should be taken into account."
+        },
+        {
+          "id": "0000-cctns:E0121",
+          "text": "The planned downtime for the System must not exceed <xx> hours per <rolling three month period>."
+        },
+        {
+          "id": "0000-cctns:E0126",
+          "text": "The System must be able to perform a simple search within 5-8 seconds and a advanced search (multiple search criteria) within 10-15 seconds regardless of the storage capacity or number of cases in the system."
+        },
+        {
+          "id": "0000-cctns:E0127",
+          "text": "The System must be able to retrieve and display within 5-8 seconds the case which has been accessed within the previous 2 months, regardless of storage capacity or number of cases in the system."
+        },
+        {
+          "id": "0000-cctns:E0128",
+          "text": "The System must be able to retrieve and display within 20 seconds the case which has not been accessed within the previous 2 months, regardless of storage capacity or number of cases in the system."
+        },
+        {
+          "id": "0000-cctns:E0130",
+          "text": "The key guiding principle behind the functional design of CCTNS V1.0 is to focus on the critical functionality that provides value to the police personnel at the cutting edge which in turn can improve the outcomes in the areas of “Investigation of Crime” and “Detection of Criminals”."
+        },
+        {
+          "id": "0000-cctns:E0131",
+          "text": "CCTNS V1.0 functionality is designed to focus on delivering value to IOs, records room staff and citizens within the broad crime investigation area."
+        },
+        {
+          "id": "0000-cctns:E0156",
+          "text": "The proposed functional architecture is modeled around centralized deployment to facilitate ease of maintenance and leverage advancement in open standards and web technologies."
+        },
+        {
+          "id": "0000-cctns:E0157",
+          "text": "The functional architecture is composed of 4 major components based on SOA principles."
+        },
+        {
+          "id": "0000-cctns:E0158",
+          "text": "The core services, support layer and security and access control components can be deployed as standard components with necessary configuration changes."
+        },
+        {
+          "id": "0000-cctns:E0159",
+          "text": "The customization layer can override and add to the core services based on the specific state requirements and can be plugged with the core services."
+        },
+        {
+          "id": "0000-cctns:E0161",
+          "text": "The system should ensure high standards of security and access control through:"
+        },
+        {
+          "id": "0000-cctns:E0162",
+          "text": "Prevent cross-site scripting"
+        },
+        {
+          "id": "0000-cctns:E0163",
+          "text": "Validate the incoming data / user request"
+        },
+        {
+          "id": "0000-cctns:E0164",
+          "text": "Encode the incoming data / user request"
+        },
+        {
+          "id": "0000-cctns:E0165",
+          "text": "Prevent SQL Injection"
+        },
+        {
+          "id": "0000-cctns:E0166",
+          "text": "Utilize parameterized queries"
+        },
+        {
+          "id": "0000-cctns:E0167",
+          "text": "Sanitize the user-inputs"
+        },
+        {
+          "id": "0000-cctns:E0168",
+          "text": "Validate the data both at the client and server"
+        },
+        {
+          "id": "0000-cctns:E0169",
+          "text": "Do not allow hard delete and perform only soft tagging the row for deletion"
+        },
+        {
+          "id": "0000-cctns:E0170",
+          "text": "The system should ensure high scalability and performance through:"
+        },
+        {
+          "id": "0000-cctns:E0171",
+          "text": "Use of cache for storing frequent data"
+        },
+        {
+          "id": "0000-cctns:E0172",
+          "text": "Use of AJAX based technology to improve user experience."
+        },
+        {
+          "id": "0000-cctns:E0173",
+          "text": "Aggressive page loading to be considered based on the screen and estimate usage pattern"
+        },
+        {
+          "id": "0000-cctns:E0174",
+          "text": "Leverage Asynchronous HTTP socket capabilities of web server for scalability and performance"
+        },
+        {
+          "id": "0000-cctns:E0175",
+          "text": "Host all the static content (documents, images) on the web server"
+        },
+        {
+          "id": "0000-cctns:E0176",
+          "text": "The search results should be fetched from the database in batches of 10 or 20 maximum as configured within the application"
+        },
+        {
+          "id": "0000-cctns:E0177",
+          "text": "Display of records on the screen in batches/paged manner"
+        },
+        {
+          "id": "0000-cctns:E0178",
+          "text": "The search should fetch only the fields that need to be displayed to the user."
+        },
+        {
+          "id": "0000-cctns:E0179",
+          "text": "Only when the user clicks on a particular record to view its further details should a query be fired to fetch the additional details for this particular record only"
+        },
+        {
+          "id": "0000-cctns:E0180",
+          "text": "A hierarchical cache should be configured and used for caching of results of most frequently used searches"
+        },
+        {
+          "id": "0000-cctns:E0181",
+          "text": "Database Indexes should be applied on the key columns used for searching"
+        }
+      ]
+    },
+    "gabarito_reunioes": {
+      "n_referencia": 60,
+      "encontrados": 50,
+      "encontrados_inteiros": 42,
+      "encontrados_divididos": 8,
+      "recall": 0.833,
+      "faltando": [
+        {
+          "id": "0000-cctns:R0012",
+          "text": "The System must be able to export audit trails for specified cases (without affecting the audit trail stored by the System). This functionality can be used by external auditors who wish to examine or analyse system activity.",
+          "class": "NFR",
+          "best_score": 0.76
+        },
+        {
+          "id": "0000-cctns:R0039",
+          "text": "Making navigation self-descriptive: Navigation should be designed to help users understand where they are, where they have been and where they can go next. General guidance on achieving self-descriptiveness is given in ISO 9241-110.",
+          "class": "NFR",
+          "best_score": 0.71
+        },
+        {
+          "id": "0000-cctns:R0044",
+          "text": "Avoiding opening unnecessary windows: Additional windows such as new browser windows or pop-up windows should only be opened if this supports the user's task. Opening new windows can distract, confuse or impede users for a variety of reasons. They can superimpose the primary window, hiding relevant information. They could make it cognitively more difficult to understand the navigation structure with negative effects on both usability and accessibility. They also require additional user actions for closing unwanted windows.",
+          "class": "NFR",
+          "best_score": 0.37
+        },
+        {
+          "id": "0000-cctns:R0048",
+          "text": "Acceptable opening / download times: Application pages should be designed and implemented so that there are acceptable opening times and download times for the expected range of technical contexts of use (e.g. bandwidth between the application and the user). This is particularly important for frequently accessed pages or pages that are important for user navigation and exploration, such as the home page.",
+          "class": "NFR",
+          "best_score": 0.68
+        },
+        {
+          "id": "0000-cctns:R0057",
+          "text": "Distinguishable within-page links: Within-page links should be clearly distinguishable from other links that lead to a different page. EX. Within-page links are shown with dashed rather than solid underlines",
+          "class": "NFR",
+          "best_score": 0.61
+        },
+        {
+          "id": "0000-cctns:R0062",
+          "text": "Distinguishing navigation links from controls: Navigation links should be clearly distinguishable from controls activating some action. Typical action types in user interfaces include manipulating application data, performing searches, communication actions, such as opening a new e-mail window or starting a chat function, and presentation-related actions, such as sorting a list of search results.",
+          "class": "NFR",
+          "best_score": 0.36
+        },
+        {
+          "id": "0000-cctns:R0065",
+          "text": "Selecting appropriate page lengths The length of a page should be selected so as to support the primary purpose and use of the page. Short pages are generally more appropriate for homepages, navigation pages, or overview pages that need to be read quickly. Longer pages can be more appropriate when users want to read the content without interruptions or when the page needs to match a paper counterpart.",
+          "class": "NFR",
+          "best_score": 0.56
+        },
+        {
+          "id": "0000-cctns:R0083",
+          "text": "The planned downtime for the System must not exceed <xx> hours per <rolling three month period>. The System is considered to be down if any user is unable to perform any normal System function and if this failure is attributed to any component of the System other than the workstation.",
+          "class": "NFR",
+          "best_score": 0.47
+        },
+        {
+          "id": "0000-cctns:R0088",
+          "text": "The System must be able to perform a simple search within 5-8 seconds and a advanced search (multiple search criteria) within 10-15 seconds regardless of the storage capacity or number of cases in the system. In this context, performing a search means returning a result list. It does not include retrieving the records themselves.",
+          "class": "NFR",
+          "best_score": 0.67
+        },
+        {
+          "id": "0000-cctns:R0089",
+          "text": "The System must be able to retrieve and display within 5-8 seconds the case which has been accessed within the previous 2 months, regardless of storage capacity or number of cases in the system. This requirement is intended to allow for rapid retrieval of frequently-used cases, on the understanding that frequency of use is typically correlated with recent use.",
+          "class": "NFR",
+          "best_score": 0.6
+        }
+      ]
+    }
+  }
+}

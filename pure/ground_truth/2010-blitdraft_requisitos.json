@@ -1,0 +1,1494 @@
+{
+  "doc_id": "2010-blitdraft",
+  "source": "pure/originais/2010-blitdraft.pdf",
+  "n_requirements": 61,
+  "by_class": {
+    "FR": 36,
+    "NFR": 25
+  },
+  "n_flagged_not_requirement": 0,
+  "requirements": [
+    {
+      "id": "2010-blitdraft:E0001",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "High-level project goal/overview statement mixing functional capabilities (automate decisions, streamline workflows) and non-functional qualities (stable environment, industry standard coding and documentation practices).",
+      "parts": [
+        "this project will provide a stable environment",
+        "automate decisions",
+        "streamline workflows",
+        "employ industry standard coding and documentation practices"
+      ],
+      "section": "1 Introduction",
+      "subtype": null,
+      "text": "In general, this project will provide a stable environment, automate decisions, streamline workflows, and employ industry standard coding and documentation practices.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2010-blitdraft:E0002",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "High-level project goal/overview statement covering reliability, maintainability, security, confidentiality, and HIPAA/FDA regulatory compliance.",
+      "parts": [
+        "developing a system that is reliable and low maintenance",
+        "including security and confidentiality requirements as dictated by HIPAA and FDA regulatory standards"
+      ],
+      "section": "1 Introduction",
+      "subtype": "OT",
+      "text": "This effort will ensure System Integrity/Reliability by developing a system that is reliable and low maintenance including security and confidentiality requirements as dictated by HIPAA and FDA regulatory standards.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2010-blitdraft:E0003",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Scope constraint stating that existing core system functionalities must be preserved.",
+      "parts": [],
+      "section": "1.2 Scope",
+      "subtype": null,
+      "text": "The existing functionalities in the core [system name] will remain same.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2010-blitdraft:E0004",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Doubtful: describes a project team decision about development process (module-by-module) rather than a system requirement.",
+      "parts": [],
+      "section": "1.2 Scope",
+      "subtype": "OT",
+      "text": "The project team has decided that system development will occur on module by module basis.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2010-blitdraft:E0005",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.1 Use Case: xxx Page, UC ID: UC_RR_xxx_xxx_000",
+      "subtype": null,
+      "text": "System shall display the hyperlinks and descriptions for the user to perform the desired functions as specified in the related UIS.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0001"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0001"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0006",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.1.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.1 Use Case: xxx Page, UC ID: UC_RR_xxx_xxx_000",
+      "subtype": null,
+      "text": "The User shall be able to view the hyperlinks and descriptions listed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0002"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0002"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0007",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.1.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.1 Use Case: xxx Page, UC ID: UC_RR_xxx_xxx_000",
+      "subtype": null,
+      "text": "The User shall be able to choose a function by clicking the hyperlink.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0003"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0003"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0008",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.1.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.1 Use Case: xxx Page, UC ID: UC_RR_xxx_xxx_000",
+      "subtype": null,
+      "text": "The system shall display the desired operational page for the user after clicking the hyperlink.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0004"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0004"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0009",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "A user with admin privileges shall be able to Add/Create a new user",
+        "associate the user with specified role(s) in the system"
+      ],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "A user with admin privileges shall be able to Add/Create a new user and associate the user with specified role(s) in the system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0005"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0005"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0010",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The system shall display an error message if the new user is found in the [system name] system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0006"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0006"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0011",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The system shall display an error message if the new user is not active in the Active Directory.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0007"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0007"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0012",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The system shall display the xxx tab as the default tab.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0008"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0008"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0013",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The user shall be able to create/add a new user manually or from a template.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0009"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0009"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0014",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.6",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The user record shall inherit all specified role(s) settings in the template when the user record is created from the user template",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0010"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0010"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0015",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.7",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The user shall be able to add additional roles manually while creating/adding a new user from a user template.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0011"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0011"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0016",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.8",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The system shall save the user info to the database with specified roles associated with divisions for the newly created/added user.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0012"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0012"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0017",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.9",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The system shall perform a search on the [system name] user display name and user name columns in the user tables to find the user and verify the user’s existence.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0013"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0013"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0018",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.10",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The system shall perform a search in the Active Directory to verify the status of the user — Active/Inactive within the company—when the user attempts to create/add a new user in the [system name] system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0014"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0014"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0019",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.11",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "The system shall generate a standard confirmation message after saving data",
+        "The system shall generate warning/caution messages after the cancel or close button is clicked"
+      ],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The system shall generate a standard confirmation message after saving data and warning/caution messages after the cancel or close button is clicked.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0015"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0015"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0020",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.12",
+      "modality": "must",
+      "note": "",
+      "parts": [
+        "The user must have the flexibility to click any tab to commence the adding process",
+        "the xxx Tab shall display as the default tab"
+      ],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The user must have the flexibility to click any tab to commence the adding process, although the xxx Tab shall display as the default tab.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0016"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0016"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0021",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.13",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "All required fields as specified in the UIS must be marked with a red asterisk alerting the user to fill the required fields in.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0017"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0017"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0022",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.14",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "The user shall be able to save data after creating/adding a new user",
+        "The user shall be able to cancel data to abort the process"
+      ],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The user shall be able to save data after creating/adding a new user or cancel data to abort the process.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0018"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0018"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0023",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.15",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The system shall clear up data if the user chooses to click the Cancel button in the midst of creating/adding a new user.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0019"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0019"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0024",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.16",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The system shall direct the user to the xxx Page if the user chooses to click the close button without entering any data.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0020"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0020"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0025",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.17",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The user must associate at least one role, division, designator code, and lab location at the time of creating/adding a new user.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0021"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0021"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0026",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.18",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The user must fill in the required fields—User Name and Display Name—in the User Information section at the time of creating/adding a new user.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0022"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0022"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0027",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1.2.1.19",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "subtype": null,
+      "text": "The system shall generate a standard error/warning message after the user attempts to save data without associating one of each of the following criteria—xxx—and/or without filling in the required fields in the User Information section.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0023"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0023"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0028",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.1",
+      "modality": "must",
+      "note": "Process requirement on the Project Team placed under Usability.",
+      "parts": [],
+      "section": "2.2.1 User Interface Guidelines",
+      "subtype": "US",
+      "text": "The Project Team must demonstrate mockups of UI changes to project stakeholders early in the development process.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0024"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0024"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0029",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.2",
+      "modality": "must",
+      "note": "Process requirement on the Project Team placed under Usability.",
+      "parts": [],
+      "section": "2.2.1 User Interface Guidelines",
+      "subtype": "US",
+      "text": "The Project Team must permit reasonable adjustment to the user interfaces of new functionality by project stakeholders when project schedule permits those adjustments.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0025"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0025"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0030",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "2.3.1.1",
+      "modality": "shall",
+      "note": "Includes \"(Example)\" in the document text, which may indicate a template example rather than a final requirement.",
+      "parts": [],
+      "section": "2.3.1 System Downtime",
+      "subtype": "A",
+      "text": "The Project Team shall schedule updates to the production environment only on Tuesdays between 7pm and 7am. (Example)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0026"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0026"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0031",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.1.1",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.4.1 Quality Assurance",
+      "subtype": "OT",
+      "text": "The Project Team must perform applicable and appropriate testing against new functionality prior to releasing that functionality/build to the production environment.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0027"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0027"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0032",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.1.2",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.4.1 Quality Assurance",
+      "subtype": "OT",
+      "text": "The project Team must allow a reasonable time to conduct User Acceptance Testing (UAT) against the built functionalities prior to deploying the product to the production environment.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0028"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0028"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0033",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.5.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "The Development Team shall define coding standards for the application.",
+        "The Development Team shall follow those standards consistently."
+      ],
+      "section": "2.5.1 Coding Standards",
+      "subtype": "MN",
+      "text": "The Development Team shall define coding standards for the application and follow those standards consistently.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0029"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0029"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0034",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.1.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.5.1 Coding Standards",
+      "subtype": "MN",
+      "text": "The Development Team shall be required to adjust existing source code to follow accepted coding standards only if that source code must be modified.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0030"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0030"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0035",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.2.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.5.2 Maintainability Standards",
+      "subtype": null,
+      "text": "The system shall log errors, warnings, and informational messages to an external log file on the application server.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0031"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0031"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0036",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.2.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.5.2 Maintainability Standards",
+      "subtype": "MN",
+      "text": "The Development Team shall be required to adjust existing source code to use the external log file only if that source code must be modified to implement another requirement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0032"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0032"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0037",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.2.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.5.2 Maintainability Standards",
+      "subtype": null,
+      "text": "The system shall log an error message to the external data file when the user is directed to the [SYSTEM NAME] error page.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0033"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0033"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0038",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.2.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.5.2 Maintainability Standards",
+      "subtype": null,
+      "text": "The system shall send a notification email to a Client Services email distribution list if the user is directed to the xxx error page.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0034"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0034"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0039",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.6.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "The Development Team shall develop functionalities using the xx language.",
+        "The Development Team shall develop functionalities on the supported .NET 3.5 Platform."
+      ],
+      "section": "2.6.1 Development Platform",
+      "subtype": "OT",
+      "text": "The Development Team shall develop functionalities using the xx language and on the supported .NET 3.5 Platform.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0035"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0035"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0040",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.6.1.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.6.1 Development Platform",
+      "subtype": "OT",
+      "text": "The Development Team shall utilize established open source frameworks instead of proprietary custom components wherever appropriate.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0036"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0036"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0041",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.6.1.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.6.1 Development Platform",
+      "subtype": "OT",
+      "text": "The system shall continue to depend upon and use a single SQL Server 2008 database.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0037"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0037"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0042",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.6.2.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.6.2 Production Releases",
+      "subtype": "OT",
+      "text": "The Technical Owner/Lead shall provide signoff before any [SYSTEM NAME] build can be deployed to the production environment.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0038"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0038"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0043",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.6.3.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "The Development Team shall perform weekly integrations of the [SYSTEM NAME] system.",
+        "The Development Team shall deploy these system updates to the Staging environment."
+      ],
+      "section": "2.6.3 Development Process",
+      "subtype": "OT",
+      "text": "The Development Team shall perform weekly integrations of the [SYSTEM NAME] system and deploy these system updates to the Staging environment.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0039"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0039"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0044",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.6.3.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.6.3 Development Process",
+      "subtype": "OT",
+      "text": "The Development Team shall label every scheduled [SYSTEM NAME] build in the source control system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0040"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0040"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0045",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.6.3.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.6.3 Development Process",
+      "subtype": "OT",
+      "text": "The Development Team shall perform scheduled [SYSTEM NAME] builds using code checked out of source control using the label as defined and specified.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0041"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0041"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0046",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.6.3.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "The Development Team shall develop release notes after each [SYSTEM NAME] build deployed to the Staging environment.",
+        "The Development Team shall send out release notes via e-mail to all Project Team after each [SYSTEM NAME] build deployed to the Staging environment."
+      ],
+      "section": "2.6.3 Development Process",
+      "subtype": "OT",
+      "text": "The Development Team shall develop and then send out release notes via e-mail to all Project Team after each [SYSTEM NAME] build deployed to the Staging environment.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0042"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0042"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0047",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.6.3.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.6.3 Development Process",
+      "subtype": "OT",
+      "text": "The Technical Lead shall perform code reviews of every system change before those changes may be committed to source control.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0043"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0043"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0048",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.6.3.6",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.6.3 Development Process",
+      "subtype": "OT",
+      "text": "The QA/QC Team must perform regression testing against all scheduled builds.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0044"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0044"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0049",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Appears in the 2.7.1 section heading paragraph.",
+      "parts": [],
+      "section": "2.7.1 Robohelp Tool: RoboHelp version 8 will be used to create the online [system name] Help hypertext links. The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user. Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+      "subtype": "OT",
+      "text": "RoboHelp version 8 will be used to create the online [system name] Help hypertext links.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0045"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0045"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0050",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Appears in the 2.7.1 section heading paragraph.",
+      "parts": [],
+      "section": "2.7.1 Robohelp Tool: RoboHelp version 8 will be used to create the online [system name] Help hypertext links. The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user. Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+      "subtype": null,
+      "text": "The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0046"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0046"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0051",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Appears in the 2.7.1 section heading paragraph.",
+      "parts": [],
+      "section": "2.7.1 Robohelp Tool: RoboHelp version 8 will be used to create the online [system name] Help hypertext links. The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user. Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+      "subtype": null,
+      "text": "Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0047"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0047"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0052",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.7.1 Robohelp Tool: RoboHelp version 8 will be used to create the online [system name] Help hypertext links. The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user. Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+      "subtype": null,
+      "text": "The system shall provide the capability to open a pop-up window displaying information about the specific page along with links to supporting help topics upon selecting each Help link.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0048"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0048"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0053",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.1.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.7.1 Robohelp Tool: RoboHelp version 8 will be used to create the online [system name] Help hypertext links. The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user. Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+      "subtype": null,
+      "text": "The system shall display “[system name] Overview” page located under the Getting Started section of Help as default help topic page that will load upon selecting Help hypertext link.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0049"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0049"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0054",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.1.3",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.7.1 Robohelp Tool: RoboHelp version 8 will be used to create the online [system name] Help hypertext links. The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user. Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+      "subtype": null,
+      "text": "The system must allow users to easily navigate through each of the help topics by selecting a corresponding hypertext link provided in the left frame of the pop-up Help window.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0050"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0050"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0055",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.1.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.7.1 Robohelp Tool: RoboHelp version 8 will be used to create the online [system name] Help hypertext links. The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user. Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+      "subtype": "LF",
+      "text": "The system shall display the [company name] logo in the top, right side of the screen on each of the help pages.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0051"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0051"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0056",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.1.5",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.7.1 Robohelp Tool: RoboHelp version 8 will be used to create the online [system name] Help hypertext links. The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user. Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+      "subtype": "LF",
+      "text": "The system must exhibit each of the help pages using the same color scheme and background as specified.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0052"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0052"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0057",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.1.6",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.7.1 Robohelp Tool: RoboHelp version 8 will be used to create the online [system name] Help hypertext links. The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user. Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+      "subtype": null,
+      "text": "The system shall provide searching ability to the users to quickly find specific topic material through the online help tool.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0053"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0053"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0058",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.1.7",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.7.1 Robohelp Tool: RoboHelp version 8 will be used to create the online [system name] Help hypertext links. The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user. Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+      "subtype": null,
+      "text": "The system shall provide an index to the users for a more in-depth search of topic contents through the online help tool.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0054"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0054"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0059",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.1.8",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.7.1 Robohelp Tool: RoboHelp version 8 will be used to create the online [system name] Help hypertext links. The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user. Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+      "subtype": null,
+      "text": "The system shall provide a Glossary for industry-related terms associated with [company name] and the [system name] system to the users through the online help tool.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0055"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0055"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0060",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.9.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.9.1 HIPAA Compliance",
+      "subtype": "L",
+      "text": "The system shall retain existing HIPAA compliance capabilities.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0056"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0056"
+      ]
+    },
+    {
+      "id": "2010-blitdraft:E0061",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.9.1.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2.9.1 HIPAA Compliance",
+      "subtype": "L",
+      "text": "The system shall follow HIPAA compliance capabilities in new functionality introduced to the system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2010-blitdraft:R0057"
+      ],
+      "gabarito_ids": [
+        "2010-blitdraft:R0057"
+      ]
+    }
+  ],
+  "open_items": [
+    {
+      "note": "Draft template placeholder for company name (not literally marked TBD/TBC, but unresolved placeholder).",
+      "section": "1 Introduction",
+      "text": "The management of [company name]. has identified a potential need for re-writing its core Laboratory Information System (LIS) to improve the performance."
+    },
+    {
+      "note": "Draft template placeholders for system name and project name.",
+      "section": "1.1 Purpose",
+      "text": "This Functional Requirements Specification (FRS) is intended to capture the changes in functionality that will occur during [system name] Re-Writing effort, which is part of the xxx Enhancements project."
+    },
+    {
+      "note": "Unresolved date placeholder MM/DD/YYYY (also missing space before 'would').",
+      "section": "1.2 Scope",
+      "text": "The functional issues and requirements that will be discussed and gathered respectively as well as validated in the Requirements Gathering and Validating Sessions started on MM/DD/YYYYwould be documented in this FRS moving forward."
+    },
+    {
+      "note": "Unresolved placeholder 'xxx' for use case page name and UC ID.",
+      "section": "2.1.1.1 Use Case: xxx Page, UC ID: UC_RR_xxx_xxx_000",
+      "text": "2.1.1.1 Use Case: xxx Page, UC ID: UC_RR_xxx_xxx_000"
+    },
+    {
+      "note": "Unresolved placeholder 'xxx' for use case page name and UC ID.",
+      "section": "2.1.1.2 Use Case: xxx Page, UC ID: UC_RR_xxx_xxx_000",
+      "text": "2.1.1.2 Use Case: xxx Page, UC ID: UC_RR_xxx_xxx_000"
+    },
+    {
+      "note": "Unresolved placeholder 'xxx' for tab name.",
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "text": "2.1.1.2.1.4 The system shall display the xxx tab as the default tab."
+    },
+    {
+      "note": "Unresolved placeholder 'xxx' for tab name.",
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "text": "2.1.1.2.1.12 The user must have the flexibility to click any tab to commence the adding process, although the xxx Tab shall display as the default tab."
+    },
+    {
+      "note": "Unresolved placeholder 'xxx' for page name.",
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "text": "2.1.1.2.1.16 The system shall direct the user to the xxx Page if the user chooses to click the close button without entering any data."
+    },
+    {
+      "note": "Unresolved placeholder 'xxx' for criteria list.",
+      "section": "2.1.1.2.1 Action: Create/Add User",
+      "text": "2.1.1.2.1.19 The system shall generate a standard error/warning message after the user attempts to save data without associating one of each of the following criteria—xxx—and/or without filling in the required fields in the User Information section."
+    },
+    {
+      "note": "Marked '(Example)' — actual production downtime schedule is unresolved.",
+      "section": "2.3.1 System Downtime",
+      "text": "2.3.1.1 The Project Team shall schedule updates to the production environment only on Tuesdays between 7pm and 7am. (Example)"
+    },
+    {
+      "note": "Unresolved placeholder 'xxx' for error page name.",
+      "section": "2.5.2 Maintainability Standards",
+      "text": "2.5.2.4 The system shall send a notification email to a Client Services email distribution list if the user is directed to the xxx error page."
+    },
+    {
+      "note": "Unresolved placeholder 'xx' for programming language.",
+      "section": "2.6.1 Development Platform",
+      "text": "2.6.1.1 The Development Team shall develop functionalities using the xx language and on the supported .NET 3.5 Platform."
+    },
+    {
+      "note": "Section is present with no content.",
+      "section": "2.8 Interfaces",
+      "text": "2.8 Interfaces"
+    }
+  ],
+  "validation": {
+    "problems": [],
+    "coverage": {
+      "declared": {
+        "sections": [
+          "1 Introduction",
+          "1.1 Purpose",
+          "1.2 Scope",
+          "2.1.1.1 Use Case: xxx Page, UC ID: UC_RR_xxx_xxx_000",
+          "2.1.1.2.1 Action: Create/Add User",
+          "2.2.1 User Interface Guidelines",
+          "2.3.1 System Downtime",
+          "2.4.1 Quality Assurance",
+          "2.5.1 Coding Standards",
+          "2.5.2 Maintainability Standards",
+          "2.6.1 Development Platform",
+          "2.6.2 Production Releases",
+          "2.6.3 Development Process",
+          "2.7.1 Robohelp Tool: RoboHelp version 8 will be used to create the online [system name] Help hypertext links. The [system name] system will display a hypertext link labeled “Help” at the top right corner on each of the user screens to provide assistance to the user. Each of the Help topic pop-up windows will contain that same content that is available within the [system name] user’s manuals.",
+          "2.8 Interfaces",
+          "2.9.1 HIPAA Compliance"
+        ],
+        "last_section": "2.9.1"
+      },
+      "secoes_declaradas_sem_requisitos": [
+        "1.1 Purpose",
+        "2.8 Interfaces"
+      ],
+      "secoes_do_xml_sem_requisitos": {}
+    },
+    "lista_xml": {
+      "n_referencia": 57,
+      "encontrados": 57,
+      "encontrados_inteiros": 57,
+      "encontrados_divididos": 0,
+      "recall": 1.0,
+      "faltando": [],
+      "so_na_extracao": [
+        {
+          "id": "2010-blitdraft:E0001",
+          "text": "In general, this project will provide a stable environment, automate decisions, streamline workflows, and employ industry standard coding and documentation practices."
+        },
+        {
+          "id": "2010-blitdraft:E0002",
+          "text": "This effort will ensure System Integrity/Reliability by developing a system that is reliable and low maintenance including security and confidentiality requirements as dictated by HIPAA and FDA regulatory standards."
+        },
+        {
+          "id": "2010-blitdraft:E0003",
+          "text": "The existing functionalities in the core [system name] will remain same."
+        },
+        {
+          "id": "2010-blitdraft:E0004",
+          "text": "The project team has decided that system development will occur on module by module basis."
+        }
+      ]
+    },
+    "gabarito_reunioes": {
+      "n_referencia": 57,
+      "encontrados": 57,
+      "encontrados_inteiros": 57,
+      "encontrados_divididos": 0,
+      "recall": 1.0,
+      "faltando": []
+    }
+  }
+}

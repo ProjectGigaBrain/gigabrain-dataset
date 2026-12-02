@@ -1,0 +1,3815 @@
+{
+  "doc_id": "2008-peering",
+  "source": "pure/originais/2008-peering.pdf",
+  "n_requirements": 176,
+  "by_class": {
+    "FR": 153,
+    "NFR": 23
+  },
+  "n_flagged_not_requirement": 1,
+  "requirements": [
+    {
+      "id": "2008-peering:E0001",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes what the final product does and allows providers to do.",
+      "parts": [
+        "The final product enabling CDN peering assists in coordinated and cooperative content delivery via internetworking among distinct CDNs to allow providers to rapidly “scale-out” to meet both flash crowds and anticipated increases in demand",
+        "The final product enabling CDN peering removes the need for a single CDN to provision resources"
+      ],
+      "section": "1.4 Project Scope",
+      "subtype": null,
+      "text": "The final product enabling CDN peering assists in coordinated and cooperative content delivery via internetworking among distinct CDNs to allow providers to rapidly “scale-out” to meet both flash crowds and anticipated increases in demand, and remove the need for a single CDN to provision resources.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0002",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Phrased as fundamental research required rather than a direct system requirement, though it enumerates core capabilities (measuring/disseminating load information, request assignment/redirection, content replication, compensation).",
+      "parts": [],
+      "section": "1.4 Project Scope",
+      "subtype": null,
+      "text": "An ad-hoc or planned peering of CDNs requires fundamental research to be undertaken to address the core problems of measuring and disseminating load information, performing request assignment and redirection, enabling content replication and determining appropriate compensation among participants on a geographically distributed “Internet” scale.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.95,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "2008-peering:E0003",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes the main goal of the final product enabling CDN peering.",
+      "parts": [],
+      "section": "1.4 Project Scope",
+      "subtype": null,
+      "text": "In contrast to a single CDN, for which these issues are deeply interrelated and co-dependent, the main thrust for the final product enabling CDN peering is to consider them in a coordinated and cooperative manner among many peered CDNs, whilst satisfying the complex multi-dimensional constraints placed on each individual provider.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0004",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "must",
+      "note": "SLA and group obligation constraint on each provider.",
+      "parts": [
+        "Each provider must ensure that their individual SLAs are met when serving content for its own customers to end users",
+        "Each provider must meet any obligations it has made when participating in a group of many providers"
+      ],
+      "section": "1.4 Project Scope",
+      "subtype": "OT",
+      "text": "Each provider must ensure that their individual SLAs are met when serving content for its own customers to end users, while meeting any obligations it has made when participating in a group of many providers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0005",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes what CDN peering allows providers to do.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "CDN peering allows different CDN providers to share resources in order to provide larger scale and/or reach to each participant than they could not achieve otherwise.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0006",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to CDN peering; describes the cooperation mechanism and virtualization infrastructure.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "It is formed by a set of autonomous CDNs, which cooperate through a mechanism that provides facilities and infrastructure for cooperation in order to virtualize multiple providers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0007",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes what peering allows a CDN to achieve.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "Peering allows a particular CDN to achieve larger scale/reach through resource sharing with other CDN(s).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0008",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to peering; describes how peering is triggered.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "It is triggered by an initialization request sent to the mediator under exceptional circumstances, e.g. flash crowds, when the (primary) CDN realizes that it cannot handle a part of the workload on its Web Servers (WSs).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0009",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "The triggering condition must consider the expected and unexpected load increases in the initiating CDN.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0010",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes the business-domain form (legal document) and expected contents of a negotiated relationship rather than a direct software requirement.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": "OT",
+      "text": "In the business domain, this relationship (most likely) would take the form of a legal document which describes the expected level of services from the involving parties such as storage requirements, the required rate of transfer, cost of services; the expected duration of receiving service, penalties for service violations, and other preconditions such as the initiating CDN’s preference to gain resources at a particular region.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0011",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes how negotiated relationships can be established.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "Negotiated relationships can also be established through means non-technical terms (financial statement) or technical terms (SLAs).",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "2008-peering:E0012",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "Thus, negotiated relationships must specify the interactions among entities including service administration, coordination and disband (or re-arrangement) of internetworked CDNs.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0013",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes how the mediator instance obtains resource/access information and policies.",
+      "parts": [
+        "the mediator instance obtains the resource and access information from the Service Registry (SR)",
+        "the mediator instance obtains SLAs and other policies from the Policy Repository (PR)"
+      ],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "In the CDN peering architecture, the mediator instance obtains the resource and access information from the Service Registry (SR), whilst SLAs and other policies from the Policy Repository (PR).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0014",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes how the mediator instance generates service requirements.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "The mediator instance on the primary CDN’s behalf generates its service requirements based on the current circumstance and SLA requirements of its customer(s).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0015",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Privacy/visibility requirement on policies controlling information sharing during interaction.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": "SE",
+      "text": "Therefore, divergent policies are allowed that specify the information that can be shared during interaction through providing a certain level of visibility to preserve privacy.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.86,
+      "literal_status": "alterado"
+    },
+    {
+      "id": "2008-peering:E0016",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "High-level process step description for choosing potential CDNs to peer with.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "Once the initiating CDN identifies its roles and activities through the created negotiated relationships for coordination and cooperation between CDNs, the next step is to choose potential CDNs to peer with.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0017",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes mediator passing service requirements to local PA.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "The mediator instance passes the service requirements to the local PA to discover external resources from peers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0018",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes how the PA performs resource discovery.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "The PA performs the resource discovery process through predicting performance of the peers, working around issues of separate administration and limited information sharing among enlisted CDNs.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0019",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "If there are any preexisting peering arrangements (for a long term scenario) then these will be returned at this point.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0020",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"it\" refers to the PA (or local PA), conditioned on no preexisting peering arrangements (\"Otherwise\").",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "Otherwise, it carries out short term negotiations with the Peering Agent (PA) identified peering targets.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0021",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes configuration of CDN peering protocols to support negotiated relationships.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "The next step is to configure the ‘CDN peering’ protocols at the conduit of the respective CDNs in order to technically support the terms and policies implicitly specified through the negotiated relationships.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0022",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes advertising CDN configurations through inter-PA communication.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "This step includes advertising the configurations (topology aspects, geographical proximity, capability, performance, etc.) of enlisted CDNs through inter-PA communication.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0023",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes capabilities enabled by CDN peering protocols once a peering arrangement is established.",
+      "parts": [
+        "these protocols allow participating CDNs to exchange information regarding the content availability",
+        "these protocols assist to redirect requests to an optimal peer"
+      ],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "On establishment of a peering arrangement, these protocols also allow participating CDNs to exchange information regarding the content availability and assists to redirect requests to an optimal peer.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0024",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Explanatory statement describing what request-redirection depends on (policies, algorithms, and methods).",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "Request-redirection in a peering arrangement depends on the content distribution and request-routing policies (specified in the CDN peering protocols) associated with the content as well as the specific algorithms and methods used for directing these requests.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0025",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes the condition under which a new peering arrangement becomes operational.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "When the primary CDN acquires sufficient resources from the peers to meet its SLA with the customer, the new peering arrangement becomes operational.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0026",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes deployment and administration of functional policies.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "Hence, necessary functional policies are deployed and administered in an effective way.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0027",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "High-level statement about cooperation of participating parties once a peering arrangement is established.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "Once a peering arrangement is established, all participating parties cooperate in the execution of common goal(s).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0028",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes exchange of accounting information for billing.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "Peering also enables the CDNs to exchange accounting information to perform billing based on the negotiated relationships.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0029",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes re-negotiation fallback when no CDN is interested in peering.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "If no CDN is interested in such peering, peering arrangement creation through re-negotiation is resumed by tuning the negotiated relationships with reconsidered service requirements.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0030",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "may",
+      "note": "Describes conditions under which an existing peering arrangement disbands or re-arranges itself.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": null,
+      "text": "An existing peering arrangement may need to either disband or re-arrange itself (within the scope of the negotiated relationships) if any of the following conditions hold: (a) the circumstances under which the arrangement was formed no longer hold; (b) peering is no longer beneficial for the participating CDNs; (c) an existing peering arrangement needs to be expanded further in order to deal with additional load; or (d) participating CDNs are not meeting their agreed upon contributions.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0031",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Follows introductory phrase: \"The software infrastructure enabling peering between CDNs can be featured with the following major goals:\"",
+      "parts": [
+        "Development and validation of peering",
+        "manage the complexity of content delivery across Web servers of multiple CDNs that scale across the globe"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "Development and validation of peering and manage the complexity of content delivery across Web servers of multiple CDNs that scale across the globe.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0032",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Follows introductory phrase: \"The software infrastructure enabling peering between CDNs can be featured with the following major goals:\"",
+      "parts": [
+        "Decrease cost of Web access",
+        "increase QoS through reduced latency",
+        "reduce server load",
+        "reduce bandwidth consumption (by a particular CDN server)",
+        "improving the performance of content delivery"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": "PE",
+      "text": "Decrease cost of Web access, increase QoS through reduced latency, reduce server load, and bandwidth consumption (by a particular CDN server), thus improving the performance of content delivery.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0033",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Follows introductory phrase: \"The software infrastructure enabling peering between CDNs can be featured with the following major goals:\"",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "Assists an existing CDN to alleviate congestions by detecting and handling short-term load spikes (i.e. flash crowds) effectively.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0034",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [
+        "A Web server replicates content on-demand from the origin server",
+        "stores it for future use"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "A Web server replicates content on-demand from the origin server and stores it for future use.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0035",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"it\" refers to \"A Web server\" from the preceding bullet and the heading \"The functions of the Web server(s) and its constituents are as follows,\".",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "In the event of Web hotspot, it initiates request to trigger peering.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0036",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "The Web services host ensures the delivery of content to end-users based on the negotiated policies with other CDNs.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0037",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [
+        "determining which resources can be delegated",
+        "determining under what conditions (policies) delegation is permitted"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "The policy agent is responsible (in conjunction with the mediator) for determining which resources can be delegated and under what conditions (policies) delegation is permitted.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0038",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [
+        "performs the provisioning and reservation of Web server’s resources (e.g. CPU, bandwidth, storage etc.) to satisfy both local and delegated SLAs",
+        "ensures that the terms of the SLAs are enforced"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "The SLA-allocator performs the provisioning and reservation of Web server’s resources (e.g. CPU, bandwidth, storage etc.) to satisfy both local and delegated SLAs, and ensures that the terms of the SLAs are enforced.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0039",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [
+        "perform on-demand caching",
+        "perform content selection",
+        "perform routing between servers"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "The Web servers’ underlying algorithms perform on-demand caching, content selection, and routing between servers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0040",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to \"The Mediator\".",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "It generates service requirements as the basis for negotiated relationships.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0041",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to \"The Mediator\".",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "It passes the service requirements to the PA.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0042",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to \"The Mediator\".",
+      "parts": [
+        "discover external resources",
+        "negotiate with other CDNs"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "It works in conjunction with its local PA to discover external resources and to negotiate with other CDNs.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0043",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"it\" refers to \"The Mediator\".",
+      "parts": [
+        "controls what portion of the Web traffic (i.e. end-user requests) is redirected to the Web servers of the peering CDNs",
+        "controls which content is replicated there",
+        "controls how the replication decision is taken",
+        "controls which replication policies are being used"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "Once a peering arrangement is established, it controls what portion of the Web traffic (i.e. end-user requests) is redirected to the Web servers of the peering CDNs, which content is replicated there, how the replication decision is taken, and which replication policies are being used.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0044",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to \"The Mediator\". Doubtful FR vs NFR classification: describes quality attributes (agility and resilience) ensured by the Mediator.",
+      "parts": [
+        "participating entities are able to adapt to changing circumstances (agility)",
+        "participating entities are able to achieve their objectives in a dynamic and uncertain environment (resilience)"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": "OT",
+      "text": "It ensures that the participating entities are able to adapt to changing circumstances (agility) and are able to achieve their objectives in a dynamic and uncertain environment (resilience)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0045",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to \"the Service Registry\".",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "It encapsulates the resource and service information for each CDN.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0046",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to \"the Service Registry\".",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "It helps in discovering local resources through enabling the Web servers of CDN providers to register and publish their resource, service and policy details.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0047",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"it\" refers to \"the Service Registry\".",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "In the face of traffic surges, it supplies any necessary local resource information to the mediator.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0048",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "When a new peering arrangement is established, an instance of the service registry is created that encapsulates all local and delegated external CDN resources.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0049",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to \"The Policy Repository\".",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "It virtualizes all of the policies within a peering arrangement including PWS, PM, and PPeering (i.e. Web server-specific policies, mediator policies, peering policies), along with any delegated policies for resources as a result of the peering arrangement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0050",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to \"The Policy Repository\".",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "It provides a set of rules to the mediator to administer, manage, and control access to the resources in a peering arrangement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0051",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to \"The Policy Repository\".",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "It returns existing peering policies to the PA during the establishment of long-term peering arrangements.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0052",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to \"A Peering Agent\".",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "It acts as a policy-driven resource discovery module for establishing negotiations.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0053",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to \"A Peering Agent\".",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "It exchanges policy, resource information, and service requirements with external PAs.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0054",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to \"A Peering Agent\".",
+      "parts": [
+        "used as a conduit by the mediator to establish negotiations with PAs of other peers",
+        "used as a conduit by the mediator to acquire resources from them"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "It is used as a conduit by the mediator to establish negotiations with PAs of other peers and to acquire resources from them.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0055",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes both functional operations (content replication, request-routing, redirection, maintaining health/load awareness) and a reliability aspect (\"served reliably\").",
+      "parts": [
+        "ensures content is served reliably through content replication, request-routing and redirection",
+        "maintaining constant awareness of the health (e.g. load information) of participants"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "The operations performed by the components of the CDN peering is driven by semi-autonomous logic that ensures content is served reliably through content replication, request-routing and redirection whilst maintaining constant awareness of the health (e.g. load information) of participants.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0056",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "Content replication is performed using a cooperative pull-based approach where participating CDNs assist each others in serving data.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0057",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Refers to \"Content replication\" from the preceding sentence.",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "Thus, content replication is featured through extending it to participating servers from the peers in a given peering arrangement, subject to the available resources they contribute.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0058",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [
+        "measuring the load information",
+        "disseminating it within individual CDNs and amongst other CDNs using a hierarchical approach",
+        "current bandwidth and resource usage of web servers in a CDN is reported to the CDN gateway (i.e. mediator, PA and policy repository as a single conceptual entity) in a periodic or threshold-based manner"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "Load distribution is performed by measuring the load information and disseminating it within individual CDNs and amongst other CDNs using a hierarchical approach, where current bandwidth and resource usage of web servers in a CDN is reported to the CDN gateway (i.e. mediator, PA and policy repository as a single conceptual entity) in a periodic or threshold-based manner.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "2008-peering:E0059",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "The gateways of participating CDNs then communicate aggregated load information describing the load of their constituent servers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0060",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [
+        "Request assignment and redirection is performed at the DNS",
+        "Request assignment and redirection is performed at the gateways to local clusters",
+        "redirection between servers in a cluster"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "Request assignment and redirection is performed at multiple levels – at the DNS, at the gateways to local clusters, and also (redirection) between servers in a cluster.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0061",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [
+        "end-users can be assigned via DNS (by the peering agents of participating CDNs updating their DNS records regularly)",
+        "end-users can be assigned via redirection at the CDN gateway when appropriate"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "Therefore, end-users can be assigned via DNS (by the peering agents of participating CDNs updating their DNS records regularly) and also via redirection at the CDN gateway when appropriate.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "2008-peering:E0062",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Doubtful: describes how users can be differentiated by membership and contributions; may be user classification rather than a direct system requirement.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": null,
+      "text": "The users of the software infrastructure enabling CDN peering can be differentiated by using their membership and contributions to the system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0063",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Modal phrase \"is to be\". Phrased as an example (\"For instance,\"), but specifies automated reaction within a tight time frame for short-term peering.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": null,
+      "text": "For instance, a short-term peering arrangement is to be automated to react within a tight time frame—as it is unlikely that a human directed negotiation would occur quickly enough to satisfy the evolved niche.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "2008-peering:E0064",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Doubtful: describes that long-term peering calls for a human-directed agent to ensure compliance with strategic goals.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": null,
+      "text": "On the other hand, establishment of a long-term peering arrangement calls for a human-directed agent to ensure that any resulting decisions comply with participating CDNs’ strategic goals.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0065",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "may",
+      "note": "Doubtful: describes user classification and preferential treatment according to a provider's business logic policy.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": null,
+      "text": "Users can also be classified because of the preferential treatment that they may receive due to the policy that pertains to a particular provider’s business logic.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0066",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Doubtful: describes dynamic QoS requirements of users resulting in customized content delivery.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": "PE",
+      "text": "Moreover, individual users (or a group of users) can have dynamic QoS requirements depending on the situations that will result in “customized” content delivery.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0067",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes system capability to differentiate users based on user-defined QoS specifications.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": null,
+      "text": "Thus, users (or class of users) can be differentiated based on user-defined QoS specifications while accessing the service.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "2008-peering:E0068",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Modal phrase \"is expected to\". Specifies deployment environment constraint for the prototype system.",
+      "parts": [],
+      "section": "2.4 Operating Environment",
+      "subtype": "PO",
+      "text": "The product (i.e. prototype system) enabling CDN peering is expected to be deployed it in a real-world test bed such as PlanetLab for global testing, observations, and for performance evaluation.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "2008-peering:E0069",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Doubtful: phrased with \"could be developed\" as a possible architectural/platform option.",
+      "parts": [],
+      "section": "2.4 Operating Environment",
+      "subtype": "PO",
+      "text": "A modular implementation stack could be developed on top of the existing standard application layer (e.g. Apache, Tomcat) and protocols (e.g. HTTP, CDI, HTPC).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0070",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Doubtful: phrased as an anticipation (\"It is anticipated that...\") rather than a firm requirement.",
+      "parts": [],
+      "section": "2.4 Operating Environment",
+      "subtype": "SE",
+      "text": "It is anticipated that a cryptographically secure auction-based framework will be used to assist content replication among peered CDNs to allow incentives for all participants.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0071",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Doubtful: phrased with \"could be\" as a possible mechanism for load information measurement and dissemination.",
+      "parts": [],
+      "section": "2.4 Operating Environment",
+      "subtype": null,
+      "text": "Load information could be measured and disseminated within individual CDNs and among other CDNs using distributed load indices such as Distributed Hash Table (DHT) or variations of it.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0072",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Doubtful: phrased with \"could predominantly rely on\" as a possible mechanism for request assignment and redirection.",
+      "parts": [],
+      "section": "2.4 Operating Environment",
+      "subtype": null,
+      "text": "Request assignment and redirection could predominantly rely on DNS-level end-user assignment combined with a rudimentary request assignment policy such as weighted round-robin or least-loaded-first, which updates the DNS records to point to the most appropriate replica server of the peers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0073",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Doubtful: phrased as development challenges rather than direct requirements, though it names core constraints/capabilities.",
+      "parts": [],
+      "section": "2.5 Design and Implementation Constraints",
+      "subtype": "OT",
+      "text": "The challenges in developing the product include virtualization of multiple providers and offloading end-user requests from the primary CDN provider to peers based on cost, performance and load.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0074",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "must",
+      "note": "Design/implementation constraint on how request-redirections must occur.",
+      "parts": [],
+      "section": "2.5 Design and Implementation Constraints",
+      "subtype": "OT",
+      "text": "Therefore, request-redirections must occur over distributed sets of Web servers belonging to multiple CDN providers, without the benefit of the full information available, as in the single provider case.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0075",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Doubtful: phrased with \"could be based on\" as a possible implementation model constraint.",
+      "parts": [],
+      "section": "2.5 Design and Implementation Constraints",
+      "subtype": "OT",
+      "text": "Moreover, an implementation model for the product enabling CDN peering could be based on a complex combination of attributes such as Web server responsiveness or load, expected network delay, or geographic location.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0076",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Doubtful: phrased as an anticipation (\"It is anticipated that... are likely to be\") rather than a firm constraint.",
+      "parts": [],
+      "section": "2.5 Design and Implementation Constraints",
+      "subtype": "OT",
+      "text": "It is anticipated that the values used in a CDN peering implementation model are likely to be based on heuristics.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0077",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Modal phrase \"would be\". Specifies user manual documentation requirement.",
+      "parts": [],
+      "section": "2.6 User Documentation",
+      "subtype": "US",
+      "text": "Along with the software product, a user manual would be written to help people understand the working methodology and usage of the developed prototype system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0078",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Subject: \"It\" refers to \"a user manual\" from the previous sentence. Modal phrase \"would be\".",
+      "parts": [],
+      "section": "2.6 User Documentation",
+      "subtype": "US",
+      "text": "It would be written for non-technical individuals and the level of content or terminology would differ considerably from, for example, a System Administration Guide, which is more detailed and complex.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "2008-peering:E0079",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Modal phrase \"would follow\". Specifies required style and contents of the user manual.",
+      "parts": [],
+      "section": "2.6 User Documentation",
+      "subtype": "US",
+      "text": "The user manual would follow common user documentation styles capturing purpose and scope of the product along with key system features and operations; step-by-step instructions for using the system including conventions, messaging structures, quick references, tips for errors and malfunctions; pointers to reference documents; and glossary of terms.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0080",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Actor description defining WS component behavior.",
+      "parts": [],
+      "section": "3.1.1 Actors",
+      "subtype": null,
+      "text": "WS: Publishes its resource and service information to the SR.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0081",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Actor description defining SR component behavior.",
+      "parts": [
+        "SR: Registers available local resources at the CDN provider",
+        "SR: updates available local resources"
+      ],
+      "section": "3.1.1 Actors",
+      "subtype": null,
+      "text": "SR: Registers available local resources at the CDN provider and updates them.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0082",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Actor description defining Mediator component behavior.",
+      "parts": [],
+      "section": "3.1.1 Actors",
+      "subtype": null,
+      "text": "Mediator: Collects up-to-date resource information from SR.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0083",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Use case trigger defining conditions under which service registration is triggered.",
+      "parts": [
+        "(a) resources are available as a provider starts operating",
+        "(b) previously registered resource information needs to be updated",
+        "(c) available local resource information is required in the event of traffic surges",
+        "(d) local and delegated external resource information is to be encapsulated in an SR instance included in an established peering arrangement"
+      ],
+      "section": "3.1.2 Trigger",
+      "subtype": null,
+      "text": "Service registration is triggered when either one of the following occurs: (a) resources are available as a provider starts operating; (b) previously registered resource information needs to be updated; (c) available local resource information is required in the event of traffic surges; and (d) local and delegated external resource information is to be encapsulated in an SR instance included in an established peering arrangement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0006"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0006"
+      ]
+    },
+    {
+      "id": "2008-peering:E0084",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Doubtful: use case precondition describing detection of available local resources and their service information.",
+      "parts": [],
+      "section": "3.1.3 Preconditions",
+      "subtype": null,
+      "text": "Available local resources of a CDN provider are detected along with their service information such as CPU, storage, upload and download rate, etc.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0085",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject: \"These resources\" refers to \"Available local resources of a CDN provider\" from the previous sentence. Doubtful: use case precondition phrased with \"could be\".",
+      "parts": [],
+      "section": "3.1.3 Preconditions",
+      "subtype": null,
+      "text": "These resources could be provisioned and reserved to satisfy SLAs.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0086",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Use case postcondition defining the resulting state/behavior of service registration.",
+      "parts": [
+        "Resources are registered in the service registry",
+        "Resources are being updated in a regular basis"
+      ],
+      "section": "3.1.4 Postconditions",
+      "subtype": null,
+      "text": "Resources are registered in the service registry and being updated in a regular basis.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0087",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Doubtful: describes transparency of a peering arrangement to implicit members (content providers and end-users); may be background description rather than a requirement.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": "OT",
+      "text": "Implicit members are transparent to a peering arrangement but they share the benefit from it.",
+      "from_second_pass": true,
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0088",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Numbered item 1.",
+      "parts": [],
+      "section": "3.1.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Each CDN Web server publishes resource and service information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0089",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Numbered item 2 (first sentence).",
+      "parts": [],
+      "section": "3.1.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "If it is a new resource, its service information is registered in the SR with a new resource ID.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0090",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Numbered item 2 (second sentence); applies when it is a new resource.",
+      "parts": [],
+      "section": "3.1.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Resource ID counter is incremented.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0091",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Numbered item 3; applies when the resource is not new (follows item 2).",
+      "parts": [],
+      "section": "3.1.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Else, resource information in SR is updated in a regular basis.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0092",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Numbered item 4.",
+      "parts": [],
+      "section": "3.1.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "In the face of traffic surges, information on available local resources along with their IDs is supplied to the Mediator.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0093",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Numbered item 5.",
+      "parts": [],
+      "section": "3.1.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Local and delegated external resource information is encapsulated in the SR instance in the established peering arrangement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0094",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Exception handling behavior when a resource fails.",
+      "parts": [
+        "its service information is removed from SR",
+        "the resource ID counter is decremented"
+      ],
+      "section": "3.1.6 Exceptions",
+      "subtype": null,
+      "text": "If a resource fails, its service information is removed from SR and the resource ID counter is decremented.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0095",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "REQ-1",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.1.7 Functional Requirements",
+      "subtype": null,
+      "text": "The format for service information description is defined",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0007"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0007"
+      ]
+    },
+    {
+      "id": "2008-peering:E0096",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "REQ-2",
+      "modality": "none",
+      "note": "Duplicated as REQ-5 in the document.",
+      "parts": [],
+      "section": "3.1.7 Functional Requirements",
+      "subtype": null,
+      "text": "The interaction protocol between Web Server-SR, SR-mediator is defined.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0008"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0008"
+      ]
+    },
+    {
+      "id": "2008-peering:E0097",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "REQ-3",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.1.7 Functional Requirements",
+      "subtype": null,
+      "text": "Resource provisioning, delegation and reservation policies are in place.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0009"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0009"
+      ]
+    },
+    {
+      "id": "2008-peering:E0098",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-4",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.1.7 Functional Requirements",
+      "subtype": null,
+      "text": "There is an established norm that any resource failure will be reported",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0010"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0010"
+      ]
+    },
+    {
+      "id": "2008-peering:E0099",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Actor role description in 3.2.1 Actors; describes external user action rather than direct system behavior.",
+      "parts": [],
+      "section": "3.2.1 Actors",
+      "subtype": null,
+      "text": "End-user: Requests for content.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0100",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Listed under 3.2.1 Actors; describes Mediator component behavior.",
+      "parts": [],
+      "section": "3.2.1 Actors",
+      "subtype": null,
+      "text": "Mediator: Receives initiation request from WS to trigger peering.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0101",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject \"It\" refers to Request Initiation to Trigger Peering (section 3.2).",
+      "parts": [],
+      "section": "3.2.2 Trigger",
+      "subtype": null,
+      "text": "It is invoked when a (primary) CDN realizes that it cannot handle a part of the workload on its WS(s).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0011"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0011"
+      ]
+    },
+    {
+      "id": "2008-peering:E0102",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Triggering condition for Request Initiation to Trigger Peering (section 3.2).",
+      "parts": [],
+      "section": "3.2.2 Trigger",
+      "subtype": null,
+      "text": "The triggering condition considers the expected and unexpected load increases in the initiating (primary) CDN.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0103",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Precondition describing the situation/context rather than a direct system requirement.",
+      "parts": [],
+      "section": "3.2.3 Preconditions",
+      "subtype": null,
+      "text": "Exceptional circumstances such as flash crowds have occurred to place unanticipated load on CDN WSs.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0104",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Postcondition of Request Initiation to Trigger Peering (section 3.2).",
+      "parts": [],
+      "section": "3.2.4 Postconditions",
+      "subtype": null,
+      "text": "An initialization request is sent to the mediator to trigger peering.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0105",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Numbered item 1; describes user stimulus rather than system action.",
+      "parts": [],
+      "section": "3.2.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "End users request for content from CDN WSs.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0106",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Numbered item 2; describes external traffic event (stimulus).",
+      "parts": [],
+      "section": "3.2.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Flash crowds occurred due to a sudden burst in traffic.",
+      "flagged_not_requirement": "Describes an external traffic event (stimulus) rather than a requirement on the system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0107",
+      "class": "FR",
+      "compound": true,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Numbered item 3; describes condition/stimulus leading to peering.",
+      "parts": [
+        "Hotspot is generated",
+        "provider is unable to handle excess load on its WSs"
+      ],
+      "section": "3.2.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Hotspot is generated and provider is unable to handle excess load on its WSs.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0108",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Numbered item 4; system response by WS.",
+      "parts": [],
+      "section": "3.2.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "WS sends initialization request to the mediator to trigger peering.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0109",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Exception handling behavior.",
+      "parts": [],
+      "section": "3.2.6 Exceptions",
+      "subtype": null,
+      "text": "If the user requests experience service timeout (threshold), initiation request is cancelled.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0110",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": "REQ-1",
+      "modality": "none",
+      "note": "",
+      "parts": [
+        "Malicious requests are detected",
+        "Malicious requests are rejected"
+      ],
+      "section": "3.2.7 Functional Requirements",
+      "subtype": null,
+      "text": "Malicious requests are detected and rejected.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0012"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0012"
+      ]
+    },
+    {
+      "id": "2008-peering:E0111",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "REQ-2",
+      "modality": "none",
+      "note": "Phrased as a precondition/assumption on Web servers under Functional Requirements.",
+      "parts": [],
+      "section": "3.2.7 Functional Requirements",
+      "subtype": null,
+      "text": "Web servers have already replicated necessary content.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0013"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0013"
+      ]
+    },
+    {
+      "id": "2008-peering:E0112",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "REQ-3",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.2.7 Functional Requirements",
+      "subtype": null,
+      "text": "Both anticipated and unanticipated user requests (traffic) are considered.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0014"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0014"
+      ]
+    },
+    {
+      "id": "2008-peering:E0113",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "REQ-4",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.2.7 Functional Requirements",
+      "subtype": null,
+      "text": "The format of the initiation request is defined.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0114",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Listed under 3.3.1 Actors; describes SR component behavior.",
+      "parts": [],
+      "section": "3.3.1 Actors",
+      "subtype": null,
+      "text": "SR: Sends resource and access information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0115",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Listed under 3.3.1 Actors; describes PR component behavior.",
+      "parts": [],
+      "section": "3.3.1 Actors",
+      "subtype": null,
+      "text": "PR: Sends policy information for establishing negotiated relationships.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0116",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Listed under 3.3.1 Actors; describes PA component behavior.",
+      "parts": [],
+      "section": "3.3.1 Actors",
+      "subtype": null,
+      "text": "PA: Receives service requirements from the mediator.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0117",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Triggering behavior in section 3.3.2.",
+      "parts": [
+        "the mediator generates service requirements",
+        "the mediator passes it to local PA"
+      ],
+      "section": "3.3.2 Trigger",
+      "subtype": null,
+      "text": "Upon receiving the initialization request to trigger peering, the mediator generates service requirements and passes it to local PA.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0118",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Use case precondition describing the state prior to execution rather than a direct system behavior requirement.",
+      "parts": [],
+      "section": "3.3.3 Preconditions",
+      "subtype": null,
+      "text": "Initialization request is received.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0119",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Use case postcondition describing system behavior without a modal verb.",
+      "parts": [
+        "Service requirements are generated",
+        "they are sent to the local PA"
+      ],
+      "section": "3.3.4 Postconditions",
+      "subtype": null,
+      "text": "Service requirements are generated and they are sent to the local PA.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0120",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Step 1 of Stimulus/Response Sequences; describes mediator behavior without a modal verb.",
+      "parts": [],
+      "section": "3.3.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "An initialization request to activate peering is received by the mediator.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0121",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Step 2 of Stimulus/Response Sequences; describes mediator behavior without a modal verb.",
+      "parts": [],
+      "section": "3.3.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "The mediator instance obtains resource and access information from the SR and policy information from PR to establish negotiation.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0122",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Step 3 of Stimulus/Response Sequences; describes mediator behavior without a modal verb.",
+      "parts": [],
+      "section": "3.3.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "The mediator generates service requirements.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0123",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Step 4 of Stimulus/Response Sequences; describes mediator behavior without a modal verb.",
+      "parts": [],
+      "section": "3.3.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "If the service requirements are acceptable according to the provider’s policy, mediator passes it to the local PA.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0124",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Step 5 of Stimulus/Response Sequences. Subject: mediator. Conditional on item 4: if the service requirements are not acceptable according to the provider’s policy.",
+      "parts": [],
+      "section": "3.3.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Else, reject user requests.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0125",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Use case exception describing system behavior without a modal verb.",
+      "parts": [],
+      "section": "3.3.6 Exceptions",
+      "subtype": null,
+      "text": "If the user requests can not be accepted according the provider policies, service requirements are not passed to the local PA.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0015"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0015"
+      ]
+    },
+    {
+      "id": "2008-peering:E0126",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-1",
+      "modality": "none",
+      "note": "Explicitly listed under Functional Requirements.",
+      "parts": [],
+      "section": "3.3.7 Functional Requirements",
+      "subtype": null,
+      "text": "The format of service requirements is defined.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0016"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0016"
+      ]
+    },
+    {
+      "id": "2008-peering:E0127",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-2",
+      "modality": "none",
+      "note": "Explicitly listed under Functional Requirements.",
+      "parts": [],
+      "section": "3.3.7 Functional Requirements",
+      "subtype": null,
+      "text": "Mediator-SR, mediator-PR, mediator-PA interaction protocols are defined.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0017"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0017"
+      ]
+    },
+    {
+      "id": "2008-peering:E0128",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-3",
+      "modality": "none",
+      "note": "Explicitly listed under Functional Requirements.",
+      "parts": [],
+      "section": "3.3.7 Functional Requirements",
+      "subtype": null,
+      "text": "Mediator works in conjunction with the PA to establish negotiation.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0018"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0018"
+      ]
+    },
+    {
+      "id": "2008-peering:E0129",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Listed under Actors; describes component responsibility in the use case.",
+      "parts": [],
+      "section": "3.4.1 Actors",
+      "subtype": null,
+      "text": "External PA: Negotiates with the PA of the primary CDN.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0130",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Listed under Actors; describes component responsibility in the use case.",
+      "parts": [],
+      "section": "3.4.1 Actors",
+      "subtype": null,
+      "text": "PR: Receives negotiated policies from the local PA.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0131",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Listed under Trigger; describes the triggering action of the Local PA.",
+      "parts": [],
+      "section": "3.4.2 Trigger",
+      "subtype": null,
+      "text": "Local PA communicates with the PAs of peers to discover external resources.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0132",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Use case precondition describing the state prior to execution rather than a direct system behavior requirement.",
+      "parts": [],
+      "section": "3.4.3 Preconditions",
+      "subtype": null,
+      "text": "Service requirements are received from the mediator.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0133",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Use case postcondition describing system behavior without a modal verb.",
+      "parts": [
+        "Negotiation is performed",
+        "a peering arrangement is established through inter-PA communications"
+      ],
+      "section": "3.4.4 Postconditions",
+      "subtype": null,
+      "text": "Negotiation is performed and a peering arrangement is established through inter-PA communications.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0134",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Step 1 of Stimulus/Response Sequences; describes Local PA behavior without a modal verb.",
+      "parts": [],
+      "section": "3.4.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Local PA receives service requirements from the mediator.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0135",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Step 2 of Stimulus/Response Sequences; describes system behavior without a modal verb.",
+      "parts": [],
+      "section": "3.4.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "If any peering policies exist, they are returned to establish long-term peering arrangement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0136",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Step 3 of Stimulus/Response Sequences. Conditional on item 2: if no peering policies exist.",
+      "parts": [],
+      "section": "3.4.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Else, short-term negotiation is performed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0137",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Step 4 of Stimulus/Response Sequences; describes Local PA and mediator behavior without a modal verb.",
+      "parts": [],
+      "section": "3.4.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Local PA in conjunction with the mediator interacts with external PAs through inter-PA communication protocol.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0138",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Step 5 of Stimulus/Response Sequences; describes system behavior without a modal verb.",
+      "parts": [
+        "External resources are discovered",
+        "negotiation is performed with selected CDN peers"
+      ],
+      "section": "3.4.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "External resources are discovered and negotiation is performed with selected CDN peers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0139",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Step 6 of Stimulus/Response Sequences; describes system behavior without a modal verb.",
+      "parts": [],
+      "section": "3.4.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "If sufficient resources are acquired, a peering arrangement is established",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0140",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Step 7 of Stimulus/Response Sequences. Conditional on item 6: if sufficient resources are not acquired.",
+      "parts": [
+        "mediator re-evaluates service requirements",
+        "sends to the local PA to perform re-negotiation"
+      ],
+      "section": "3.4.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Else, mediator re-evaluates service requirements and sends to the local PA to perform re-negotiation.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0141",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-1",
+      "modality": "none",
+      "note": "Explicitly listed under Functional Requirements.",
+      "parts": [],
+      "section": "3.4.7 Functional Requirements",
+      "subtype": null,
+      "text": "Interaction protocols between PAs are identified.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0019"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0019"
+      ]
+    },
+    {
+      "id": "2008-peering:E0142",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-2",
+      "modality": "none",
+      "note": "Explicitly listed under Functional Requirements; security-related functional behavior.",
+      "parts": [],
+      "section": "3.4.7 Functional Requirements",
+      "subtype": null,
+      "text": "Malicious requests are identified and acted upon.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0020"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0020"
+      ]
+    },
+    {
+      "id": "2008-peering:E0143",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "REQ-3",
+      "modality": "none",
+      "note": "Labeled REQ-3 under Functional Requirements, but phrased as an assumption/precondition.",
+      "parts": [],
+      "section": "3.4.7 Functional Requirements",
+      "subtype": null,
+      "text": "There are existing policies for long-term peering arrangement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0021"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0021"
+      ]
+    },
+    {
+      "id": "2008-peering:E0144",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "REQ-4",
+      "modality": "none",
+      "note": "Labeled REQ-4 under Functional Requirements; implies the system has a procedure for short-term negotiation.",
+      "parts": [],
+      "section": "3.4.7 Functional Requirements",
+      "subtype": null,
+      "text": "There is procedure to perform short-term negotiation.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0022"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0022"
+      ]
+    },
+    {
+      "id": "2008-peering:E0145",
+      "class": "FR",
+      "compound": true,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Listed under Actors; describes External PA responsibilities in the use case.",
+      "parts": [
+        "Exchanges configurations and content availability information",
+        "accepts requests to an optimal peer"
+      ],
+      "section": "3.5.1 Actors",
+      "subtype": null,
+      "text": "External PA: Exchanges configurations and content availability information, and accepts requests to an optimal peer.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0146",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Listed under Actors; describes PR responsibility in the use case.",
+      "parts": [],
+      "section": "3.5.1 Actors",
+      "subtype": null,
+      "text": "PR: Assists in enforcing negotiated policies.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0147",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Use-case trigger describing PA interaction.",
+      "parts": [],
+      "section": "3.5.2 Trigger",
+      "subtype": null,
+      "text": "Once policies are negotiated and a peering arrangement is established, PAs interact each other in the execution of common goal(s).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0148",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Use-case precondition state; included as doubtful.",
+      "parts": [],
+      "section": "3.5.3 Preconditions",
+      "subtype": null,
+      "text": "A peering arrangement is established.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0149",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Use-case postcondition describing the resulting system state.",
+      "parts": [],
+      "section": "3.5.4 Postconditions",
+      "subtype": null,
+      "text": "Necessary functions policies are deployed and administration for effective operations.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0150",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Stimulus/response sequence step 1 describing system behaviour.",
+      "parts": [],
+      "section": "3.5.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Once a peering arrangement is established, the initiating primary CDN through its local PA advertise configuration information to technically support the negotiated relationships between enlisted CDNs.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0151",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Stimulus/response sequence step 2 describing system behaviour.",
+      "parts": [],
+      "section": "3.5.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "PAs exchange content availability and load information to identify an optimal peer to handle user requests.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0152",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Stimulus/response sequence step 3 describing system behaviour.",
+      "parts": [],
+      "section": "3.5.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Request is redirected to an optimal peer’s Web server.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0153",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Stimulus/response sequence step 4 describing system behaviour.",
+      "parts": [],
+      "section": "3.5.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "PAs exchange accounting information to perform billing based on negotiated relationships.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0154",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Stimulus/response sequence step 5 describing system behaviour.",
+      "parts": [],
+      "section": "3.5.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "The policy repository instance in the established peering arrangement assists in the deployment, administration and enforcement of the functional policies.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0155",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Exception handling behaviour.",
+      "parts": [],
+      "section": "3.5.6 Exceptions",
+      "subtype": null,
+      "text": "If a peered CDN provider refuses to accept user requests, a given peering arrangement ceases.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0156",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-1",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.5.7 Functional Requirements",
+      "subtype": null,
+      "text": "Negotiation is established between selected CDN peers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0023"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0023"
+      ]
+    },
+    {
+      "id": "2008-peering:E0157",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "REQ-2",
+      "modality": "none",
+      "note": "Explicitly listed as REQ-2 under Functional Requirements, though phrased as a precondition/assumption.",
+      "parts": [],
+      "section": "3.5.7 Functional Requirements",
+      "subtype": null,
+      "text": "Primary CDN has already acquired sufficient external resources.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0024"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0024"
+      ]
+    },
+    {
+      "id": "2008-peering:E0158",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-3",
+      "modality": "none",
+      "note": "Duplicate ID REQ-3 in section 3.5.7 in the source document.",
+      "parts": [],
+      "section": "3.5.7 Functional Requirements",
+      "subtype": null,
+      "text": "Functional policies are identified and deployed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0025"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0025"
+      ]
+    },
+    {
+      "id": "2008-peering:E0159",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-4",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.5.7 Functional Requirements",
+      "subtype": null,
+      "text": "Effective content delivery is ensured through SLA satisfaction.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0026"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0026"
+      ]
+    },
+    {
+      "id": "2008-peering:E0160",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Actor description in Actors subsection; included as doubtful.",
+      "parts": [],
+      "section": "3.6.1 Actors",
+      "subtype": null,
+      "text": "External PA: Interactions with local PA of the primary CDN.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0161",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Trigger condition state; included as doubtful.",
+      "parts": [],
+      "section": "3.6.2 Trigger",
+      "subtype": null,
+      "text": "Any of the termination condition holds.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0162",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Use-case precondition state; included as doubtful.",
+      "parts": [],
+      "section": "3.6.3 Preconditions",
+      "subtype": null,
+      "text": "There is an established peering arrangement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0163",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Use-case postcondition state; included as doubtful.",
+      "parts": [],
+      "section": "3.6.4 Postconditions",
+      "subtype": null,
+      "text": "A given peering arrangement is disband or it is re-arranged.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0164",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Stimulus/response sequence step 1 describing initial operational state.",
+      "parts": [],
+      "section": "3.6.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "A given peering arrangement is currently in operation and peers are cooperating for effective content delivery.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0165",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Stimulus/response sequence step 2 describing system behaviour.",
+      "parts": [],
+      "section": "3.6.5 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "If any of the termination condition holds, the local PA disbands or re-arranges the peering arrangement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0166",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Exception handling behaviour.",
+      "parts": [
+        "If there are exceptional circumstances such as natural disaster, theft, etc. for which any peer is unable to honor the negotiated relationships, a given peering arrangement is not disband or re-arranged",
+        "If there are exceptional circumstances such as natural disaster, theft, etc. for which any peer is unable to honor the negotiated relationships, SLA conditions are bypassed"
+      ],
+      "section": "3.6.6 Exceptions",
+      "subtype": null,
+      "text": "If there are exceptional circumstances such as natural disaster, theft, etc. for which any peer is unable to honor the negotiated relationships, a given peering arrangement is not disband or re-arranged and SLA conditions are bypassed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0167",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-1",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.6.7 Functional Requirements",
+      "subtype": null,
+      "text": "Policies identifying the consequences of SLA violation are defined.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0028"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0028"
+      ]
+    },
+    {
+      "id": "2008-peering:E0168",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-2",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.6.7 Functional Requirements",
+      "subtype": null,
+      "text": "Policies are in place to perform renegotiation for problem resolution.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0029"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0029"
+      ]
+    },
+    {
+      "id": "2008-peering:E0169",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-3",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.6.7 Functional Requirements",
+      "subtype": null,
+      "text": "Administrative policies are deployed for operations in a peering arrangement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0170",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Spans Look and Feel (LF) and Usability (US) aspects of the user interface.",
+      "parts": [
+        "common GUI standards will be followed",
+        "the presence of keyboard shortcuts",
+        "error message display standards etc.",
+        "standard buttons and functions (i.e. help) will appear on every screen"
+      ],
+      "section": "4.1 User Interfaces",
+      "subtype": "LF",
+      "text": "For user interface design, common GUI standards will be followed along with the presence of keyboard shortcuts, error message display standards etc., and standard buttons and functions (i.e. help) will appear on every screen.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0030"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0030"
+      ]
+    },
+    {
+      "id": "2008-peering:E0171",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Architectural/technology constraint with a grammatical omission ('the intended product to exploit...') and introductory reference ('As mentioned earlier'), kept for expert review.",
+      "parts": [],
+      "section": "4.2 Communications Interfaces",
+      "subtype": "OT",
+      "text": "As mentioned earlier, the intended product to exploit existing Web service technologies to leverage existing infrastructures through building an overlay.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0172",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Uses modal verb 'would' and singular 'software component' as in the source document.",
+      "parts": [],
+      "section": "4.2 Communications Interfaces",
+      "subtype": "OT",
+      "text": "The communication among software component would be performed through message passing over the IP network.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0173",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Contains both the transport protocol constraint and the connection establishment requirement.",
+      "parts": [
+        "TCP/IP will be used as the transport protocol.",
+        "Each CDN server establishes a TCP connection to the network elements using a well-known port number."
+      ],
+      "section": "4.2 Communications Interfaces",
+      "subtype": "OT",
+      "text": "From a technical point of view, TCP/IP will be used as the transport protocol, where each CDN server establishes a TCP connection to the network elements using a well-known port number.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0031"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0031"
+      ]
+    },
+    {
+      "id": "2008-peering:E0174",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Uses modal verb 'can'; 'the server' refers to each CDN server from the previous sentence.",
+      "parts": [],
+      "section": "4.2 Communications Interfaces",
+      "subtype": null,
+      "text": "Messages can then be sent bi-directionally between the server and network elements.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0175",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Message format interface constraint without a modal verb.",
+      "parts": [],
+      "section": "4.2 Communications Interfaces",
+      "subtype": "OT",
+      "text": "All messages consist of a fixed length-header containing the total data length and a request followed by a reply or an acknowledgement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2008-peering:E0176",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "4.2 Communications Interfaces",
+      "subtype": "OT",
+      "text": "Interaction among surrogates will be performed using HTTP or FTP.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2008-peering:R0032"
+      ],
+      "gabarito_ids": [
+        "2008-peering:R0032"
+      ]
+    }
+  ],
+  "open_items": [
+    {
+      "note": "No literal TBD/TBC/to-be-defined markers appear in the document; this statement notes that Section 3 is still subject to iterative refinement.",
+      "section": "3. System Features",
+      "text": "Being a major important section of the SRS, this section is expected to go through iterative improvement to make the most logical sense for the intended product."
+    },
+    {
+      "note": "No literal TBD/TBC/to-be-defined markers appear in the document; UI design details are deferred to a separate specification.",
+      "section": "4.1 User Interfaces",
+      "text": "Details of the user interface design are intended to be documented in a separate user interface specification."
+    }
+  ],
+  "validation": {
+    "problems": [
+      "duplicado de 2008-peering:E0096: \"The interaction protocol between Web Server-SR, SR-mediator is defined.\"",
+      "duplicado de 2008-peering:E0125: \"If the user requests can not be accepted according the provider policies, servic\"",
+      "duplicado de 2008-peering:E0142: \"Malicious requests are identified and acted upon.\"",
+      "2008-peering:E0015: texto alterado em relação ao PDF (86% das sequências encontradas): \"Therefore, divergent policies are allowed that specify the information that can \""
+    ],
+    "coverage": {
+      "declared": {
+        "sections": [
+          "1.1 Purpose",
+          "1.4 Project Scope",
+          "2.1 Product Perspective",
+          "2.2 Product Features",
+          "2.3 User Classes and Characteristics",
+          "2.4 Operating Environment",
+          "2.5 Design and Implementation Constraints",
+          "2.6 User Documentation",
+          "2.7 Assumptions and Dependencies",
+          "3.1.1 Actors",
+          "3.1.2 Trigger",
+          "3.1.3 Preconditions",
+          "3.1.4 Postconditions",
+          "3.1.5 Stimulus/Response Sequences",
+          "3.1.6 Exceptions",
+          "3.1.7 Functional Requirements",
+          "3.2.1 Actors",
+          "3.2.2 Trigger",
+          "3.2.3 Preconditions",
+          "3.2.4 Postconditions",
+          "3.2.5 Stimulus/Response Sequences",
+          "3.2.6 Exceptions",
+          "3.2.7 Functional Requirements",
+          "3.3.1 Actors",
+          "3.3.2 Trigger",
+          "3.3.3 Preconditions",
+          "3.3.4 Postconditions",
+          "3.3.5 Stimulus/Response Sequences",
+          "3.3.6 Exceptions",
+          "3.3.7 Functional Requirements",
+          "3.4.1 Actors",
+          "3.4.2 Trigger",
+          "3.4.3 Preconditions",
+          "3.4.4 Postconditions",
+          "3.4.5 Stimulus/Response Sequences",
+          "3.4.6 Exceptions",
+          "3.4.7 Functional Requirements",
+          "3.5.1 Actors",
+          "3.5.2 Trigger",
+          "3.5.3 Preconditions",
+          "3.5.4 Postconditions",
+          "3.5.5 Stimulus/Response Sequences",
+          "3.5.6 Exceptions",
+          "3.5.7 Functional Requirements",
+          "3.6.1 Actors",
+          "3.6.2 Trigger",
+          "3.6.3 Preconditions",
+          "3.6.4 Postconditions",
+          "3.6.5 Stimulus/Response Sequences",
+          "3.6.6 Exceptions",
+          "3.6.7 Functional Requirements",
+          "4.1 User Interfaces",
+          "4.2 Communications Interfaces"
+        ],
+        "last_section": "4.2"
+      },
+      "secoes_declaradas_sem_requisitos": [
+        "1.1 Purpose",
+        "2.7 Assumptions and Dependencies",
+        "3.4.6 Exceptions"
+      ],
+      "secoes_do_xml_sem_requisitos": {}
+    },
+    "lista_xml": {
+      "n_referencia": 27,
+      "encontrados": 26,
+      "encontrados_inteiros": 26,
+      "encontrados_divididos": 0,
+      "recall": 0.963,
+      "faltando": [
+        {
+          "id": "2008-peering:R0027",
+          "text": "There could be circumstances under which a given peering arrangement may need to disband or rearranges itself.",
+          "class": "FR",
+          "best_score": 0.76
+        }
+      ],
+      "so_na_extracao": [
+        {
+          "id": "2008-peering:E0001",
+          "text": "The final product enabling CDN peering assists in coordinated and cooperative content delivery via internetworking among distinct CDNs to allow providers to rapidly “scale-out” to meet both flash crowds and anticipated increases in demand, and remove the need for a single CDN to provision resources."
+        },
+        {
+          "id": "2008-peering:E0002",
+          "text": "An ad-hoc or planned peering of CDNs requires fundamental research to be undertaken to address the core problems of measuring and disseminating load information, performing request assignment and redirection, enabling content replication and determining appropriate compensation among participants on a geographically distributed “Internet” scale."
+        },
+        {
+          "id": "2008-peering:E0003",
+          "text": "In contrast to a single CDN, for which these issues are deeply interrelated and co-dependent, the main thrust for the final product enabling CDN peering is to consider them in a coordinated and cooperative manner among many peered CDNs, whilst satisfying the complex multi-dimensional constraints placed on each individual provider."
+        },
+        {
+          "id": "2008-peering:E0004",
+          "text": "Each provider must ensure that their individual SLAs are met when serving content for its own customers to end users, while meeting any obligations it has made when participating in a group of many providers."
+        },
+        {
+          "id": "2008-peering:E0005",
+          "text": "CDN peering allows different CDN providers to share resources in order to provide larger scale and/or reach to each participant than they could not achieve otherwise."
+        },
+        {
+          "id": "2008-peering:E0006",
+          "text": "It is formed by a set of autonomous CDNs, which cooperate through a mechanism that provides facilities and infrastructure for cooperation in order to virtualize multiple providers."
+        },
+        {
+          "id": "2008-peering:E0007",
+          "text": "Peering allows a particular CDN to achieve larger scale/reach through resource sharing with other CDN(s)."
+        },
+        {
+          "id": "2008-peering:E0008",
+          "text": "It is triggered by an initialization request sent to the mediator under exceptional circumstances, e.g. flash crowds, when the (primary) CDN realizes that it cannot handle a part of the workload on its Web Servers (WSs)."
+        },
+        {
+          "id": "2008-peering:E0009",
+          "text": "The triggering condition must consider the expected and unexpected load increases in the initiating CDN."
+        },
+        {
+          "id": "2008-peering:E0010",
+          "text": "In the business domain, this relationship (most likely) would take the form of a legal document which describes the expected level of services from the involving parties such as storage requirements, the required rate of transfer, cost of services; the expected duration of receiving service, penalties for service violations, and other preconditions such as the initiating CDN’s preference to gain resources at a particular region."
+        },
+        {
+          "id": "2008-peering:E0011",
+          "text": "Negotiated relationships can also be established through means non-technical terms (financial statement) or technical terms (SLAs)."
+        },
+        {
+          "id": "2008-peering:E0012",
+          "text": "Thus, negotiated relationships must specify the interactions among entities including service administration, coordination and disband (or re-arrangement) of internetworked CDNs."
+        },
+        {
+          "id": "2008-peering:E0013",
+          "text": "In the CDN peering architecture, the mediator instance obtains the resource and access information from the Service Registry (SR), whilst SLAs and other policies from the Policy Repository (PR)."
+        },
+        {
+          "id": "2008-peering:E0014",
+          "text": "The mediator instance on the primary CDN’s behalf generates its service requirements based on the current circumstance and SLA requirements of its customer(s)."
+        },
+        {
+          "id": "2008-peering:E0015",
+          "text": "Therefore, divergent policies are allowed that specify the information that can be shared during interaction through providing a certain level of visibility to preserve privacy."
+        },
+        {
+          "id": "2008-peering:E0016",
+          "text": "Once the initiating CDN identifies its roles and activities through the created negotiated relationships for coordination and cooperation between CDNs, the next step is to choose potential CDNs to peer with."
+        },
+        {
+          "id": "2008-peering:E0017",
+          "text": "The mediator instance passes the service requirements to the local PA to discover external resources from peers."
+        },
+        {
+          "id": "2008-peering:E0018",
+          "text": "The PA performs the resource discovery process through predicting performance of the peers, working around issues of separate administration and limited information sharing among enlisted CDNs."
+        },
+        {
+          "id": "2008-peering:E0019",
+          "text": "If there are any preexisting peering arrangements (for a long term scenario) then these will be returned at this point."
+        },
+        {
+          "id": "2008-peering:E0020",
+          "text": "Otherwise, it carries out short term negotiations with the Peering Agent (PA) identified peering targets."
+        },
+        {
+          "id": "2008-peering:E0021",
+          "text": "The next step is to configure the ‘CDN peering’ protocols at the conduit of the respective CDNs in order to technically support the terms and policies implicitly specified through the negotiated relationships."
+        },
+        {
+          "id": "2008-peering:E0022",
+          "text": "This step includes advertising the configurations (topology aspects, geographical proximity, capability, performance, etc.) of enlisted CDNs through inter-PA communication."
+        },
+        {
+          "id": "2008-peering:E0023",
+          "text": "On establishment of a peering arrangement, these protocols also allow participating CDNs to exchange information regarding the content availability and assists to redirect requests to an optimal peer."
+        },
+        {
+          "id": "2008-peering:E0024",
+          "text": "Request-redirection in a peering arrangement depends on the content distribution and request-routing policies (specified in the CDN peering protocols) associated with the content as well as the specific algorithms and methods used for directing these requests."
+        },
+        {
+          "id": "2008-peering:E0025",
+          "text": "When the primary CDN acquires sufficient resources from the peers to meet its SLA with the customer, the new peering arrangement becomes operational."
+        },
+        {
+          "id": "2008-peering:E0026",
+          "text": "Hence, necessary functional policies are deployed and administered in an effective way."
+        },
+        {
+          "id": "2008-peering:E0027",
+          "text": "Once a peering arrangement is established, all participating parties cooperate in the execution of common goal(s)."
+        },
+        {
+          "id": "2008-peering:E0028",
+          "text": "Peering also enables the CDNs to exchange accounting information to perform billing based on the negotiated relationships."
+        },
+        {
+          "id": "2008-peering:E0029",
+          "text": "If no CDN is interested in such peering, peering arrangement creation through re-negotiation is resumed by tuning the negotiated relationships with reconsidered service requirements."
+        },
+        {
+          "id": "2008-peering:E0030",
+          "text": "An existing peering arrangement may need to either disband or re-arrange itself (within the scope of the negotiated relationships) if any of the following conditions hold: (a) the circumstances under which the arrangement was formed no longer hold; (b) peering is no longer beneficial for the participating CDNs; (c) an existing peering arrangement needs to be expanded further in order to deal with additional load; or (d) participating CDNs are not meeting their agreed upon contributions."
+        },
+        {
+          "id": "2008-peering:E0031",
+          "text": "Development and validation of peering and manage the complexity of content delivery across Web servers of multiple CDNs that scale across the globe."
+        },
+        {
+          "id": "2008-peering:E0032",
+          "text": "Decrease cost of Web access, increase QoS through reduced latency, reduce server load, and bandwidth consumption (by a particular CDN server), thus improving the performance of content delivery."
+        },
+        {
+          "id": "2008-peering:E0033",
+          "text": "Assists an existing CDN to alleviate congestions by detecting and handling short-term load spikes (i.e. flash crowds) effectively."
+        },
+        {
+          "id": "2008-peering:E0034",
+          "text": "A Web server replicates content on-demand from the origin server and stores it for future use."
+        },
+        {
+          "id": "2008-peering:E0035",
+          "text": "In the event of Web hotspot, it initiates request to trigger peering."
+        },
+        {
+          "id": "2008-peering:E0036",
+          "text": "The Web services host ensures the delivery of content to end-users based on the negotiated policies with other CDNs."
+        },
+        {
+          "id": "2008-peering:E0037",
+          "text": "The policy agent is responsible (in conjunction with the mediator) for determining which resources can be delegated and under what conditions (policies) delegation is permitted."
+        },
+        {
+          "id": "2008-peering:E0038",
+          "text": "The SLA-allocator performs the provisioning and reservation of Web server’s resources (e.g. CPU, bandwidth, storage etc.) to satisfy both local and delegated SLAs, and ensures that the terms of the SLAs are enforced."
+        },
+        {
+          "id": "2008-peering:E0039",
+          "text": "The Web servers’ underlying algorithms perform on-demand caching, content selection, and routing between servers."
+        },
+        {
+          "id": "2008-peering:E0040",
+          "text": "It generates service requirements as the basis for negotiated relationships."
+        },
+        {
+          "id": "2008-peering:E0041",
+          "text": "It passes the service requirements to the PA."
+        },
+        {
+          "id": "2008-peering:E0042",
+          "text": "It works in conjunction with its local PA to discover external resources and to negotiate with other CDNs."
+        },
+        {
+          "id": "2008-peering:E0043",
+          "text": "Once a peering arrangement is established, it controls what portion of the Web traffic (i.e. end-user requests) is redirected to the Web servers of the peering CDNs, which content is replicated there, how the replication decision is taken, and which replication policies are being used."
+        },
+        {
+          "id": "2008-peering:E0044",
+          "text": "It ensures that the participating entities are able to adapt to changing circumstances (agility) and are able to achieve their objectives in a dynamic and uncertain environment (resilience)"
+        },
+        {
+          "id": "2008-peering:E0045",
+          "text": "It encapsulates the resource and service information for each CDN."
+        },
+        {
+          "id": "2008-peering:E0046",
+          "text": "It helps in discovering local resources through enabling the Web servers of CDN providers to register and publish their resource, service and policy details."
+        },
+        {
+          "id": "2008-peering:E0047",
+          "text": "In the face of traffic surges, it supplies any necessary local resource information to the mediator."
+        },
+        {
+          "id": "2008-peering:E0048",
+          "text": "When a new peering arrangement is established, an instance of the service registry is created that encapsulates all local and delegated external CDN resources."
+        },
+        {
+          "id": "2008-peering:E0049",
+          "text": "It virtualizes all of the policies within a peering arrangement including PWS, PM, and PPeering (i.e. Web server-specific policies, mediator policies, peering policies), along with any delegated policies for resources as a result of the peering arrangement."
+        },
+        {
+          "id": "2008-peering:E0050",
+          "text": "It provides a set of rules to the mediator to administer, manage, and control access to the resources in a peering arrangement."
+        },
+        {
+          "id": "2008-peering:E0051",
+          "text": "It returns existing peering policies to the PA during the establishment of long-term peering arrangements."
+        },
+        {
+          "id": "2008-peering:E0052",
+          "text": "It acts as a policy-driven resource discovery module for establishing negotiations."
+        },
+        {
+          "id": "2008-peering:E0053",
+          "text": "It exchanges policy, resource information, and service requirements with external PAs."
+        },
+        {
+          "id": "2008-peering:E0054",
+          "text": "It is used as a conduit by the mediator to establish negotiations with PAs of other peers and to acquire resources from them."
+        },
+        {
+          "id": "2008-peering:E0055",
+          "text": "The operations performed by the components of the CDN peering is driven by semi-autonomous logic that ensures content is served reliably through content replication, request-routing and redirection whilst maintaining constant awareness of the health (e.g. load information) of participants."
+        },
+        {
+          "id": "2008-peering:E0056",
+          "text": "Content replication is performed using a cooperative pull-based approach where participating CDNs assist each others in serving data."
+        },
+        {
+          "id": "2008-peering:E0057",
+          "text": "Thus, content replication is featured through extending it to participating servers from the peers in a given peering arrangement, subject to the available resources they contribute."
+        },
+        {
+          "id": "2008-peering:E0058",
+          "text": "Load distribution is performed by measuring the load information and disseminating it within individual CDNs and amongst other CDNs using a hierarchical approach, where current bandwidth and resource usage of web servers in a CDN is reported to the CDN gateway (i.e. mediator, PA and policy repository as a single conceptual entity) in a periodic or threshold-based manner."
+        },
+        {
+          "id": "2008-peering:E0059",
+          "text": "The gateways of participating CDNs then communicate aggregated load information describing the load of their constituent servers."
+        },
+        {
+          "id": "2008-peering:E0060",
+          "text": "Request assignment and redirection is performed at multiple levels – at the DNS, at the gateways to local clusters, and also (redirection) between servers in a cluster."
+        },
+        {
+          "id": "2008-peering:E0061",
+          "text": "Therefore, end-users can be assigned via DNS (by the peering agents of participating CDNs updating their DNS records regularly) and also via redirection at the CDN gateway when appropriate."
+        },
+        {
+          "id": "2008-peering:E0062",
+          "text": "The users of the software infrastructure enabling CDN peering can be differentiated by using their membership and contributions to the system."
+        },
+        {
+          "id": "2008-peering:E0063",
+          "text": "For instance, a short-term peering arrangement is to be automated to react within a tight time frame—as it is unlikely that a human directed negotiation would occur quickly enough to satisfy the evolved niche."
+        },
+        {
+          "id": "2008-peering:E0064",
+          "text": "On the other hand, establishment of a long-term peering arrangement calls for a human-directed agent to ensure that any resulting decisions comply with participating CDNs’ strategic goals."
+        },
+        {
+          "id": "2008-peering:E0065",
+          "text": "Users can also be classified because of the preferential treatment that they may receive due to the policy that pertains to a particular provider’s business logic."
+        },
+        {
+          "id": "2008-peering:E0066",
+          "text": "Moreover, individual users (or a group of users) can have dynamic QoS requirements depending on the situations that will result in “customized” content delivery."
+        },
+        {
+          "id": "2008-peering:E0067",
+          "text": "Thus, users (or class of users) can be differentiated based on user-defined QoS specifications while accessing the service."
+        },
+        {
+          "id": "2008-peering:E0068",
+          "text": "The product (i.e. prototype system) enabling CDN peering is expected to be deployed it in a real-world test bed such as PlanetLab for global testing, observations, and for performance evaluation."
+        },
+        {
+          "id": "2008-peering:E0069",
+          "text": "A modular implementation stack could be developed on top of the existing standard application layer (e.g. Apache, Tomcat) and protocols (e.g. HTTP, CDI, HTPC)."
+        },
+        {
+          "id": "2008-peering:E0070",
+          "text": "It is anticipated that a cryptographically secure auction-based framework will be used to assist content replication among peered CDNs to allow incentives for all participants."
+        },
+        {
+          "id": "2008-peering:E0071",
+          "text": "Load information could be measured and disseminated within individual CDNs and among other CDNs using distributed load indices such as Distributed Hash Table (DHT) or variations of it."
+        },
+        {
+          "id": "2008-peering:E0072",
+          "text": "Request assignment and redirection could predominantly rely on DNS-level end-user assignment combined with a rudimentary request assignment policy such as weighted round-robin or least-loaded-first, which updates the DNS records to point to the most appropriate replica server of the peers."
+        },
+        {
+          "id": "2008-peering:E0073",
+          "text": "The challenges in developing the product include virtualization of multiple providers and offloading end-user requests from the primary CDN provider to peers based on cost, performance and load."
+        },
+        {
+          "id": "2008-peering:E0074",
+          "text": "Therefore, request-redirections must occur over distributed sets of Web servers belonging to multiple CDN providers, without the benefit of the full information available, as in the single provider case."
+        },
+        {
+          "id": "2008-peering:E0075",
+          "text": "Moreover, an implementation model for the product enabling CDN peering could be based on a complex combination of attributes such as Web server responsiveness or load, expected network delay, or geographic location."
+        },
+        {
+          "id": "2008-peering:E0076",
+          "text": "It is anticipated that the values used in a CDN peering implementation model are likely to be based on heuristics."
+        },
+        {
+          "id": "2008-peering:E0077",
+          "text": "Along with the software product, a user manual would be written to help people understand the working methodology and usage of the developed prototype system."
+        },
+        {
+          "id": "2008-peering:E0078",
+          "text": "It would be written for non-technical individuals and the level of content or terminology would differ considerably from, for example, a System Administration Guide, which is more detailed and complex."
+        },
+        {
+          "id": "2008-peering:E0079",
+          "text": "The user manual would follow common user documentation styles capturing purpose and scope of the product along with key system features and operations; step-by-step instructions for using the system including conventions, messaging structures, quick references, tips for errors and malfunctions; pointers to reference documents; and glossary of terms."
+        },
+        {
+          "id": "2008-peering:E0080",
+          "text": "WS: Publishes its resource and service information to the SR."
+        },
+        {
+          "id": "2008-peering:E0081",
+          "text": "SR: Registers available local resources at the CDN provider and updates them."
+        },
+        {
+          "id": "2008-peering:E0082",
+          "text": "Mediator: Collects up-to-date resource information from SR."
+        },
+        {
+          "id": "2008-peering:E0084",
+          "text": "Available local resources of a CDN provider are detected along with their service information such as CPU, storage, upload and download rate, etc."
+        },
+        {
+          "id": "2008-peering:E0085",
+          "text": "These resources could be provisioned and reserved to satisfy SLAs."
+        },
+        {
+          "id": "2008-peering:E0086",
+          "text": "Resources are registered in the service registry and being updated in a regular basis."
+        },
+        {
+          "id": "2008-peering:E0087",
+          "text": "Implicit members are transparent to a peering arrangement but they share the benefit from it."
+        },
+        {
+          "id": "2008-peering:E0088",
+          "text": "Each CDN Web server publishes resource and service information."
+        },
+        {
+          "id": "2008-peering:E0089",
+          "text": "If it is a new resource, its service information is registered in the SR with a new resource ID."
+        },
+        {
+          "id": "2008-peering:E0090",
+          "text": "Resource ID counter is incremented."
+        },
+        {
+          "id": "2008-peering:E0091",
+          "text": "Else, resource information in SR is updated in a regular basis."
+        },
+        {
+          "id": "2008-peering:E0092",
+          "text": "In the face of traffic surges, information on available local resources along with their IDs is supplied to the Mediator."
+        },
+        {
+          "id": "2008-peering:E0093",
+          "text": "Local and delegated external resource information is encapsulated in the SR instance in the established peering arrangement."
+        },
+        {
+          "id": "2008-peering:E0094",
+          "text": "If a resource fails, its service information is removed from SR and the resource ID counter is decremented."
+        },
+        {
+          "id": "2008-peering:E0099",
+          "text": "End-user: Requests for content."
+        },
+        {
+          "id": "2008-peering:E0100",
+          "text": "Mediator: Receives initiation request from WS to trigger peering."
+        },
+        {
+          "id": "2008-peering:E0102",
+          "text": "The triggering condition considers the expected and unexpected load increases in the initiating (primary) CDN."
+        },
+        {
+          "id": "2008-peering:E0103",
+          "text": "Exceptional circumstances such as flash crowds have occurred to place unanticipated load on CDN WSs."
+        },
+        {
+          "id": "2008-peering:E0104",
+          "text": "An initialization request is sent to the mediator to trigger peering."
+        },
+        {
+          "id": "2008-peering:E0105",
+          "text": "End users request for content from CDN WSs."
+        },
+        {
+          "id": "2008-peering:E0106",
+          "text": "Flash crowds occurred due to a sudden burst in traffic."
+        },
+        {
+          "id": "2008-peering:E0107",
+          "text": "Hotspot is generated and provider is unable to handle excess load on its WSs."
+        },
+        {
+          "id": "2008-peering:E0108",
+          "text": "WS sends initialization request to the mediator to trigger peering."
+        },
+        {
+          "id": "2008-peering:E0109",
+          "text": "If the user requests experience service timeout (threshold), initiation request is cancelled."
+        },
+        {
+          "id": "2008-peering:E0113",
+          "text": "The format of the initiation request is defined."
+        },
+        {
+          "id": "2008-peering:E0114",
+          "text": "SR: Sends resource and access information."
+        },
+        {
+          "id": "2008-peering:E0115",
+          "text": "PR: Sends policy information for establishing negotiated relationships."
+        },
+        {
+          "id": "2008-peering:E0116",
+          "text": "PA: Receives service requirements from the mediator."
+        },
+        {
+          "id": "2008-peering:E0117",
+          "text": "Upon receiving the initialization request to trigger peering, the mediator generates service requirements and passes it to local PA."
+        },
+        {
+          "id": "2008-peering:E0118",
+          "text": "Initialization request is received."
+        },
+        {
+          "id": "2008-peering:E0119",
+          "text": "Service requirements are generated and they are sent to the local PA."
+        },
+        {
+          "id": "2008-peering:E0120",
+          "text": "An initialization request to activate peering is received by the mediator."
+        },
+        {
+          "id": "2008-peering:E0121",
+          "text": "The mediator instance obtains resource and access information from the SR and policy information from PR to establish negotiation."
+        },
+        {
+          "id": "2008-peering:E0122",
+          "text": "The mediator generates service requirements."
+        },
+        {
+          "id": "2008-peering:E0123",
+          "text": "If the service requirements are acceptable according to the provider’s policy, mediator passes it to the local PA."
+        },
+        {
+          "id": "2008-peering:E0124",
+          "text": "Else, reject user requests."
+        },
+        {
+          "id": "2008-peering:E0129",
+          "text": "External PA: Negotiates with the PA of the primary CDN."
+        },
+        {
+          "id": "2008-peering:E0130",
+          "text": "PR: Receives negotiated policies from the local PA."
+        },
+        {
+          "id": "2008-peering:E0131",
+          "text": "Local PA communicates with the PAs of peers to discover external resources."
+        },
+        {
+          "id": "2008-peering:E0132",
+          "text": "Service requirements are received from the mediator."
+        },
+        {
+          "id": "2008-peering:E0133",
+          "text": "Negotiation is performed and a peering arrangement is established through inter-PA communications."
+        },
+        {
+          "id": "2008-peering:E0134",
+          "text": "Local PA receives service requirements from the mediator."
+        },
+        {
+          "id": "2008-peering:E0135",
+          "text": "If any peering policies exist, they are returned to establish long-term peering arrangement."
+        },
+        {
+          "id": "2008-peering:E0136",
+          "text": "Else, short-term negotiation is performed."
+        },
+        {
+          "id": "2008-peering:E0137",
+          "text": "Local PA in conjunction with the mediator interacts with external PAs through inter-PA communication protocol."
+        },
+        {
+          "id": "2008-peering:E0138",
+          "text": "External resources are discovered and negotiation is performed with selected CDN peers."
+        },
+        {
+          "id": "2008-peering:E0139",
+          "text": "If sufficient resources are acquired, a peering arrangement is established"
+        },
+        {
+          "id": "2008-peering:E0140",
+          "text": "Else, mediator re-evaluates service requirements and sends to the local PA to perform re-negotiation."
+        },
+        {
+          "id": "2008-peering:E0145",
+          "text": "External PA: Exchanges configurations and content availability information, and accepts requests to an optimal peer."
+        },
+        {
+          "id": "2008-peering:E0146",
+          "text": "PR: Assists in enforcing negotiated policies."
+        },
+        {
+          "id": "2008-peering:E0147",
+          "text": "Once policies are negotiated and a peering arrangement is established, PAs interact each other in the execution of common goal(s)."
+        },
+        {
+          "id": "2008-peering:E0148",
+          "text": "A peering arrangement is established."
+        },
+        {
+          "id": "2008-peering:E0149",
+          "text": "Necessary functions policies are deployed and administration for effective operations."
+        },
+        {
+          "id": "2008-peering:E0150",
+          "text": "Once a peering arrangement is established, the initiating primary CDN through its local PA advertise configuration information to technically support the negotiated relationships between enlisted CDNs."
+        },
+        {
+          "id": "2008-peering:E0151",
+          "text": "PAs exchange content availability and load information to identify an optimal peer to handle user requests."
+        },
+        {
+          "id": "2008-peering:E0152",
+          "text": "Request is redirected to an optimal peer’s Web server."
+        },
+        {
+          "id": "2008-peering:E0153",
+          "text": "PAs exchange accounting information to perform billing based on negotiated relationships."
+        },
+        {
+          "id": "2008-peering:E0154",
+          "text": "The policy repository instance in the established peering arrangement assists in the deployment, administration and enforcement of the functional policies."
+        },
+        {
+          "id": "2008-peering:E0155",
+          "text": "If a peered CDN provider refuses to accept user requests, a given peering arrangement ceases."
+        },
+        {
+          "id": "2008-peering:E0160",
+          "text": "External PA: Interactions with local PA of the primary CDN."
+        },
+        {
+          "id": "2008-peering:E0161",
+          "text": "Any of the termination condition holds."
+        },
+        {
+          "id": "2008-peering:E0162",
+          "text": "There is an established peering arrangement."
+        },
+        {
+          "id": "2008-peering:E0163",
+          "text": "A given peering arrangement is disband or it is re-arranged."
+        },
+        {
+          "id": "2008-peering:E0164",
+          "text": "A given peering arrangement is currently in operation and peers are cooperating for effective content delivery."
+        },
+        {
+          "id": "2008-peering:E0165",
+          "text": "If any of the termination condition holds, the local PA disbands or re-arranges the peering arrangement."
+        },
+        {
+          "id": "2008-peering:E0166",
+          "text": "If there are exceptional circumstances such as natural disaster, theft, etc. for which any peer is unable to honor the negotiated relationships, a given peering arrangement is not disband or re-arranged and SLA conditions are bypassed."
+        },
+        {
+          "id": "2008-peering:E0169",
+          "text": "Administrative policies are deployed for operations in a peering arrangement."
+        },
+        {
+          "id": "2008-peering:E0171",
+          "text": "As mentioned earlier, the intended product to exploit existing Web service technologies to leverage existing infrastructures through building an overlay."
+        },
+        {
+          "id": "2008-peering:E0172",
+          "text": "The communication among software component would be performed through message passing over the IP network."
+        },
+        {
+          "id": "2008-peering:E0174",
+          "text": "Messages can then be sent bi-directionally between the server and network elements."
+        },
+        {
+          "id": "2008-peering:E0175",
+          "text": "All messages consist of a fixed length-header containing the total data length and a request followed by a reply or an acknowledgement."
+        }
+      ]
+    },
+    "gabarito_reunioes": {
+      "n_referencia": 27,
+      "encontrados": 26,
+      "encontrados_inteiros": 26,
+      "encontrados_divididos": 0,
+      "recall": 0.963,
+      "faltando": [
+        {
+          "id": "2008-peering:R0027",
+          "text": "There could be circumstances under which a given peering arrangement may need to disband or rearranges itself.",
+          "class": "FR",
+          "best_score": 0.76
+        }
+      ]
+    }
+  }
+}

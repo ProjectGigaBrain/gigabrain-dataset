@@ -1,0 +1,6 @@
+# Texto com LF em qualquer checkout; PDFs como binário.
+*.json text eol=lf
+*.txt  text eol=lf
+*.md   text eol=lf
+*.htm  text eol=lf
+*.pdf  binary

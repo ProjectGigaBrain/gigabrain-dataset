@@ -1,0 +1,4777 @@
+{
+  "doc_id": "2007-ertms",
+  "source": "pure/originais/2007-ertms.pdf",
+  "n_requirements": 230,
+  "by_class": {
+    "NFR": 22,
+    "FR": 208
+  },
+  "n_flagged_not_requirement": 0,
+  "requirements": [
+    {
+      "id": "2007-ertms:E0001",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "1.5",
+      "modality": "shall",
+      "note": "Meta-requirement/definition of (M) in section 1.5 referencing compliance with ETCS SRS and lower level mandatory specifications.",
+      "parts": [],
+      "section": "1. Introduction",
+      "subtype": "OT",
+      "text": "The applicable requirements stated in ETCS SRS and lower level mandatory specifications shall be respected.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0002",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "1.5",
+      "modality": "shall",
+      "note": "Meta-requirement/definition of (O) in section 1.5 referencing compliance with ETCS SRS and lower level mandatory specifications when optional functions are implemented.",
+      "parts": [],
+      "section": "1. Introduction",
+      "subtype": "OT",
+      "text": "If implemented, the applicable requirements stated in ETCS SRS and lower level mandatory specifications shall be respected.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0003",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.1.1.1a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1 Basic functioning",
+      "subtype": null,
+      "text": "ETCS shall provide the driver with information to allow him to drive the train safely. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0003"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0004",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.1.1.1b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1 Basic functioning",
+      "subtype": null,
+      "text": "ETCS shall be able to supervise train and shunting movements. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0004"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0005",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.1.1.1c",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1 Basic functioning",
+      "subtype": null,
+      "text": "If the supervision is performed by a RBC it shall be possible to prevent movements of a traction unit in its area if not authorised by the RBC. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0005"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0006",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.1.1.10",
+      "modality": "other",
+      "note": "Modality phrased as 'is required to'.",
+      "parts": [],
+      "section": "3.1 Basic functioning",
+      "subtype": "PE",
+      "text": "ETCS is required to be functional to a maximum train speed of 500 km/h. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0006"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0006"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0007",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "3.2.1.3a",
+      "modality": "shall",
+      "note": "Introduces the definitions of Level 0, Level 1, Level 2, Level 3, and Level STM (Specific Transmission Module); included with low confidence because it is a normative definition clause ('shall apply', marked (M)).",
+      "parts": [],
+      "section": "3.2 Application levels",
+      "subtype": "OT",
+      "text": "The following definitions shall apply for the ETCS application levels: (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0008",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.2.1.3b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.2 Application levels",
+      "subtype": null,
+      "text": "It shall be possible to implement one or more of the ETCS application levels on a line. (O)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0008"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0009",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "3.2.1.3c",
+      "modality": "shall",
+      "note": "Backward compatibility / interoperability across ETCS application levels.",
+      "parts": [
+        "Trains equipped for ERTMS/ETCS application level 3 shall be able to run on lines equipped with ERTMS/ETCS application level 3, 2, 1 and 0",
+        "trains equipped for ERTMS/ETCS application level 2 shall be able to run on lines equipped with ERTMS/ETCS application level 2, 1 and 0",
+        "trains equipped for ERTMS/ETCS application level 1 shall be able to run on lines equipped with ERTMS/ETCS application level 1 and 0."
+      ],
+      "section": "3.2 Application levels",
+      "subtype": "PO",
+      "text": "Trains equipped for ERTMS/ETCS application level 3 shall be able to run on lines equipped with ERTMS/ETCS application level 3, 2, 1 and 0, trains equipped for ERTMS/ETCS application level 2 shall be able to run on lines equipped with ERTMS/ETCS application level 2, 1 and 0 and trains equipped for ERTMS/ETCS application level 1 shall be able to run on lines equipped with ERTMS/ETCS application level 1 and 0. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0009"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0010",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.2.1.3d",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.2 Application levels",
+      "subtype": null,
+      "text": "The current application level shall be indicated on the DMI. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0010"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0011",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.2.1.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.2 Application levels",
+      "subtype": null,
+      "text": "The driver shall acknowledge the level transitions, if requested from trackside.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0011"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0012",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.2.1.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.2 Application levels",
+      "subtype": null,
+      "text": "If the driver does not acknowledge after the transition the brake shall be applied.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0011"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0013",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.2.1.5",
+      "modality": "other",
+      "note": "Modality phrased as 'can'; refers to the brake applied when the driver does not acknowledge a level transition.",
+      "parts": [],
+      "section": "3.2 Application levels",
+      "subtype": null,
+      "text": "If the driver acknowledges afterwards, the brake can be released (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0011"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0014",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "3.7.1.1",
+      "modality": "shall",
+      "note": "Compatibility and non-interference with existing national train control systems listed in the CCS TSI.",
+      "parts": [
+        "ETCS shall be compatible with existing national systems listed in the CCS TSI such that it does not interfere with the national systems",
+        "is not interfered with by the national systems."
+      ],
+      "section": "3.7 Operation with existing national train control systems",
+      "subtype": "OT",
+      "text": "ETCS shall be compatible with existing national systems listed in the CCS TSI such that it does not interfere with the national systems and is not interfered with by the national systems. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0012"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0012"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0015",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "3.9.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "1. Full Supervision operation",
+        "2. Partial Supervision operation (- Staff Responsible operation, - On Sight operation, - Unfitted Line operation, - Train Trip operation, - Post Trip operation)",
+        "3. National operation (STM)",
+        "4. Tandem operation",
+        "5. Multiple operation",
+        "6. Shunting operation",
+        "7. Stand By operation",
+        "8. Reversing operation"
+      ],
+      "section": "3.9 Operational states",
+      "subtype": null,
+      "text": "The ETCS trainborne equipment shall be capable of supervising the following operational states: (M) 1. Full Supervision operation 2. Partial Supervision operation - Staff Responsible operation - On Sight operation - Unfitted Line operation - Train Trip operation - Post Trip operation 3. National operation (STM) 4. Tandem operation 5. Multiple operation 6. Shunting operation 7. Stand By operation 8. Reversing operation",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0013"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0013"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0016",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.9.1.2a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.9 Operational states",
+      "subtype": null,
+      "text": "Any transition which occurs while the train is moving shall in principle occur automatically.(M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0014"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0014"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0017",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.9.1.2b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.9 Operational states",
+      "subtype": null,
+      "text": "Transitions which occur while the train is stationary, shall be initiated automatically or manually as appropriate. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0015"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0018",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.9.1.2c",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.9 Operational states",
+      "subtype": null,
+      "text": "If, as a result of an automatic transition, except for transitions to and from National Operation (STM), the responsibility for the driver increases, the ETCS shall seek an acknowledgement from the driver, whether the train is stationary or not. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0016"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0019",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.9.1.2d",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.9 Operational states",
+      "subtype": null,
+      "text": "For transitions to and from National Operation (STM) the ETCS shall request, an acknowledgement by the driver.(M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0017"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0020",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.9.1.2e",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.9 Operational states",
+      "subtype": null,
+      "text": "In case the transition has to be acknowledged and the driver fails to acknowledge as required, the ETCS shall initiate a brake application (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0018"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0018"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0021",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.9.1.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.9 Operational states",
+      "subtype": "SA",
+      "text": "During the transition period between two operational states (including two different national operations) the supervision provided shall at least ensure the same protection provided by the least restrictive state. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0019"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0019"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0022",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.9.1.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.9 Operational states",
+      "subtype": null,
+      "text": "If an ETCS equipped train passes a level transition to a line fitted with more than one level, the onboard shall switch to the highest level, according to the priority given by trackside, for which it is equipped.(M)",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.91,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "2007-ertms:R0020"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0023",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.9.1.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.9 Operational states",
+      "subtype": null,
+      "text": "If an ETCS equipped train passes a level transition to one or more levels for which it is not equipped, ETCS shall initiate a brake application.(M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0021"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0024",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.9.1.6",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.9 Operational states",
+      "subtype": null,
+      "text": "The current operational status shall be indicated to the driver on the DMI (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0022"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0022"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0025",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.10.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.10 National values",
+      "subtype": null,
+      "text": "The ETCS on-board shall be capable of receiving National values from the trackside to adapt to National requirements (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0023"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0026",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.10.1.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.10 National values",
+      "subtype": "OT",
+      "text": "National values shall be applicable to a defined area (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0024"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0027",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.10.1.6",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.10 National values",
+      "subtype": null,
+      "text": "Once received onboard the national values shall remain valid even if the onboard equipment is switched off (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0025"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0025"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0028",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.11.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.11 Default values for the national values",
+      "subtype": null,
+      "text": "If the on-board has no valid national values for the current location, default values shall be used by the onboard equipment.(M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0026"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0029",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3.11.1.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.11 Default values for the national values",
+      "subtype": "OT",
+      "text": "Default values shall be harmonised values, permanently stored in all ERTMS/ETCS on board equipment (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0027"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0030",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.1.3a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.1 On Board Equipment self Test",
+      "subtype": null,
+      "text": "At Start Up, the on board equipment shall perform an automatic self-test. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0028"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0028"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0031",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "4.1.1.4b",
+      "modality": "shall",
+      "note": "\"The test\" refers to the automatic self-test in 4.1.1.3a. Classified as NFR (US) for driver usability/automation, though could also be viewed as FR.",
+      "parts": [],
+      "section": "4.1.1 On Board Equipment self Test",
+      "subtype": "US",
+      "text": "The test shall require no action on the part of the driver. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0029"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0032",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.1.4c",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.1 On Board Equipment self Test",
+      "subtype": null,
+      "text": "The DMI shall indicate the result of the self-test. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0030"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0033",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.1a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "Train data shall be entered before the on-board ETCS equipment allows train movement. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0031"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0034",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.2.",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "The driver shall be able to select Train Data Entry on the DMI. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0032"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0035",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.3a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "Entering or overwriting data manually by the driver shall be possible but only when stationary. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0033"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0036",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.5a",
+      "modality": "may",
+      "note": "(O) indicates optional in the document.",
+      "parts": [
+        "Train data may be entered automatically from a railway management system.",
+        "Train data may be entered automatically from train memory."
+      ],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "Train data may be entered automatically from a railway management system or from train memory. (O)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0034"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0034"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0037",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.9",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "The driver shall be able to consult train data when the train is stationary or moving. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0035"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0038",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.10",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "Current train data shall be stored (except at transition to shunting) in the ETCS equipment until the traction unit is not operative. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0036"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0036"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0039",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.11",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "Stored train data shall be offered to the driver to be confirmed when Data Entry starts. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0037"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0040",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.13",
+      "modality": "shall",
+      "note": "First sentence of 4.1.2.13.",
+      "parts": [],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "The system for Train Data Entry shall provide for the input of other data required by STMs connected to ETCS.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0038"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0041",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "4.1.2.13",
+      "modality": "may",
+      "note": "Second sentence of 4.1.2.13; \"This\" refers to providing for the input of other data required by STMs connected to ETCS. Doubtful whether standalone requirement or elaboration of the first sentence.",
+      "parts": [],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "This may require additional items, not required for ETCS, to be entered. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0038"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0042",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.14a",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "The entry of driver identification shall be possible.",
+        "The selection of the language shall be possible."
+      ],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "The entry of driver identification and the selection of the language shall be possible. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0039"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0043",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.14b",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "The change of driver identification during a journey shall be possible.",
+        "The change of a Train Running Number during a journey shall be possible."
+      ],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "The change of driver identification during a journey or a Train Running Number shall be possible (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0040"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0044",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.15",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "Following successful completion of Train Data Entry, the driver shall be able to perform shunting movements.",
+        "Following successful completion of Train Data Entry, the driver shall be able to perform train movements."
+      ],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "Following successful completion of Train Data Entry, the driver shall be able to perform shunting movements or train movements. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0041"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0045",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.16",
+      "modality": "may",
+      "note": "List of 12 data items in 4.1.2.16; \"STM ready for use\" has no leading hyphen in the source document.",
+      "parts": [
+        "The listed data may be entered manually by the driver (M).",
+        "The listed data may be entered from train memory (M).",
+        "The listed data may be provided by external sources (O)."
+      ],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "The following data may be entered manually by the driver or from train memory (M), or provided by external sources (O) - Driver identification - Train identification (train number) STM ready for use - Data required for brake calculation - Maximum train speed - Train length - Status of air tight system - Type of electric power accepted - Data additional required for STM (if any) - International train category - Train gauge - Maximum axle load of the train with a resolution of 0,5 t.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0042",
+        "2007-ertms:R0043"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0043"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0046",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.2.17",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.2 Train and driver Data Entry",
+      "subtype": null,
+      "text": "If the onboard fails to contact the RBC when awakening the driver shall be asked to enter the RBC contact details (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0044"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0047",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.3.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.3 Shunting operation",
+      "subtype": null,
+      "text": "An ETCS equipped traction unit shall be capable of being moved in Shunting without train data, track data or movement authority. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0045"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0048",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.3.2a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.3 Shunting operation",
+      "subtype": null,
+      "text": "Transfer to Shunting on driver’s selection shall only be possible when stationary. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0046"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0049",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.3.2c",
+      "modality": "shall",
+      "note": "\"the function\" refers to transfer to Shunting.",
+      "parts": [],
+      "section": "4.1.3 Shunting operation",
+      "subtype": null,
+      "text": "To prevent unauthorised use of the function permission shall be obtained from the RBC if the train is operating under the control of the RBC. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0047"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0050",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.3.2d",
+      "modality": "shall",
+      "note": "Refers to the permission obtained from the RBC in 4.1.3.2c.",
+      "parts": [],
+      "section": "4.1.3 Shunting operation",
+      "subtype": null,
+      "text": "Permission received shall be indicated to the driver. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0048"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0048"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0051",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.1.3.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "It shall be possible to manually select Shunting from Stand By operation.",
+        "It shall be possible to manually select Shunting from Full Supervision operation.",
+        "It shall be possible to manually select Shunting from Partial Supervision operation."
+      ],
+      "section": "4.1.3 Shunting operation",
+      "subtype": null,
+      "text": "It shall be possible to manually select Shunting from Stand By operation, Full Supervision operation or Partial Supervision operation (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0049"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0052",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.1.3.4a",
+      "modality": "may",
+      "note": "",
+      "parts": [
+        "Automatic transfer to Shunting may be from Full Supervision operation status at any speed lower than or equal to the supervised shunting speed based on trackside information.",
+        "Automatic transfer to Shunting may be from Partial Supervision operation status at any speed lower than or equal to the supervised shunting speed based on trackside information."
+      ],
+      "section": "4.1.3 Shunting operation",
+      "subtype": null,
+      "text": "Automatic transfer to Shunting may be from Full Supervision operation and Partial Supervision operation status at any speed lower than or equal to the supervised shunting speed based on trackside information. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0050"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0050"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0053",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.3.4b",
+      "modality": "shall",
+      "note": "\"authomatic\" is spelled as in the source document.",
+      "parts": [],
+      "section": "4.1.3 Shunting operation",
+      "subtype": null,
+      "text": "Before authomatic transition to Shunting, ETCS shall request confirmation from the driver. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0051"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0054",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.3.5a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.3 Shunting operation",
+      "subtype": null,
+      "text": "ETCS shall supervise Shunting operation to a permitted national speed value. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0052"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0052"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0055",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.3.5b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.3 Shunting operation",
+      "subtype": null,
+      "text": "The supervised Shunting speed shall be indicated to the driver on request (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0053"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0056",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.3.6",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.3 Shunting operation",
+      "subtype": null,
+      "text": "It shall be possible to apply the train trip function, if the shunting movement passes a signal showing \"danger for shunting\". (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0054"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0057",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.3.8a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.3 Shunting operation",
+      "subtype": null,
+      "text": "Exit from Shunting shall only be possible when the train is stationary. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0055"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0058",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.3.8b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.3 Shunting operation",
+      "subtype": null,
+      "text": "Exit from Shunting shall take place when the driver selects exit from shunting. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0056"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0059",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.4.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.4 Partial Supervision",
+      "subtype": null,
+      "text": "Partial Supervision shall be selected either by the Driver, or by information received from track-to-train transmission. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0057"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0060",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.4.2a",
+      "modality": "shall",
+      "note": "Source PDF contains 'specifiedthe' without a space.",
+      "parts": [],
+      "section": "4.1.4 Partial Supervision",
+      "subtype": null,
+      "text": "If acknowledgement is specifiedthe driver shall acknowledge transfer from Full Supervision to Partial Supervision within 5 seconds (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0058"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0061",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.4.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.4 Partial Supervision",
+      "subtype": null,
+      "text": "Partial Supervision shall be indicated on the DMI. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0059"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0062",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.4.4a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.4 Partial Supervision",
+      "subtype": null,
+      "text": "In Partial Supervision the train shall be supervised according to train speed and distance data available. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0060",
+        "2007-ertms:R0091"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0060"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0063",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.4.4b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.4 Partial Supervision",
+      "subtype": null,
+      "text": "The train shall have the capability of being supervised to a ceiling speed. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0061"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0064",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.1.4.4c",
+      "modality": "shall",
+      "note": "Refers to the ceiling speed in 4.1.4.4b.",
+      "parts": [
+        "This ceiling speed shall not be shown continually on the DMI",
+        "This ceiling speed may be shown momentarily when selected by the driver."
+      ],
+      "section": "4.1.4 Partial Supervision",
+      "subtype": null,
+      "text": "This ceiling speed shall not be shown continually on the DMI but may be shown momentarily when selected by the driver. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0062"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0062"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0065",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.4.6",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.4 Partial Supervision",
+      "subtype": null,
+      "text": "The train shall leave Partial Supervision when the trainborne equipment is not operative any longer, when Shunting is selected or when Full Supervision is available. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0063"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0066",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.4.7",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.4 Partial Supervision",
+      "subtype": null,
+      "text": "It shall be possible to order a train trip when passing a stop signal (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0064"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0064"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0067",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.5.1a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.5 Full Supervision operation",
+      "subtype": null,
+      "text": "Transferring to Full Supervision shall occur automatically when a movement authority and all other necessary information is received through track-to-train transmission. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0065"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0068",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.5.1b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.5 Full Supervision operation",
+      "subtype": null,
+      "text": "It shall be possible for the trackside to ask a driver for confirmation about the occupancy of the track ahead before sending a Full Supervision movement authority. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0066"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0066"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0069",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.5.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.5 Full Supervision operation",
+      "subtype": null,
+      "text": "Full Supervision shall provide supervision of speed and distance. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0067"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0070",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.5.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.5 Full Supervision operation",
+      "subtype": null,
+      "text": "The trainborne equipment shall remain in Full Supervision until the trainborne equipment is not active any longer, when Shunting is selected or when Partial Supervision information is received. (M )",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0068"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0071",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.6.1a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.6 Isolation of ETCS trainborne equipment",
+      "subtype": null,
+      "text": "The ETCS trainborne equipment shall be capable of being isolated. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0069"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0069"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0072",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.6.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.6 Isolation of ETCS trainborne equipment",
+      "subtype": null,
+      "text": "When the ETCS trainborne equipment is isolated, the system shall not show any ETCS information other than the fact that the system is isolated.(M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0070"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0073",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.6.6",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.6 Isolation of ETCS trainborne equipment",
+      "subtype": null,
+      "text": "Isolation of the ETCS trainborne equipment shall disconnect the ETCS trainborne equipment from the vehicle braking system. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0071"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0074",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.7.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.7 Compatibility with existing train control and protection systems",
+      "subtype": null,
+      "text": "The ETCS trainborne equipment shall be capable of receiving information from the national train control systems by means of the STM. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0072"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0072"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0075",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.7.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.7 Compatibility with existing train control and protection systems",
+      "subtype": null,
+      "text": "The DMI shall display or be compatible with information from national train control systems.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0073"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0076",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "4.1.7.2",
+      "modality": "may",
+      "note": "Second sentence of 4.1.7.2; clarifies the first sentence and carries the (M) marker.",
+      "parts": [],
+      "section": "4.1.7 Compatibility with existing train control and protection systems",
+      "subtype": null,
+      "text": "This may mean displaying the information shown by the national system. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0073"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0077",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.8.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.8. Unfitted Line Operation",
+      "subtype": null,
+      "text": "Unfitted operation shall be possible if ordered by trackside (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0074"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0078",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.8.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.8. Unfitted Line Operation",
+      "subtype": null,
+      "text": "Unfitted operation shall be possible if selected by the driver at start up (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0075"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0079",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.8.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.8. Unfitted Line Operation",
+      "subtype": null,
+      "text": "The on board shall supervise the train against a ceiling speed (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0076"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0080",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.8.4",
+      "modality": "none",
+      "note": "Bullet list in original document; carries (M) marker.",
+      "parts": [],
+      "section": "4.1.8. Unfitted Line Operation",
+      "subtype": null,
+      "text": "The ceiling speed value for the unfitted operation is determined by the lower value out of • Maximum train speed • National value for unfitted operation (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0077"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0081",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.1.8.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.1.8. Unfitted Line Operation",
+      "subtype": null,
+      "text": "The onboard shall be capable to switch to another ETCS status when transmitted from trackside (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0078"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0078"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0082",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.1 Infrastructure data collection",
+      "subtype": null,
+      "text": "The ETCS on-board shall be capable of receiving track description from the trackside. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0079"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0083",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.1.3a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.1 Infrastructure data collection",
+      "subtype": null,
+      "text": "It shall be possible to send information on adhesion conditions from trackside. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0080"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0080"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0084",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.2.1.3b",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "It shall also be possible, to allow the driver to change the adhesion conditions",
+        "in this case information from trackside has priority."
+      ],
+      "section": "4.2.1 Infrastructure data collection",
+      "subtype": null,
+      "text": "It shall also be possible, to allow the driver to change the adhesion conditions; in this case information from trackside has priority. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0081"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0085",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.1.4a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.1 Infrastructure data collection",
+      "subtype": null,
+      "text": "The trackside shall be able to send information for the calculation of speed profiles. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0082"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0082"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0086",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.1.4b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.1 Infrastructure data collection",
+      "subtype": null,
+      "text": "If track data at least to the location where the relevant movement authority ends are not available on-board, the movement authority shall be rejected. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0083"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0083"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0087",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.1.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.1 Infrastructure data collection",
+      "subtype": null,
+      "text": "Track to train transmission shall provide the capability to send different speed profiles for specific train categories. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0084"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0088",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.2.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.2 End of movement authority",
+      "subtype": null,
+      "text": "The ETCS trainborne equipment shall supervise the end of movement authority, if this information is available on-board. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0085"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0085"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0089",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.2.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.2 End of movement authority",
+      "subtype": null,
+      "text": "The target distance to be displayed on the DMI shall be based on the most restrictive braking curve. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0086"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0090",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.2.2.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "Together with the movement authority, the on board shall be able to receive one or more time-out(s) for certain sections of the movement authority",
+        "shorten the movement authority accordingly when a time out expires"
+      ],
+      "section": "4.2.2 End of movement authority",
+      "subtype": null,
+      "text": "Together with the movement authority, the on board shall be able to receive one or more time-out(s) for certain sections of the movement authority, and shorten the movement authority accordingly when a time out expires. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0087"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0091",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.3.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.3 Supervision of driving into a section of track which could be occupied (On Sight operation)",
+      "subtype": null,
+      "text": "Using train data and infrastructure data, braking curves shall be calculated taking into account the target information but not the location of vehicles occupying the track. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0088"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0088"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0092",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.3.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.3 Supervision of driving into a section of track which could be occupied (On Sight operation)",
+      "subtype": null,
+      "text": "The ceiling speed level for the movement authority shall be defined as data National Value. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0089"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0093",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.3.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.3 Supervision of driving into a section of track which could be occupied (On Sight operation)",
+      "subtype": null,
+      "text": "Before entering an occupied track, a driver acknowledgement shall be requested . (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0090"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0094",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.3.6a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.3 Supervision of driving into a section of track which could be occupied (On Sight operation)",
+      "subtype": null,
+      "text": "The train shall be supervised according to train speed data available. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0095",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.2.3.6b",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "The train shall, as a minimum, be supervised to a ceiling speed",
+        "the supervised speed shall not be shown on the DMI unless selected by the driver"
+      ],
+      "section": "4.2.3 Supervision of driving into a section of track which could be occupied (On Sight operation)",
+      "subtype": null,
+      "text": "The train shall, as a minimum, be supervised to a ceiling speed; the supervised speed shall not be shown on the DMI unless selected by the driver. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0092",
+        "2007-ertms:R0148"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0092",
+        "2007-ertms:R0148"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0096",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.3.6c",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.3 Supervision of driving into a section of track which could be occupied (On Sight operation)",
+      "subtype": null,
+      "text": "The target distance shall not be shown on the DMI unless selected by the driver. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0093"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0093"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0097",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.2.3.6.d",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.2.3 Supervision of driving into a section of track which could be occupied (On Sight operation)",
+      "subtype": null,
+      "text": "On request of the RBC, the driver shall have the possibility to confirm that the track ahead of him until the end of the on sight section is clear (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0094"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0098",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.1 Static train speed profile calculation",
+      "subtype": null,
+      "text": "ETCS shall collect all relevant information concerning train and line speed. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0095"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0099",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.1.2a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.1 Static train speed profile calculation",
+      "subtype": null,
+      "text": "ETCS shall calculate the permitted speed for the train for all locations of the authorised movement. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0096"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0100",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.1.2b",
+      "modality": "shall",
+      "note": "Refers to the static train speed profile calculated in 4.3.1.2a.",
+      "parts": [],
+      "section": "4.3.1 Static train speed profile calculation",
+      "subtype": null,
+      "text": "This static train speed profile shall also respect maximum line speed and track speed and special speed levels for special classes of trains. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0097"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0101",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "4.3.1.4a",
+      "modality": "none",
+      "note": "No modal verb (uses present tense 'calculates'), marked with (M) in the document.",
+      "parts": [],
+      "section": "4.3.1 Static train speed profile calculation",
+      "subtype": null,
+      "text": "The ETCS trainborne equipment calculates the static train speed profile on the basis of infrastructure data and train data. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0098"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0102",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.2.1a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.2 Dynamic train speed profile calculation",
+      "subtype": null,
+      "text": "Based on all relevant data, the ETCS shall calculate an emergency braking curve and a service braking curve (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0099"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0103",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.2.1b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.2 Dynamic train speed profile calculation",
+      "subtype": null,
+      "text": "It shall be possible to permit/inhibit the service brake intervention by trackside (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0104",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.2.2a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.2 Dynamic train speed profile calculation",
+      "subtype": null,
+      "text": "When changing to a lower speed level, the front end of the train shall respect the dynamic train speed profile. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0100"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0105",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.2.2b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.2 Dynamic train speed profile calculation",
+      "subtype": null,
+      "text": "When changing to a higher speed level the rear end of the train shall respect the static train speed profile. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0101"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0101"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0106",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.2.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.2 Dynamic train speed profile calculation",
+      "subtype": null,
+      "text": "It shall be possible to define certain locations (e.g. tunnels) where speed increase is related to the front of the train. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0102"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0107",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.2.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.2 Dynamic train speed profile calculation",
+      "subtype": null,
+      "text": "The braking curves shall ensure that the train complies with its speed requirements. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0103"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0108",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.2.7",
+      "modality": "shall",
+      "note": "Safety-related functional requirement.",
+      "parts": [],
+      "section": "4.3.2 Dynamic train speed profile calculation",
+      "subtype": null,
+      "text": "Where failure to apply the full service brake is detected the emergency brake shall stop the train in rear of the danger point. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0104"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0109",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.3.1a",
+      "modality": "shall",
+      "note": "Alternative continues in 4.3.3.1b ('or given from the trackside.').",
+      "parts": [],
+      "section": "4.3.3 Release speed calculation",
+      "subtype": null,
+      "text": "The release speed shall be calculated on board, based on either: (M)\n- safety distance and overlap\n- accuracy of odometry\n- deceleration performance of the train, etc\nor",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0110",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.3.1b",
+      "modality": "shall",
+      "note": "Continues 4.3.3.1a: 'The release speed shall be calculated on board, ... or given from the trackside.'",
+      "parts": [],
+      "section": "4.3.3 Release speed calculation",
+      "subtype": null,
+      "text": "given from the trackside.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0111",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.3.1b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.3 Release speed calculation",
+      "subtype": null,
+      "text": "The release speed given from the trackside shall take priority over the release speed calculated on board.(M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0112",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.3.2c",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.3 Release speed calculation",
+      "subtype": null,
+      "text": "The release speed shall be indicated on the DMI. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0106"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0113",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.3.2d",
+      "modality": "shall",
+      "note": "Safety-related functional requirement.",
+      "parts": [],
+      "section": "4.3.3 Release speed calculation",
+      "subtype": null,
+      "text": "If the release speed is calculated on board it shall ensure that the train will stop before reaching the danger point (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0107"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0114",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.3.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.3 Release speed calculation",
+      "subtype": null,
+      "text": "When the train is stationary or after a certain time (e.g. the time for \"route releasing\" of the overlap, the release speed calculation shall be based on the distance to the danger point (if calculated on-board).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0108"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0115",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.3.3",
+      "modality": "shall",
+      "note": "'this change' refers to basing the release speed calculation on the distance to the danger point when the train is stationary or after a certain time (first sentence of 4.3.3.3).",
+      "parts": [],
+      "section": "4.3.3 Release speed calculation",
+      "subtype": null,
+      "text": "The condition for this change shall be defined for each target as infrastructure data. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0108"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0116",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.3.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.3 Release speed calculation",
+      "subtype": null,
+      "text": "Each railway shall have the possibility of allowing a different release speed for every signal. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0109"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0117",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.4.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.4 Train location",
+      "subtype": null,
+      "text": "The ETCS trainborne equipment shall be able to determine the location of the entire train. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0110"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0118",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.4.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.4 Train location",
+      "subtype": null,
+      "text": "On lines fitted with RBC, the ETCS trainborne equipment shall be able to transmit the location of the entire train to the RBC. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0111"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0119",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.4.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.4 Train location",
+      "subtype": null,
+      "text": "The train location calculation shall take into account error of odometry. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0112"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0120",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.5.1a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.5 Speed calculation and indication",
+      "subtype": null,
+      "text": "Actual speed shall be indicated on the DMI (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0113"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0121",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "4.3.5.2",
+      "modality": "shall",
+      "note": "Consistency/safety constraint between displayed speed and supervised speed; could also be classified as NFR/OT or FR.",
+      "parts": [],
+      "section": "4.3.5 Speed calculation and indication",
+      "subtype": "SA",
+      "text": "There shall be no discrepancy between the speed shown to the driver and the speed used for supervision of movement authorities and speed limits, function (4.3.7.). (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0114"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0114"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0122",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "4.3.6.3",
+      "modality": "shall",
+      "note": "Usability/operational requirement on the DMI indication; could also be considered FR.",
+      "parts": [],
+      "section": "4.3.6 Indication displayed on the DMI",
+      "subtype": "US",
+      "text": "The indication provided shall enable the driver to drive at the permitted speed without receiving a warning and without intervention of ETCS. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0115"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0123",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.6.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.6 Indication displayed on the DMI",
+      "subtype": null,
+      "text": "The driver shall know the distance to the next point defining the indicated braking curve and the permitted speed allowed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0116"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0124",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.6.4",
+      "modality": "shall",
+      "note": "Subject 'This' refers to the distance to the next point defining the indicated braking curve and the permitted speed allowed (from the preceding sentence of 4.3.6.4).",
+      "parts": [],
+      "section": "4.3.6 Indication displayed on the DMI",
+      "subtype": "US",
+      "text": "This shall be shown to the driver in a way that is understandable and logical. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0116"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0125",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.6.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.6 Indication displayed on the DMI",
+      "subtype": null,
+      "text": "Visual and acoustic warnings to the driver about possible intervention from ETCS shall be given to enable the driver to react and avoid intervention. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0117"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0117"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0126",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.6.6",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.6 Indication displayed on the DMI",
+      "subtype": null,
+      "text": "The driver shall have the possibility to select the language, this does not concern non pre-defined texts sent from the trackside. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0118"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0127",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.7.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.7 Supervision of movement authorities and speed limits",
+      "subtype": null,
+      "text": "A train shall be supervised to its static and dynamic train speed profiles. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0119"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0128",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.7.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.7 Supervision of movement authorities and speed limits",
+      "subtype": null,
+      "text": "Within the braking curve area, a warning shall be given to the driver to enable him to react and avoid intervention from ETCS equipment at least 5 sec. before the intervention. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0120"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0120"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0129",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.3.7.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "If the train or the shunting movement exceeds the permitted ceiling speed by a certain harmonised margin, the trainborne equipment shall execute a brake intervention until the actual speed does not exceed permitted speed",
+        "then the driver shall be able to release the brake"
+      ],
+      "section": "4.3.7 Supervision of movement authorities and speed limits",
+      "subtype": null,
+      "text": "If the train or the shunting movement exceeds the permitted ceiling speed by a certain harmonised margin, the trainborne equipment shall execute a brake intervention until the actual speed does not exceed permitted speed; then the driver shall be able to release the brake (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0121"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0130",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.7.4b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.7 Supervision of movement authorities and speed limits",
+      "subtype": null,
+      "text": "The driver shall be able to release an ETCS emergency brake application when stationary. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0122"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0122"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0131",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.7.4c",
+      "modality": "may",
+      "note": "",
+      "parts": [],
+      "section": "4.3.7 Supervision of movement authorities and speed limits",
+      "subtype": null,
+      "text": "If decided by a national value, the driver may release the ETCS emergency brake when the actual speed is below the permitted speed. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0123"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0132",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.9.1a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.9 Roll away and reverse movement protection",
+      "subtype": null,
+      "text": "To protect a traction unit from roll away and unwanted reverse movements the trainborne equipment shall monitor the direction of movement in relation to the permitted direction. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0124"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0133",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.9.1b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.9 Roll away and reverse movement protection",
+      "subtype": null,
+      "text": "The trainborne equipment shall apply the emergency brake after a distance, defined by a national value, is travelled by the train. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0125"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0134",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.9.1c",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.9 Roll away and reverse movement protection",
+      "subtype": null,
+      "text": "The roll away/reverse movement intervention shall be indicated on the DMI. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0126"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0135",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.9.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.9 Roll away and reverse movement protection",
+      "subtype": null,
+      "text": "When the traction unit has come to a standstill, the driver shall be able to release the emergency brake. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0127"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0136",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.9.3",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "4.3.9 Roll away and reverse movement protection",
+      "subtype": null,
+      "text": "After releasing the emergency brake ETCS will provide the supervision appertaining when roll away protection was initiated (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0128"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0137",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.9.4",
+      "modality": "shall",
+      "note": "Subject 'this function' refers to Roll away and reverse movement protection (4.3.9).",
+      "parts": [],
+      "section": "4.3.9 Roll away and reverse movement protection",
+      "subtype": null,
+      "text": "When using more than one traction unit this function shall be disabled in all but the leading traction unit. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0129"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0129"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0138",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "All data entered, received or indicated to the driver shall be recorded onboard.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0130"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0130"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0139",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "All data shall be related to UTC (Universal Time Corrected) and a reference point. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0130"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0130"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0140",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "4.3.10.3",
+      "modality": "shall",
+      "note": "Quality requirement specifying recording accuracy.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": "OT",
+      "text": "Information shall be recorded to an accuracy which enables a clear view of the functioning of ETCS and way the traction unit has been driven. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0131"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0141",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "4.3.10.4a",
+      "modality": "shall",
+      "note": "Interface/standardisation constraint and data transmission capability.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": "OT",
+      "text": "Standardised output interfaces shall enable transmission of information recorded to other media for investigation(M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0132"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0142",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "4.3.10.5",
+      "modality": "will",
+      "note": "Introductory sentence for the two retention period levels in 4.3.10.5.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": "OT",
+      "text": "The retention period for the recorded data will be different and two levels are foreseen: (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0133"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0133"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0143",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "Data to enable investigation of accidents need only be stored for at least 24 hours",
+        "Data to enable investigation of accidents shall be very detailed"
+      ],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": "OT",
+      "text": "1. Data to enable investigation of accidents need only be stored for at least 24 hours, and shall be very detailed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0133"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0133"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0144",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": "OT",
+      "text": "2. Operational data to enable assessment of driver performance shall be stored for at least one week.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0133"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0133"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0145",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.7",
+      "modality": "none",
+      "note": "Depends on 4.3.10.7 lead-in: 'The following information shall be recorded: (M)'.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "1. any transition of Level and of operational status,",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0146",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.7",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "2. The driver’s confirmation of transition to shunting shall be recorded.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0147",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.7",
+      "modality": "none",
+      "note": "Depends on 4.3.10.7 lead-in: 'The following information shall be recorded: (M)'.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "3. train supervision data and information received from national train control systems,",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0148",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.7",
+      "modality": "none",
+      "note": "Depends on 4.3.10.7 lead-in: 'The following information shall be recorded: (M)'. Note: '3.' is present inside item 4 in the source document.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "4. 3. actual speed",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0149",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.7",
+      "modality": "none",
+      "note": "Depends on 4.3.10.7 lead-in: 'The following information shall be recorded: (M)'.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "5. full service brake intervention,",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0150",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.7",
+      "modality": "none",
+      "note": "Depends on 4.3.10.7 lead-in: 'The following information shall be recorded: (M)'.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "6. emergency brake intervention,",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0151",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.7",
+      "modality": "none",
+      "note": "Depends on 4.3.10.7 lead-in: 'The following information shall be recorded: (M)'.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "7. applying the train trip function,",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0152",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.7",
+      "modality": "none",
+      "note": "Depends on 4.3.10.7 lead-in: 'The following information shall be recorded: (M)'.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "8. selection of the override control,",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0153",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.7",
+      "modality": "none",
+      "note": "Depends on 4.3.10.7 lead-in: 'The following information shall be recorded: (M)'.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "9. override of the route suitability function,",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0154",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.7",
+      "modality": "none",
+      "note": "Depends on 4.3.10.7 lead-in: 'The following information shall be recorded: (M)'.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "10. isolation of on board ETCS equipment.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0155",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.3.10.7",
+      "modality": "none",
+      "note": "Depends on 4.3.10.7 lead-in: 'The following information shall be recorded: (M)'. Note: 'recieved' is spelled as in the source document.",
+      "parts": [],
+      "section": "4.3.10 Recording the ETCS information",
+      "subtype": null,
+      "text": "11. Data entered, recieved or indicated to the driver",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0156",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.4.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.4.1 Using multiple traction units",
+      "subtype": null,
+      "text": "It shall be possible to use multiple traction units without isolating the ETCS trainborne equipment on traction unit(s) with an in-operative cab. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0135"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0157",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.4.1.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.4.1 Using multiple traction units",
+      "subtype": null,
+      "text": "Information received shall not influence the traction unit(s) with in-operative cabs. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0136"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0158",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.4.1.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.4.1 Using multiple traction units",
+      "subtype": null,
+      "text": "The train trip function (4.6.12.) shall be suppressed in traction unit(s) with in-operative cabs. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0137"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0137"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0159",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.4.2.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.4.2 Using tandem traction units",
+      "subtype": null,
+      "text": "It shall be possible to use tandem traction units without isolating the ETCS trainborne equipment on the tandem traction unit. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0138"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0138"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0160",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.4.2.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.4.2 Using tandem traction units",
+      "subtype": null,
+      "text": "The train trip function (4.6.12.) shall be suppressed on the tandem traction unit. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0139"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0139"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0161",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.4.2.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.4.2 Using tandem traction units",
+      "subtype": null,
+      "text": "The driver shall enter the driver ID (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0140"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0140"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0162",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.4.7.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.4.7 Train reversing",
+      "subtype": null,
+      "text": "It shall be possible to drive the train backwards in a supervised way (speed and distance) according to information received from trackside (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0141"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0163",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.5.2.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.5.2 Passing a stop signal with restricted movement authority",
+      "subtype": null,
+      "text": "The train speed shall be at or below a speed specified by a national value. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0142"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0164",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.5.2.2a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.5.2 Passing a stop signal with restricted movement authority",
+      "subtype": null,
+      "text": "The driver shall select an override control according to the permission received. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0143"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0143"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0165",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.5.2.2b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.5.2 Passing a stop signal with restricted movement authority",
+      "subtype": "SA",
+      "text": "The override control shall be protected against inadvertent operation. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0144"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0166",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.5.2.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.5.2 Passing a stop signal with restricted movement authority",
+      "subtype": null,
+      "text": "When the train passes the stop signal, the train trip function shall be suppressed. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0145"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0167",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.5.2.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.5.2 Passing a stop signal with restricted movement authority",
+      "subtype": null,
+      "text": "Actual speed shall still be shown on the DMI. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0146"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0146"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0168",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.5.2.5a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.5.2 Passing a stop signal with restricted movement authority",
+      "subtype": null,
+      "text": "A special indication shall be shown on the DMI. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0147"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0147"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0169",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.5.2.5b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.5.2 Passing a stop signal with restricted movement authority",
+      "subtype": null,
+      "text": "The supervised speed shall not be shown on the DMI. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0170",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.5.2.7",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.5.2 Passing a stop signal with restricted movement authority",
+      "subtype": null,
+      "text": "The train shall be capable of receiving any track-to-train information intended and relevant for this train including movement authority. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0149"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0171",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.6.4.1a",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "If supervised by an RBC it shall be possible to command an emergency stop to all trains in a particular area",
+        "If supervised by an RBC it shall be possible to command an emergency stop to a specific train"
+      ],
+      "section": "4.6.4 Emergency stop to train(s)",
+      "subtype": null,
+      "text": "If supervised by an RBC it shall be possible to command an emergency stop to all trains in a particular area or to a specific train (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0150"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0150"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0172",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.4.1b",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.6.4 Emergency stop to train(s)",
+      "subtype": null,
+      "text": "It shall be possible to command an immediate train stop. (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0151"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0173",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.4.1c",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.6.4 Emergency stop to train(s)",
+      "subtype": null,
+      "text": "It shall be possible to command a conditional emergency stop.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0152"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0152"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0174",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.4.1c",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.6.4 Emergency stop to train(s)",
+      "subtype": null,
+      "text": "If the train has already passed the location for the emergency stop the command shall be ignored (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0152"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0152"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0175",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.4.7",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.6.4 Emergency stop to train(s)",
+      "subtype": null,
+      "text": "When a train has received an emergency stop ETCS shall command the emergency brake. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0153"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0153"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0176",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.4.8",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.6.4 Emergency stop to train(s)",
+      "subtype": null,
+      "text": "The emergency stop shall be indicated to the driver on the DMI. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0154"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0154"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0177",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.11.1a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.6.11 Route suitability",
+      "subtype": null,
+      "text": "It shall be possible to prevent a train from entering a route for which it does not meet the required criteria. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0155"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0178",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.11.1c",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.6.11 Route suitability",
+      "subtype": null,
+      "text": "Route unsuitability shall be indicated on the DMI. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0156"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0179",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.11.2",
+      "modality": "shall",
+      "note": "Refers to the route suitability function (4.6.11).",
+      "parts": [],
+      "section": "4.6.11 Route suitability",
+      "subtype": null,
+      "text": "The driver shall be able to override the function when the train is stationary. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0157"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0180",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.11.3",
+      "modality": "shall",
+      "note": "Refers to the route suitability function (4.6.11).",
+      "parts": [],
+      "section": "4.6.11 Route suitability",
+      "subtype": null,
+      "text": "After overriding this function the movement authority shall be re-established. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0158"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0181",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.12.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.6.12 Train trip",
+      "subtype": null,
+      "text": "When a traction unit passes a stop-signal the emergency brake shall be triggered. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0159"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0182",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.12.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.6.12 Train trip",
+      "subtype": null,
+      "text": "Operation of the train trip shall be indicated on the DMI. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0160"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0160"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0183",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.12.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.6.12 Train trip",
+      "subtype": null,
+      "text": "The emergency brake shall be applied until the traction unit is stationary. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0161"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0161"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0184",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.12.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.6.12 Train trip",
+      "subtype": null,
+      "text": "When the traction unit is stationary the driver shall be required to acknowledge the train trip condition.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0162"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0185",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.12.4",
+      "modality": "will",
+      "note": "Refers to the driver's acknowledgement of the train trip condition.",
+      "parts": [],
+      "section": "4.6.12 Train trip",
+      "subtype": null,
+      "text": "This acknowledgement will release the emergency brake. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0162"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0186",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.12.5a",
+      "modality": "shall",
+      "note": "Refers to the acknowledgement of the train trip condition.",
+      "parts": [],
+      "section": "4.6.12 Train trip",
+      "subtype": null,
+      "text": "After the acknowledgement the driver shall be able to continue the movement (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0163"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0187",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.6.12.5b",
+      "modality": "shall",
+      "note": "Refers to the acknowledgement of the train trip condition.",
+      "parts": [],
+      "section": "4.6.12 Train trip",
+      "subtype": null,
+      "text": "After the acknowledgement the train shall be able to be driven backwards for a certain distance defined by national value (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0164"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0188",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.7.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.7.1 Train identification",
+      "subtype": null,
+      "text": "The ETCS trainborne equipment shall transmit its own train identification to the RBC. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0165"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0189",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.7.1.4",
+      "modality": "shall",
+      "note": "Format/length constraint on the train running number.",
+      "parts": [],
+      "section": "4.7.1 Train identification",
+      "subtype": "OT",
+      "text": "The train running number shall consist of a maximum of 8 numeric digits. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0166"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0166"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0190",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.7.3.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.7.3 Geographical position of the train",
+      "subtype": null,
+      "text": "On demand, the position of the front end of the train at the time of the demand shall be indicated on the DMI.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0167"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0191",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.7.3.2",
+      "modality": "shall",
+      "note": "Subject ('This'): indicating the position of the front end of the train on the DMI on demand.",
+      "parts": [],
+      "section": "4.7.3 Geographical position of the train",
+      "subtype": null,
+      "text": "This shall be possible while the train is moving or stationary. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0167"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0192",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.8.1.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.8.1 Control of pantograph and power supply",
+      "subtype": null,
+      "text": "The ETCS on-board shall be capable of receiving information about pantograph and power supply from the trackside. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0168"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0193",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.8.1.5a",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.8.1 Control of pantograph and power supply",
+      "subtype": null,
+      "text": "The ETCS trainborne equipment shall indicate on the DMI the information regarding pantograph and power supply. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0169"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0194",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.8.1.6",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.8.1 Control of pantograph and power supply",
+      "subtype": null,
+      "text": "The information regarding lowering and raising of the pantograph and opening/closing of the circuit breaker shall be provided separately and in combinations. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0170"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0195",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.8.2.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.8.2 Air tightness control",
+      "subtype": null,
+      "text": "The ETCS on-board shall be capable of receiving information regarding air tightness from the trackside. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0171"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0196",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.8.8.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.8.8 Plain text transmission",
+      "subtype": null,
+      "text": "It shall be possible to send plain text messages from track to train. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0172"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0172"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0197",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.8.8.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.8.8 Plain text transmission",
+      "subtype": null,
+      "text": "When the plain text message appears on the DMI, the driver shall be alerted. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0173"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0198",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.8.8.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.8.8 Plain text transmission",
+      "subtype": null,
+      "text": "The onboard equipment shall display plain text messages as received. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0174"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0199",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "4.8.8.6",
+      "modality": "shall",
+      "note": "Character set requirement for multi-language support; could alternatively be classified as FR or NFR-OT.",
+      "parts": [],
+      "section": "4.8.8 Plain text transmission",
+      "subtype": "US",
+      "text": "The character set used shall support different languages. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0175"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0200",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.8.9.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.8.9 Fixed text messages",
+      "subtype": null,
+      "text": "It shall be possible to send fixed text messages from track to train (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0176"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0201",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.8.9.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.8.9 Fixed text messages",
+      "subtype": null,
+      "text": "Fixed text messages shall be provided in the language selected by the driver. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0177"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0177"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0202",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.8.10.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.8.10 Management of special brakes",
+      "subtype": null,
+      "text": "It shall be possible to send information regarding the inhibition of the following different types of brake(M): • Regenerative brake, • Eddy current brake, • Magnetic shoe brake.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0178"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0203",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.8.10.2",
+      "modality": "shall",
+      "note": "Refers to information regarding the inhibition of special brakes (4.8.10.1).",
+      "parts": [],
+      "section": "4.8.10 Management of special brakes",
+      "subtype": null,
+      "text": "Information shall be shown on the DMI (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0204",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.5.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.5 Train integrity",
+      "subtype": null,
+      "text": "The ETCS on-board shall be capable of sending to the trackside train integrity information detected by a system outside ETCS . (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0179"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0205",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.5.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.5 Train integrity",
+      "subtype": null,
+      "text": "The driver shall be able to confirm the train integrity to the RBC manually.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0180"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0180"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0206",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.5.4",
+      "modality": "none",
+      "note": "Refers to the manual confirmation of train integrity by the driver to the RBC in the preceding sentence.",
+      "parts": [],
+      "section": "4.9.5 Train integrity",
+      "subtype": null,
+      "text": "The confirmation requires the train to be stationary. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0180"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0180"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0207",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.9.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.9. Train Data to be sent to trackside",
+      "subtype": null,
+      "text": "The on board shall be capable of sending train data to the trackside after confirmation by the driver, or when entering the RBC area (M).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0181"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0208",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.9.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.9. Train Data to be sent to trackside",
+      "subtype": null,
+      "text": "The following train data shall be sent from the on board to the trackside: (M) Train running number | STM ready for use | train gauge | Max. axle load | status of air tight system | type of el. power accepted | international train category | max. train speed | train length.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0182"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0209",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.10.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.10 Revocation of a Movement Authority",
+      "subtype": null,
+      "text": "It shall be possible to revoke a Movement Authority that has already been issued to a train in a co-operative way between RBC and train. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0183"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0210",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.10.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.10 Revocation of a Movement Authority",
+      "subtype": null,
+      "text": "The co-operative revocation of the MA shall be possible to a new target location, proposed from RBC. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0184"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0211",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.10.3",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.10 Revocation of a Movement Authority",
+      "subtype": null,
+      "text": "The new target location shall be checked for acceptance by the on board. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0185"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0212",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "4.9.10.4",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "If a train cannot stop at the proposed new target location it shall reject the request",
+        "If a train cannot stop at the proposed new target location it shall keep the old target location"
+      ],
+      "section": "4.9.10 Revocation of a Movement Authority",
+      "subtype": null,
+      "text": "If a train cannot stop at the proposed new target location it shall reject the request and keep the old target location. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0186"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0213",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.11.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.11 Reversing",
+      "subtype": null,
+      "text": "The Reversing function shall only be possible in one active cab which is not closed at any time during the procedure. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0187"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0214",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.11.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.11 Reversing",
+      "subtype": null,
+      "text": "Reversing shall be possible as defined by a value given with the MA (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0188"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0215",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.11.5",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.11 Reversing",
+      "subtype": null,
+      "text": "The driver shall be able to use the Reversing function without needing to re-confirm the train data. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0189"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0189"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0216",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.11.6",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.11 Reversing",
+      "subtype": null,
+      "text": "Reversing shall be supervised to a distance and speed set as National Values(M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0190"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0217",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.11.7",
+      "modality": "other",
+      "note": "Uses modal verb 'can'.",
+      "parts": [],
+      "section": "4.9.11 Reversing",
+      "subtype": null,
+      "text": "The distance supervised can be extended from the trackside. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0191"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0218",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.11.8",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.11 Reversing",
+      "subtype": null,
+      "text": "Once the train starts reversing the MA shall be cancelled. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0192"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0219",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.12.1",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.12 Handover when passing from one RBC area to another",
+      "subtype": null,
+      "text": "The train shall be able to automatically pass from one RBC area to another without driver intervention.(M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0193"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0220",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.12.2",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "4.9.12 Handover when passing from one RBC area to another",
+      "subtype": "PE",
+      "text": "If the train is equipped with two operational radios there shall be no performance penalty as a result of a transition from one RBC to another (train spacing and train speed). (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0194"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0221",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4.9.12.3",
+      "modality": "shall",
+      "note": "Functional capability under single-radio constraint; notes possible performance penalty.",
+      "parts": [],
+      "section": "4.9.12 Handover when passing from one RBC area to another",
+      "subtype": null,
+      "text": "If the train is equipped with only one operational radio, passing from one RBC to another shall still be possible but might result in a performance penalty. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0195"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0195"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0222",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5.1.3.1",
+      "modality": "shall",
+      "note": "Lead-in requirement for Options 1, 2, and 3 under 5.1.3.1; '(M)' indicates mandatory in the specification.",
+      "parts": [],
+      "section": "5.1.3 Transmission Failures",
+      "subtype": null,
+      "text": "In the event of a Transmission Failure the following reactions, shall be capable of being applied in accordance with a National Value: (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0223",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5.1.3.1",
+      "modality": "shall",
+      "note": "First sentence of Option 1 under 5.1.3.1 (reaction to a Transmission Failure).",
+      "parts": [],
+      "section": "5.1.3 Transmission Failures",
+      "subtype": null,
+      "text": "Option 1. The ETCS trainborne equipment shall immediately command the emergency brake.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0224",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5.1.3.1",
+      "modality": "shall",
+      "note": "Second sentence of Option 1 under 5.1.3.1 (reaction to a Transmission Failure).",
+      "parts": [],
+      "section": "5.1.3 Transmission Failures",
+      "subtype": null,
+      "text": "The failure shall be shown on the DMI.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0225",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5.1.3.1",
+      "modality": "shall",
+      "note": "First sentence of Option 2 under 5.1.3.1 (reaction to a Transmission Failure).",
+      "parts": [],
+      "section": "5.1.3 Transmission Failures",
+      "subtype": null,
+      "text": "Option 2. The ETCS trainborne equipment shall immediately command the full service brake.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0226",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5.1.3.1",
+      "modality": "may",
+      "note": "First sentence of Option 3 under 5.1.3.1 (reaction to a Transmission Failure).",
+      "parts": [],
+      "section": "5.1.3 Transmission Failures",
+      "subtype": null,
+      "text": "Option 3. The train may proceed unrestricted to the end of its movement authority.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0227",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "5.1.3.1",
+      "modality": "shall",
+      "note": "Second sentence of Option 3 under 5.1.3.1 (reaction to a Transmission Failure).",
+      "parts": [
+        "The indication on the DMI shall remain",
+        "the driver shall be informed about the loss of transmission"
+      ],
+      "section": "5.1.3 Transmission Failures",
+      "subtype": null,
+      "text": "The indication on the DMI shall remain, and the driver shall be informed about the loss of transmission.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2007-ertms:E0228",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5.2.1.1",
+      "modality": "shall",
+      "note": "'(M)' indicates mandatory in the specification.",
+      "parts": [],
+      "section": "5.2 On board equipment failures",
+      "subtype": null,
+      "text": "If there are failures of the trainborne equipment which compromise the safety of train supervision, the ETCS trainborne equipment shall immediately command the brake and bring the train to a stop. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0197"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0197"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0229",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5.2.1.2a",
+      "modality": "shall",
+      "note": "'(M)' indicates mandatory in the specification.",
+      "parts": [],
+      "section": "5.2 On board equipment failures",
+      "subtype": null,
+      "text": "The occurrence of a failure shall be displayed on the DMI. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0198"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0198"
+      ]
+    },
+    {
+      "id": "2007-ertms:E0230",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5.2.1.2c",
+      "modality": "shall",
+      "note": "Refers to the on-board equipment failure / restriction on performance in 5.2; '(M)' indicates mandatory in the specification.",
+      "parts": [],
+      "section": "5.2 On board equipment failures",
+      "subtype": null,
+      "text": "In ETCS with RBC this restriction on performance shall, if possible be transmitted to the RBC. (M)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2007-ertms:R0199"
+      ],
+      "gabarito_ids": [
+        "2007-ertms:R0199"
+      ]
+    }
+  ],
+  "open_items": [],
+  "validation": {
+    "problems": [
+      "duplicado de 2007-ertms:E0224: \"The failure shall be shown on the DMI.\""
+    ],
+    "coverage": {
+      "declared": {
+        "sections": [
+          "1. Introduction",
+          "3.1 Basic functioning",
+          "3.2 Application levels",
+          "3.7 Operation with existing national train control systems",
+          "3.9 Operational states",
+          "3.10 National values",
+          "3.11 Default values for the national values",
+          "4.1.1 On Board Equipment self Test",
+          "4.1.2 Train and driver Data Entry",
+          "4.1.3 Shunting operation",
+          "4.1.4 Partial Supervision",
+          "4.1.5 Full Supervision operation",
+          "4.1.6 Isolation of ETCS trainborne equipment",
+          "4.1.7 Compatibility with existing train control and protection systems",
+          "4.1.8. Unfitted Line Operation",
+          "4.2.1 Infrastructure data collection",
+          "4.2.2 End of movement authority",
+          "4.2.3 Supervision of driving into a section of track which could be occupied (On Sight operation)",
+          "4.3.1 Static train speed profile calculation",
+          "4.3.2 Dynamic train speed profile calculation",
+          "4.3.3 Release speed calculation",
+          "4.3.4 Train location",
+          "4.3.5 Speed calculation and indication",
+          "4.3.6 Indication displayed on the DMI",
+          "4.3.7 Supervision of movement authorities and speed limits",
+          "4.3.9 Roll away and reverse movement protection",
+          "4.3.10 Recording the ETCS information",
+          "4.4.1 Using multiple traction units",
+          "4.4.2 Using tandem traction units",
+          "4.4.7 Train reversing",
+          "4.5.2 Passing a stop signal with restricted movement authority",
+          "4.6.4 Emergency stop to train(s)",
+          "4.6.11 Route suitability",
+          "4.6.12 Train trip",
+          "4.7.1 Train identification",
+          "4.7.3 Geographical position of the train",
+          "4.8.1 Control of pantograph and power supply",
+          "4.8.2 Air tightness control",
+          "4.8.8 Plain text transmission",
+          "4.8.9 Fixed text messages",
+          "4.8.10 Management of special brakes",
+          "4.9.5 Train integrity",
+          "4.9.9. Train Data to be sent to trackside",
+          "4.9.10 Revocation of a Movement Authority",
+          "4.9.11 Reversing",
+          "4.9.12 Handover when passing from one RBC area to another",
+          "5.1.3 Transmission Failures",
+          "5.2 On board equipment failures"
+        ],
+        "last_section": "5.2"
+      },
+      "secoes_declaradas_sem_requisitos": [],
+      "secoes_do_xml_sem_requisitos": {}
+    },
+    "lista_xml": {
+      "n_referencia": 197,
+      "encontrados": 193,
+      "encontrados_inteiros": 182,
+      "encontrados_divididos": 11,
+      "recall": 0.98,
+      "faltando": [
+        {
+          "id": "2007-ertms:R0007",
+          "text": "The following definitions shall apply for the ETCS application levels: Level 0: ETCS active for limited train control function; trackside not fitted with any train control system or fitted with a train control system for which no STM is available onboard. Level 1: Basic track to train information via intermittent transmission media, e.g. balises. This information can be supported by infill, transmitted via balise, loop or radio. Level 2: Basic track to train and train to track information via continuous transmission media, i.e. radio. The train detection is provided by trackside. Level 3: Same as level 2 except that train integrity is provided by onboard and therefore trackside. train detection is optional. Level STM (Specific Transmission Module): Track to train information provided by national system. Onboard functions provided by national system (STM) in co-operation with onboard ETCS.",
+          "class": "FR",
+          "best_score": 0.22
+        },
+        {
+          "id": "2007-ertms:R0105",
+          "text": "The release speed shall be calculated on board, based on either: safety distance and overlap accuracy of odometry deceleration performance of the train, etc or given from the trackside. The release speed given from the trackside shall take priority over the release speed calculated on board.",
+          "class": "FR",
+          "best_score": 0.79
+        },
+        {
+          "id": "2007-ertms:R0134",
+          "text": "The following information shall be recorded: any transition of Level and of operational status the driver's confirmation of transition to shunting train supervision data and information received from national train control systems actual speed full service brake intervention emergency brake intervention applying the train trip function selection of the override control override of the route suitability function isolation of on board ETCS equipmen data entered, recieved or indicated to the driver",
+          "class": "FR",
+          "best_score": 0.29
+        },
+        {
+          "id": "2007-ertms:R0196",
+          "text": "In the event of a Transmission Failure the following reactions, shall be capable of being applied in accordance with a National Value: Option 1. The ETCS trainborne equipment shall immediately command the emergency brake. The failure shall be shown on the DMI. Option 2. The ETCS trainborne equipment shall immediately command the full service brake. The failure shall be shown on the DMI. Option 3. The train may proceed unrestricted to the end of its movement authority. The indication on the DMI shall remain, and the driver shall be informed about the loss of transmission.",
+          "class": "NFR",
+          "best_score": 0.54
+        }
+      ],
+      "so_na_extracao": [
+        {
+          "id": "2007-ertms:E0001",
+          "text": "The applicable requirements stated in ETCS SRS and lower level mandatory specifications shall be respected."
+        },
+        {
+          "id": "2007-ertms:E0002",
+          "text": "If implemented, the applicable requirements stated in ETCS SRS and lower level mandatory specifications shall be respected."
+        },
+        {
+          "id": "2007-ertms:E0007",
+          "text": "The following definitions shall apply for the ETCS application levels: (M)"
+        },
+        {
+          "id": "2007-ertms:E0094",
+          "text": "The train shall be supervised according to train speed data available. (M)"
+        },
+        {
+          "id": "2007-ertms:E0103",
+          "text": "It shall be possible to permit/inhibit the service brake intervention by trackside (M)."
+        },
+        {
+          "id": "2007-ertms:E0109",
+          "text": "The release speed shall be calculated on board, based on either: (M)\n- safety distance and overlap\n- accuracy of odometry\n- deceleration performance of the train, etc\nor"
+        },
+        {
+          "id": "2007-ertms:E0110",
+          "text": "given from the trackside."
+        },
+        {
+          "id": "2007-ertms:E0111",
+          "text": "The release speed given from the trackside shall take priority over the release speed calculated on board.(M)"
+        },
+        {
+          "id": "2007-ertms:E0145",
+          "text": "1. any transition of Level and of operational status,"
+        },
+        {
+          "id": "2007-ertms:E0146",
+          "text": "2. The driver’s confirmation of transition to shunting shall be recorded."
+        },
+        {
+          "id": "2007-ertms:E0147",
+          "text": "3. train supervision data and information received from national train control systems,"
+        },
+        {
+          "id": "2007-ertms:E0148",
+          "text": "4. 3. actual speed"
+        },
+        {
+          "id": "2007-ertms:E0149",
+          "text": "5. full service brake intervention,"
+        },
+        {
+          "id": "2007-ertms:E0150",
+          "text": "6. emergency brake intervention,"
+        },
+        {
+          "id": "2007-ertms:E0151",
+          "text": "7. applying the train trip function,"
+        },
+        {
+          "id": "2007-ertms:E0152",
+          "text": "8. selection of the override control,"
+        },
+        {
+          "id": "2007-ertms:E0153",
+          "text": "9. override of the route suitability function,"
+        },
+        {
+          "id": "2007-ertms:E0154",
+          "text": "10. isolation of on board ETCS equipment."
+        },
+        {
+          "id": "2007-ertms:E0155",
+          "text": "11. Data entered, recieved or indicated to the driver"
+        },
+        {
+          "id": "2007-ertms:E0169",
+          "text": "The supervised speed shall not be shown on the DMI. (M)"
+        },
+        {
+          "id": "2007-ertms:E0203",
+          "text": "Information shall be shown on the DMI (M)."
+        },
+        {
+          "id": "2007-ertms:E0222",
+          "text": "In the event of a Transmission Failure the following reactions, shall be capable of being applied in accordance with a National Value: (M)"
+        },
+        {
+          "id": "2007-ertms:E0223",
+          "text": "Option 1. The ETCS trainborne equipment shall immediately command the emergency brake."
+        },
+        {
+          "id": "2007-ertms:E0224",
+          "text": "The failure shall be shown on the DMI."
+        },
+        {
+          "id": "2007-ertms:E0225",
+          "text": "Option 2. The ETCS trainborne equipment shall immediately command the full service brake."
+        },
+        {
+          "id": "2007-ertms:E0226",
+          "text": "Option 3. The train may proceed unrestricted to the end of its movement authority."
+        },
+        {
+          "id": "2007-ertms:E0227",
+          "text": "The indication on the DMI shall remain, and the driver shall be informed about the loss of transmission."
+        }
+      ]
+    },
+    "gabarito_reunioes": {
+      "n_referencia": 60,
+      "encontrados": 60,
+      "encontrados_inteiros": 56,
+      "encontrados_divididos": 4,
+      "recall": 1.0,
+      "faltando": []
+    }
+  }
+}

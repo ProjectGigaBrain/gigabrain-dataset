@@ -1,0 +1,3447 @@
+{
+  "doc_id": "1999-dii",
+  "source": "pure/originais/1999-dii.pdf",
+  "n_requirements": 147,
+  "by_class": {
+    "FR": 100,
+    "NFR": 47
+  },
+  "n_flagged_not_requirement": 0,
+  "requirements": [
+    {
+      "id": "1999-dii:E0001",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "High-level scope description of features included in the XS functional area.",
+      "parts": [
+        "Registration of terms (tags and structures)",
+        "Design of XML schemas",
+        "Generation of XML documents",
+        "Consumption of XML documents"
+      ],
+      "section": "1. IDENTIFICATION OF FUNCTIONAL AREA",
+      "subtype": null,
+      "text": "The XS functional area includes Registration of terms (tags and structures), Design of XML schemas, Generation and Consumption of XML documents.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0002",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "1",
+      "modality": "must",
+      "note": "Defines the operational capability required in Environmental Mode.",
+      "parts": [],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "Environmental Mode: This is the real-time operations that must react to varying degrees of readiness to full scale wartime operations such as crisis planning with the use of heterogeneous data types and sources, transfer capabilities, data management services.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0001"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0001"
+      ]
+    },
+    {
+      "id": "1999-dii:E0003",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "shall",
+      "note": "Under 'COE Compliance.' Architectural/segmentation constraint.",
+      "parts": [],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": "OT",
+      "text": "XML Services shall be segmented.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0002"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0002"
+      ]
+    },
+    {
+      "id": "1999-dii:E0004",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "2",
+      "modality": "shall",
+      "note": "Under 'COE Compliance.'; subject is 'COE sponsors'.",
+      "parts": [],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": "OT",
+      "text": "COE sponsors shall adhere to compliance level requirements described in the I&RTS.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0002"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0002"
+      ]
+    },
+    {
+      "id": "1999-dii:E0005",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "shall",
+      "note": "Performance/tunability requirement in the fixed (static) mode of operation.",
+      "parts": [],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": "PE",
+      "text": "In the fixed (static) mode of operation (base or data processing megacenter), the data management services shall have the capability of being tuned by on-site personnel to adjust for varying workloads and sizes of associated databases.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0006",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "shall",
+      "note": "Applies in a changing (dynamic) environment. Connect descriptors are defined in the following sentence as fully qualified object names including address (protocol/host/port) and instance name.",
+      "parts": [],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "The XS shall have the ability to redefine or reset names of connect descriptors to database server instances.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0007",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "shall",
+      "note": "Applies in a degraded communications environment.",
+      "parts": [
+        "At a minimum, the session time-out values shall be user definable",
+        "the session time-out values shall be able to be reset prior to initialization of a user session"
+      ],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "At a minimum, the session time-out values shall be user definable and be able to be reset prior to initialization of a user session.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0008",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "5",
+      "modality": "none",
+      "note": "Stated as a goal for a degraded communications environment.",
+      "parts": [],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "The goal is to provide the option of dynamically changing session time values based on current communications performance identified by capabilities of the network management or DBMS.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0009",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "6",
+      "modality": "shall",
+      "note": "Specifies user classes for End User Mode.",
+      "parts": [],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": "OT",
+      "text": "End User Mode: Portion of XS services shall be used by various classes of users: data consumers, data and database managers, network information infrastructure resource managers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0006"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0006"
+      ]
+    },
+    {
+      "id": "1999-dii:E0010",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "6",
+      "modality": "shall",
+      "note": "Refers to uses of data management services by the various classes of users in End User Mode.",
+      "parts": [],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "Some of these uses of the data management services will entail unique requirements that shall be fulfilled within the capability of XS services.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0006"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0006"
+      ]
+    },
+    {
+      "id": "1999-dii:E0011",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": "7",
+      "modality": "none",
+      "note": "Describes capabilities included in Maintenance Mode.",
+      "parts": [
+        "modification and/or addition of application data segments",
+        "modification and/or addition of user permission",
+        "modification and/or addition of privileges",
+        "restructuring storage and memory areas"
+      ],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "Maintenance Mode: This mode includes modification and/or addition of application data segments, user permission, privileges, and restructuring storage and memory areas.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0007"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0007"
+      ]
+    },
+    {
+      "id": "1999-dii:E0012",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "7",
+      "modality": "shall",
+      "note": "Under Maintenance Mode.",
+      "parts": [
+        "shutdown",
+        "open not-mounted and online/off-line implementations",
+        "modifications",
+        "upgrade",
+        "other related actions"
+      ],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "In addition, maintenance also shall pertain to shutdown, open not-mounted and online/off-line implementations, modifications, upgrade, or other related actions.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0007"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0007"
+      ]
+    },
+    {
+      "id": "1999-dii:E0013",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "7",
+      "modality": "shall",
+      "note": "Under Maintenance Mode.",
+      "parts": [
+        "support managing various types of data",
+        "support managing various database architectures",
+        "support managing various platforms that includes hardware and software at the specified sites"
+      ],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "The data management services shall support managing various types of data, database architectures and platforms that includes hardware and software at the specified sites.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0007"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0007"
+      ]
+    },
+    {
+      "id": "1999-dii:E0014",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "8",
+      "modality": "shall",
+      "note": "Under 'Training Mode.'",
+      "parts": [],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "In support of training activities, the data management services shall provide for the same processing as would be encountered in a production environment.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0008"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0008"
+      ]
+    },
+    {
+      "id": "1999-dii:E0015",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "8",
+      "modality": "may",
+      "note": "Under 'Training Mode.'",
+      "parts": [],
+      "section": "1. REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "However, access to the database may be via a training application access to the DBMS rather than from the production mission application.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0008"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0008"
+      ]
+    },
+    {
+      "id": "1999-dii:E0016",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "must",
+      "note": "Introductory paragraph under 1. Producer services.",
+      "parts": [
+        "To contribute metadata to a registry, the producer must be able to receive XML registry forms",
+        "submit metadata and the related information resource artifacts",
+        "and notify."
+      ],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "To contribute metadata to a registry, the producer must be able to receive XML registry forms, submit metadata and the related information resource artifacts, and notify.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0017",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "none",
+      "note": "First sentence of numbered item 1.",
+      "parts": [
+        "Produce submittal forms as part of the Information Resource Submittal Package from the web containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted.",
+        "display submittal forms as part of the Information Resource Submittal Package from the web containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted."
+      ],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Produce and display submittal forms as part of the Information Resource Submittal Package from the web containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0018",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "other",
+      "note": "Second sentence of numbered item 1; \"The Package\" refers to the Information Resource Submittal Package. Modality is \"is to be\".",
+      "parts": [
+        "The Package is to be compressed",
+        "and emailed or sent ftp to an addressee."
+      ],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "The Package is to be compressed and emailed or sent ftp to an addressee.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0019",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Download Information Resource Submittal Package from the web containing forms, instructions, and tools for submission to XML Registry.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0020",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "none",
+      "note": "First sentence of numbered item 3.",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Submit prescribed metadata related to information resource type, information resource association, status code, data types specified and other related information specified in Appendix A within a combination of forms.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0021",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "3",
+      "modality": "none",
+      "note": "Second sentence of numbered item 3; describes the composition of the Information Resource Submittal Package.",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "These forms are part of the Information Resource Submittal Package containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0022",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "none",
+      "note": "Item 4 is blank in the document.",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Submit metadata by an on-line interactive process",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0023",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "6",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Submit metadata by a off-line and interactive batch process",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0024",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "7",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Parse submitted XML Registry specification forms",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0025",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "8",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Populate XML Registry database",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0026",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "9",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Modify of specified terms & definitions of metadata and status of Information Resources.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0027",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "10",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Associate Information Resources specified in Appendix A.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0028",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "11",
+      "modality": "none",
+      "note": "Phrased as a question / incomplete draft item in the document.",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Annotate rejected?",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0029",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "12",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Assemble registered information resources to form new components.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0030",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "13",
+      "modality": "none",
+      "note": "Appears truncated in the document (\"from current\").",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Assemble new DTDs from current",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0031",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "14",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Produce DTD as an instantiation (others are database schema, message definition) for modeling environment.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0032",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "15",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Notify change in Information Resources or authorized producer of tag.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0033",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "16",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Provide a capability to post planned changes to a registry",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0034",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "17",
+      "modality": "none",
+      "note": "",
+      "parts": [
+        "Approve submissions",
+        "reject submissions"
+      ],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Approve and reject submissions",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0035",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "18",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Producer services.",
+      "subtype": null,
+      "text": "Forward request to different registry",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0036",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Structure services",
+      "subtype": null,
+      "text": "Record structure",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0037",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "1. Structure services",
+      "subtype": null,
+      "text": "Check against standard (e.g., style guide wizard for tags)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0038",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "1",
+      "modality": "none",
+      "note": "Sub-item 1 under item 2 (Check against standard).",
+      "parts": [],
+      "section": "1. Structure services",
+      "subtype": null,
+      "text": "Validate",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0039",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": "2",
+      "modality": "none",
+      "note": "Sub-item 2 under item 2 (Check against standard).",
+      "parts": [
+        "Use existing tags and associated semantic structures",
+        "reference existing tags and associated semantic structures"
+      ],
+      "section": "1. Structure services",
+      "subtype": null,
+      "text": "Use and reference existing tags and associated semantic structures",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0040",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Doubtful: statement about when interface details will be specified during the design phase rather than a direct system requirement.",
+      "parts": [],
+      "section": "1. EXTERNAL PROGRAMMING INTERFACES",
+      "subtype": "OT",
+      "text": "Detailed information (as specified in paragraph 3.3 of the Data Item Description DI-IPSC-81433) defining these interfaces will be specified during the design phase of the COE XS architecture.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0041",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Overview description of what XML Services provide.",
+      "parts": [],
+      "section": "2. FUNCTIONAL AREA OVERVIEW",
+      "subtype": null,
+      "text": "XML Services provide infrastructure services for mission and support applications using XML technology.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0042",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject: XML Services (refers to previous sentence).",
+      "parts": [
+        "isolate vendor-unique implementations of data access",
+        "provide applications a means of avoiding dependencies on physical access models"
+      ],
+      "section": "2. FUNCTIONAL AREA OVERVIEW",
+      "subtype": null,
+      "text": "These services isolate vendor-unique implementations of data access and provide applications a means of avoiding dependencies on physical access models.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0043",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject: XML Services (refers to previous sentences). Spelling 'interoperablity' is verbatim from source.",
+      "parts": [],
+      "section": "2. FUNCTIONAL AREA OVERVIEW",
+      "subtype": null,
+      "text": "These services also provide data management functions for access to distributed (local and remote) database management systems as one of the solutions for interoperablity.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0044",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "2. XML SERVICES CAPABILITY REQUIREMENTS",
+      "subtype": null,
+      "text": "The XS shall deliver inter-related components as shown in figure 3.2-1",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0009"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0009"
+      ]
+    },
+    {
+      "id": "1999-dii:E0045",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "1",
+      "modality": "none",
+      "note": "Single-word capability item under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Discovery",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0046",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "none",
+      "note": "Lead-in capability item under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "View the XML Tags with the following relationships:",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0047",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "none",
+      "note": "Sub-item of '2. View the XML Tags with the following relationships:' under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Ancestor/ Descendant relationship: Provide the capability to view a Tag’s origin",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0048",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "none",
+      "note": "Sub-item of '2. View the XML Tags with the following relationships:' under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Uses/Used by relationship: Provide the capability to view a complex Container Tag’s parent/child relationship",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0049",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "none",
+      "note": "Sub-item of '2. View the XML Tags with the following relationships:' under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Data type information: Provide the capability to view a tag’s data type and related information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0050",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "none",
+      "note": "Sub-item of '2. View the XML Tags with the following relationships:' under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Versioning relationship: Provide the capability to view an Information resource’s versions",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0051",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "none",
+      "note": "Sub-item of '2. View the XML Tags with the following relationships:' under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Reference Sets: Provide the capability to view text related to the domain values or the related reference set",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0052",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "6",
+      "modality": "none",
+      "note": "Sub-item of '2. View the XML Tags with the following relationships:' under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Amplifying information: Provide the capability to view other information resources such as ERwin models, DTDs, documents, etc., which describe or otherwise provide amplifying information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0053",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "7",
+      "modality": "none",
+      "note": "Under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "View the XML Tags via a tree/ hierarchy structure or tabular format.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0054",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "8",
+      "modality": "none",
+      "note": "Under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "View the XML Tags by giving the user multiple search options to find a specific Tag.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0055",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "9",
+      "modality": "none",
+      "note": "Under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "View the XML tags by giving the user the search option to find all tags of a given subscriber/author.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0056",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "will",
+      "note": "Under 2. Consumer services. Numbering restarts at 3 in source document.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Each Information Resource will have its own web page to allow the user to view all pertinent information, according to its information resource type.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0057",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "none",
+      "note": "Under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "View the Information Resource Submittal Package containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0058",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "none",
+      "note": "Under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Display an XML Tag Specification form to the author of a given information resource.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0059",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "5",
+      "modality": "will",
+      "note": "Refers to the XML Tag Specification form in item 5 under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "This XML Tag Spec will be used for inputting the requesting information for a specific Information Resource.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0060",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "6",
+      "modality": "none",
+      "note": "Under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Provide capabilities to download the XML Tags or other selected Information Resources.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0061",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "7",
+      "modality": "none",
+      "note": "Under 2. Consumer services.",
+      "parts": [
+        "Catalog entities and attributes within servers to enable browsing of data related to XML sources.",
+        "Catalog entities and attributes within servers to enable searching of data related to XML sources.",
+        "Catalog entities and attributes within servers to enable retrieving of data related to XML sources."
+      ],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Catalog entities and attributes within servers to enable browsing, searching, retrieving of data related to XML sources.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0062",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "8",
+      "modality": "none",
+      "note": "Under 2. Consumer services. Includes standard compliance (FIPS PUB 127-2).",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Process ANSI standard SQL as specified in FIPS PUB 127-2",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0063",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "9",
+      "modality": "none",
+      "note": "Under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Establish rules to ensure maximum semantic understanding of a term as it appears in an XML document",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0064",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "10",
+      "modality": "none",
+      "note": "Fragment/list item as written in source document under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Links to DTDs, DCDs,",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0065",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "11",
+      "modality": "none",
+      "note": "Single-word list item without further specification under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Namespace",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0066",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "12",
+      "modality": "none",
+      "note": "Under 2. Consumer services.",
+      "parts": [],
+      "section": "2. Consumer services.",
+      "subtype": null,
+      "text": "Provide a capability to subscribe for notification of changes to Communities of Interest (COE) or Information Resources.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0067",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "none",
+      "note": "Under 3. Manager services.",
+      "parts": [
+        "create usernames, superusers",
+        "manage usernames, superusers"
+      ],
+      "section": "3. Manager services",
+      "subtype": null,
+      "text": "create and manage usernames, superusers",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0068",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "none",
+      "note": "Under 3. Manager services.",
+      "parts": [
+        "Establish acceptable naming convention not to be in conflict with the DOD data standards convention",
+        "establish a relationship to other naming conventions."
+      ],
+      "section": "3. Manager services",
+      "subtype": null,
+      "text": "Establish acceptable naming convention not to be in conflict with the DOD data standards convention and establish a relationship to other naming conventions.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0069",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "none",
+      "note": "Under 3. Manager services.",
+      "parts": [],
+      "section": "3. Manager services",
+      "subtype": null,
+      "text": "Create a naming structure within the COE architecture to express the context and relationship of the naming convention to other naming conventions specified in the I&RTS.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0070",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "none",
+      "note": "Under 3. Manager services.",
+      "parts": [],
+      "section": "3. Manager services",
+      "subtype": null,
+      "text": "Define a set of metadata tags, information attributed to metadata tags (meta-metadata) and other related terms for the maintenance and control of XML tags.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0071",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "none",
+      "note": "Under 3. Manager services.",
+      "parts": [
+        "Review submission",
+        "approve submission"
+      ],
+      "section": "3. Manager services",
+      "subtype": null,
+      "text": "Review/approve submission",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0072",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "6",
+      "modality": "none",
+      "note": "Under 3. Manager services.",
+      "parts": [],
+      "section": "3. Manager services",
+      "subtype": null,
+      "text": "Monitor changes to data models recorded in Registry",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0073",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Unnumbered draft item under 3. Manager services.",
+      "parts": [],
+      "section": "3. Manager services",
+      "subtype": null,
+      "text": "pass request off to … (per explicit federation agreements)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0074",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "none",
+      "note": "Under 2. Design the schema for an XML document > 2. Content services.",
+      "parts": [
+        "Use existing tags & associated semantic structures (extracted from Registry)",
+        "reference existing tags & associated semantic structures (extracted from Registry)"
+      ],
+      "section": "2. Content services",
+      "subtype": null,
+      "text": "Use & reference existing tags & associated semantic structures (extracted from Registry)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0075",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "none",
+      "note": "Sub-item of '1. Use & reference existing tags & associated semantic structures (extracted from Registry)' under 2. Content services.",
+      "parts": [],
+      "section": "2. Content services",
+      "subtype": null,
+      "text": "create new tags & associated semantic structures",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0076",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "none",
+      "note": "Sub-item of '1. Use & reference existing tags & associated semantic structures (extracted from Registry)' under 2. Content services.",
+      "parts": [],
+      "section": "2. Content services",
+      "subtype": null,
+      "text": "interchange w/other design tools & environments",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0077",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "none",
+      "note": "Under 2. Design the schema for an XML document > 2. Content services.",
+      "parts": [],
+      "section": "2. Content services",
+      "subtype": null,
+      "text": "Record semantic structure in JTA-compliant formalism",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0078",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "none",
+      "note": "Under 2. Design the schema for an XML document > 2. Content services.",
+      "parts": [],
+      "section": "2. Content services",
+      "subtype": null,
+      "text": "Generate standard views",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0079",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "none",
+      "note": "Under 2. Design the schema for an XML document > 2. Content services.",
+      "parts": [],
+      "section": "2. Content services",
+      "subtype": null,
+      "text": "Version metadata objects",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0080",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "1",
+      "modality": "none",
+      "note": "Under 3. Generate xml & schema documents.",
+      "parts": [],
+      "section": "3. Generate xml & schema documents",
+      "subtype": null,
+      "text": "Generate a document that includes (by ref or by value) a schema",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0081",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2",
+      "modality": "none",
+      "note": "Under 3. Generate xml & schema documents.",
+      "parts": [
+        "Develop scheme to permit dynamic cross-referencing of XML objects.",
+        "Develop scheme to permit dynamic indexing of XML objects."
+      ],
+      "section": "3. Generate xml & schema documents",
+      "subtype": null,
+      "text": "Develop scheme to permit dynamic cross-referencing and indexing of XML objects.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "1999-dii:E0082",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "none",
+      "note": "Under 3. Generate xml & schema documents.",
+      "parts": [
+        "Generate language (natural language) values",
+        "Generate charset values"
+      ],
+      "section": "3. Generate xml & schema documents",
+      "subtype": null,
+      "text": "Generate language (natural language) and charset values",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0083",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "none",
+      "note": "Under 3. Generate xml & schema documents.",
+      "parts": [],
+      "section": "3. Generate xml & schema documents",
+      "subtype": null,
+      "text": "Check conformance",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0084",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "1",
+      "modality": "none",
+      "note": "Sub-item of '4. Check conformance' under 3. Generate xml & schema documents.",
+      "parts": [],
+      "section": "3. Generate xml & schema documents",
+      "subtype": null,
+      "text": "Well-formed",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0085",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "none",
+      "note": "Sub-item of '4. Check conformance' under 3. Generate xml & schema documents.",
+      "parts": [],
+      "section": "3. Generate xml & schema documents",
+      "subtype": null,
+      "text": "Extract views of data",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0086",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "none",
+      "note": "Under 3. Generate xml & schema documents.",
+      "parts": [],
+      "section": "3. Generate xml & schema documents",
+      "subtype": null,
+      "text": "Disassemble document to materialize different query results into different tree structure",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0087",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "6",
+      "modality": "none",
+      "note": "Under 3. Generate xml & schema documents.",
+      "parts": [],
+      "section": "3. Generate xml & schema documents",
+      "subtype": null,
+      "text": "Render",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0088",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "7",
+      "modality": "none",
+      "note": "Under 3. Generate xml & schema documents.",
+      "parts": [],
+      "section": "3. Generate xml & schema documents",
+      "subtype": null,
+      "text": "Interrogate document",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0089",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "8",
+      "modality": "none",
+      "note": "Under 3. Generate xml & schema documents.",
+      "parts": [],
+      "section": "3. Generate xml & schema documents",
+      "subtype": null,
+      "text": "Transmit sufficient metadata to construct alternate, semantically-valid views (e.g., XSL)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0090",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "9",
+      "modality": "none",
+      "note": "Under 3. Generate xml & schema documents.",
+      "parts": [],
+      "section": "3. Generate xml & schema documents",
+      "subtype": null,
+      "text": "Express version",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0091",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "1",
+      "modality": "none",
+      "note": "Under 3. Consume xml & schema documents. Specifies parser support (DOM, SAX).",
+      "parts": [],
+      "section": "3. Consume xml & schema documents",
+      "subtype": null,
+      "text": "Parsers (dom, sax)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0092",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "3",
+      "modality": "shall",
+      "note": "Sub-item of '2. Check conformance' under 3. Consume xml & schema documents.",
+      "parts": [],
+      "section": "3. Consume xml & schema documents",
+      "subtype": null,
+      "text": "Create validation constraints shall enable a meaningful sharing of XML-based schemas and related information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0093",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "4",
+      "modality": "none",
+      "note": "Sub-item of '2. Check conformance' under 3. Consume xml & schema documents.",
+      "parts": [],
+      "section": "3. Consume xml & schema documents",
+      "subtype": null,
+      "text": "Extract semantically-valid views from an XML document (e.g., XSL)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0094",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "5",
+      "modality": "none",
+      "note": "Sub-item of '2. Check conformance' under 3. Consume xml & schema documents.",
+      "parts": [],
+      "section": "3. Consume xml & schema documents",
+      "subtype": null,
+      "text": "Disassemble hierarchical view to relational representation",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0095",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. MANAGEMENT SERVICES API ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. MANAGEMENT SERVICES API",
+      "subtype": "OT",
+      "text": "Network Administration",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0096",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. MANAGEMENT SERVICES API ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. MANAGEMENT SERVICES API",
+      "subtype": "OT",
+      "text": "System Administration",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0097",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. MANAGEMENT SERVICES API ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. MANAGEMENT SERVICES API",
+      "subtype": "OT",
+      "text": "Security Administration",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0098",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. DISTRIBUTED SYSTEM SERVICES > 1. COMMUNICATIONS SERVICES API ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. COMMUNICATIONS SERVICES API",
+      "subtype": "OT",
+      "text": "Communications",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0099",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. DISTRIBUTED SYSTEM SERVICES > 1. COMMUNICATIONS SERVICES API ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. COMMUNICATIONS SERVICES API",
+      "subtype": "OT",
+      "text": "Network Services",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0100",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. DISTRIBUTION AND OBJECT MANAGEMENT SERVICES ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. DISTRIBUTION AND OBJECT MANAGEMENT SERVICES",
+      "subtype": "OT",
+      "text": "Distributed Computing Services",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0101",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. DISTRIBUTION AND OBJECT MANAGEMENT SERVICES ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. DISTRIBUTION AND OBJECT MANAGEMENT SERVICES",
+      "subtype": "OT",
+      "text": "Data Interchange Services",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0102",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. APPLICATION SUPPORT SERVICES > 1. PRESENTATION SERVICES ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. PRESENTATION SERVICES",
+      "subtype": "OT",
+      "text": "Executive Manager",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0103",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. APPLICATION SUPPORT SERVICES > 1. PRESENTATION SERVICES ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. PRESENTATION SERVICES",
+      "subtype": "OT",
+      "text": "Multi-Media Support",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0104",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. COMMON SUPPORT APPLICATIONS ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. COMMON SUPPORT APPLICATIONS",
+      "subtype": "OT",
+      "text": "Office Automation",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0105",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. COMMON SUPPORT APPLICATIONS ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. COMMON SUPPORT APPLICATIONS",
+      "subtype": "OT",
+      "text": "Message Processing",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0106",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. COMMON SUPPORT APPLICATIONS ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. COMMON SUPPORT APPLICATIONS",
+      "subtype": "OT",
+      "text": "Correlation",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0107",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. COMMON SUPPORT APPLICATIONS ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. COMMON SUPPORT APPLICATIONS",
+      "subtype": "OT",
+      "text": "MCG&I",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0108",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. COMMON SUPPORT APPLICATIONS ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. COMMON SUPPORT APPLICATIONS",
+      "subtype": "OT",
+      "text": "Alerts",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0109",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. COMMON SUPPORT APPLICATIONS ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. COMMON SUPPORT APPLICATIONS",
+      "subtype": "OT",
+      "text": "On-line Help",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0110",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Interface constraint under 1. INTERNAL PROGRAMMING INTERFACES > 1. SOFTWARE DEVELOPMENT SERVICES ('It incorporates other interfaces to:').",
+      "parts": [],
+      "section": "1. SOFTWARE DEVELOPMENT SERVICES",
+      "subtype": "OT",
+      "text": "Developer’s Toolkit",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0111",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Commercial product/Relational Database engine interface constraint under 'The three commercial products or environments identified for the COE are the following Relational Database engines:'.",
+      "parts": [],
+      "section": "1. INTERFACES TO COMMERCIAL PRODUCTS",
+      "subtype": "OT",
+      "text": "Sybase",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0112",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Commercial product/Relational Database engine interface constraint under 'The three commercial products or environments identified for the COE are the following Relational Database engines:'.",
+      "parts": [],
+      "section": "1. INTERFACES TO COMMERCIAL PRODUCTS",
+      "subtype": "OT",
+      "text": "Oracle",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0113",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Commercial product/Relational Database engine interface constraint under 'The three commercial products or environments identified for the COE are the following Relational Database engines:'.",
+      "parts": [],
+      "section": "1. INTERFACES TO COMMERCIAL PRODUCTS",
+      "subtype": "OT",
+      "text": "Informix.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0114",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Qualification/verification requirement.",
+      "parts": [],
+      "section": "2. QUALIFICATION PROVISIONS",
+      "subtype": "OT",
+      "text": "COE Software will be qualified through formal validation tests of the SRS level requirements.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0115",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Qualification/verification requirement.",
+      "parts": [],
+      "section": "2. QUALIFICATION PROVISIONS",
+      "subtype": "OT",
+      "text": "The Qualification Methods applied to the software shall include test, demonstration, analysis, and inspection (T, D, A, I).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0116",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "External interface requirement / standard API constraint referencing Appendix B.",
+      "parts": [],
+      "section": "4. REGISTRY SERVICES EXTERNAL INTERFACE REQUIREMENTS",
+      "subtype": "OT",
+      "text": "The Registry shall provide standard APIs as specified in Appendix B.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0013"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0013"
+      ]
+    },
+    {
+      "id": "1999-dii:E0117",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "must",
+      "note": "Item 1 in 4.1 REQUIRED STATES AND MODES; describes Environmental Mode operational readiness.",
+      "parts": [],
+      "section": "4.1 REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "This is the real-time operations that must react to varying degrees of readiness to full scale wartime operations such as crisis planning with the use of heterogeneous data types and sources, transfer capabilities, data management services.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0118",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Item 6 (End User Mode) in 4.1 REQUIRED STATES AND MODES.",
+      "parts": [],
+      "section": "4.1 REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "Portion of XS services shall be used by various classes of users: data consumers, data and database managers, network information infrastructure resource managers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0119",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Item 7 (Maintenance Mode) in 4.1 REQUIRED STATES AND MODES.",
+      "parts": [],
+      "section": "4.1 REQUIRED STATES AND MODES",
+      "subtype": null,
+      "text": "This mode includes modification and/or addition of application data segments, user permission, privileges, and restructuring storage and memory areas.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0120",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Section 4.5 (printed as '5. DATA ACCESS SERVICES INTERNAL INTERFACE REQUIREMENTS' under 4. REQUIREMENTS).",
+      "parts": [],
+      "section": "4.5 DATA ACCESS SERVICES INTERNAL INTERFACE REQUIREMENTS",
+      "subtype": null,
+      "text": "The XS function shall provide standard APIs as specified in Appendix C.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0014"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0014"
+      ]
+    },
+    {
+      "id": "1999-dii:E0121",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Section 4.6.1 (printed as '1.' under '6. DATA ACCESS SERVICES INTERNAL DATA REQUIREMENTS').",
+      "parts": [],
+      "section": "4.6 DATA ACCESS SERVICES INTERNAL DATA REQUIREMENTS",
+      "subtype": null,
+      "text": "The XS shall internally interface (transparent to the operator) with the existing data elements of the DBIF, DAC, and COTS RDBMS products.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0015"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0015"
+      ]
+    },
+    {
+      "id": "1999-dii:E0122",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Section 4.7.1 (printed as '1.' under '7. REGISTRY SERVICES ENVIRONMENT REQUIREMENTS').",
+      "parts": [
+        "The Registry software shall be portable",
+        "required to execute on COE-compliant platforms."
+      ],
+      "section": "4.7 REGISTRY SERVICES ENVIRONMENT REQUIREMENTS",
+      "subtype": "PO",
+      "text": "The Registry software shall be portable and required to execute on COE-compliant platforms.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0016"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0016"
+      ]
+    },
+    {
+      "id": "1999-dii:E0123",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Section 4.8 states 'Not applicable.' and delegates personnel requirements to system developers.",
+      "parts": [],
+      "section": "4.8 PERSONNEL-RELATED REQUIREMENTS",
+      "subtype": "OT",
+      "text": "Personnel requirements shall be determined by the developers of the system in which the XS module is embedded.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0017"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0017"
+      ]
+    },
+    {
+      "id": "1999-dii:E0124",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Section 4.9 states 'Not applicable.' and delegates training requirements to system developers.",
+      "parts": [],
+      "section": "4.9 TRAINING-RELATED REQUIREMENTS",
+      "subtype": "OT",
+      "text": "Training requirements shall be determined by the developers of the system in which the XS module is embedded.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0018"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0018"
+      ]
+    },
+    {
+      "id": "1999-dii:E0125",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Section 4.12 PACKAGING REQUIREMENTS.",
+      "parts": [],
+      "section": "4.12 PACKAGING REQUIREMENTS",
+      "subtype": "OT",
+      "text": "The XS software shall be delivered in accordance with DII COE guidelines.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1999-dii:R0019"
+      ],
+      "gabarito_ids": [
+        "1999-dii:R0019"
+      ]
+    },
+    {
+      "id": "1999-dii:E0126",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "States organizational/logistics responsibilities for the XS developer without a modal verb.",
+      "parts": [
+        "The XS developer is responsible for software maintenance.",
+        "The XS developer is responsible for software support.",
+        "The XS developer is responsible for software updates."
+      ],
+      "section": "10. LOGISTICS-RELATED REQUIREMENTS",
+      "subtype": "MN",
+      "text": "The XS developer is responsible for software maintenance, software support, and software updates.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0127",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "States organizational/logistics responsibility for distribution without a modal verb.",
+      "parts": [],
+      "section": "10. LOGISTICS-RELATED REQUIREMENTS",
+      "subtype": "OT",
+      "text": "The DISA Configuration Manager (CM) is responsible for distribution of the XS product to system developers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0128",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Under subheading 'XML Registry.'; describes what the registry provides without a modal verb.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": null,
+      "text": "To ensure interoperability, this registry provides a baseline set of tags developed through coordination and approval among the Community.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0129",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Under subheading 'XML Registry.'; describes what the Registry allows a user to do without a modal verb.",
+      "parts": [
+        "The Registry allows a user to browse data that satisfy your requirements.",
+        "The Registry allows a user to search data that satisfy your requirements.",
+        "The Registry allows a user to retrieve data that satisfy your requirements."
+      ],
+      "section": "7. APPENDIX A",
+      "subtype": null,
+      "text": "The Registry allows a user to browse, search, and retrieve data that satisfy your requirements.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0130",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Under subheading 'XML Registry.'; describes a search capability of the Registry.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": null,
+      "text": "The Registry has a substring search capability so that the user may easily find information resources that meet the criteria.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0131",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "may",
+      "note": "Under subheading 'XML Registry.'; describes user search specification capability.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": null,
+      "text": "The user may specify whether to search for the term within the name of the information resource or the definition or both.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0132",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Under subheading 'Developer's Role.'; guidance/recommendation directed at developers ('are urged to').",
+      "parts": [
+        "Developers are urged to review the baseline tags",
+        "adopt them where possible",
+        "subscribe to future notifications about the tags"
+      ],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "Developers are urged to review the baseline tags, adopt them where possible, and subscribe to future notifications about the tags.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0133",
+      "class": "FR",
+      "compound": true,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "may",
+      "note": "Under subheading 'Developer's Role.'; describes developer permission/workflow to submit proposed tags to a COI.",
+      "parts": [
+        "you may submit your proposed tag to a Community of Interest (COI)",
+        "provide amplifying information for all to understand the semantics for its proper use"
+      ],
+      "section": "7. APPENDIX A",
+      "subtype": null,
+      "text": "If, after reviewing the tags in the Registry, you cannot reuse an existing specification (a.k.a. Document Type Definition (DTD)) or existing tags, you may submit your proposed tag to a Community of Interest (COI) and provide amplifying information for all to understand the semantics for its proper use.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0134",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Under subheading 'COE Chief Engineer's Role.'; governance/organizational role statement.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "The COE Chief Engineer will approve a single Point of Contact (POC) for a COI to manage the tags within that COI.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0135",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Under subheading 'COE Chief Engineer's Role.'; governance/organizational role statement.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "The COE Chief Engineer will reserve ultimate authority to mediate any unresolved disputes within all COIs.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0136",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Under subheading 'The COE Data Engineering Team's Role.'; process/governance statement.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "Tags and semantics will be analyzed to identify opportunities to consolidate tags towards a single or a minimal number of representations.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0137",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Under subheading 'The Community of Interest's POC's Role.'; governance/process responsibility statement.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "The POC responsibilities will include the transitioning of information resources from one status to another.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0138",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Under subheading 'Procedures'; bulleted developer procedure step.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "Review Tags in Registry and decide what additions/ modifications to submit (if any)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0139",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Under subheading 'Procedures'; bulleted developer procedure step.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "Fill out one XML submission document to package multiple Tags",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0140",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Under subheading 'Procedures'; bulleted developer procedure step.",
+      "parts": [
+        "Specify relationships among Tags",
+        "provide valid values",
+        "add to submission package"
+      ],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "Specify relationships among Tags, provide valid values, and add to submission package",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0141",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Under subheading 'Procedures'; bulleted developer procedure step.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "Include amplifying info associated with specific Tag(s)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0142",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Under subheading 'Procedures'; developer procedure step.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "Zip and attach submission package to e-mail message to: ____________________",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0143",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "1.",
+      "modality": "none",
+      "note": "Under subheading 'Rules and Convensions.'; convention/rule for creating new information resources in the Registry.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "Use \"XML_Attributes\" sparingly",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0144",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Under subheading 'Rules and Convensions.' -> '1. Use \"XML_Attributes\" sparingly'; convention/rule for element vs. attribute designation.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "If the term is well recognized outside its container term, designate it as an element.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0145",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Under subheading 'Rules and Convensions.'; convention/rule for creating new information resources in the Registry.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "Include descriptive definitions AND synonyms for the Information Resource Definition.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0146",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Under subheading 'Rules and Convensions.' -> 'Include descriptive definitions AND synonyms for the Information Resource Definition.'; describes initial Registry search capability.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": null,
+      "text": "Initially, the Registry will not have keyword, thesaurus, or ontology support but it will have a substring search for a number of fields, including definition.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1999-dii:E0147",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Under subheading 'The Community of Interest's POC's Role.'; enumerates the valid status levels for information resources in the Registry.",
+      "parts": [],
+      "section": "7. APPENDIX A",
+      "subtype": "OT",
+      "text": "The status levels are developmental, candidate, approved, rejected, and retired.",
+      "from_second_pass": true,
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    }
+  ],
+  "open_items": [
+    {
+      "note": "Blank numbered item in Producer services list (page 10)",
+      "section": "1. Producer services.",
+      "text": "4."
+    },
+    {
+      "note": "Question mark indicates unresolved/uncertain requirement (page 10)",
+      "section": "1. Producer services.",
+      "text": "11. Annotate rejected?"
+    },
+    {
+      "note": "Ellipsis indicates unresolved target for forwarding requests (page 14)",
+      "section": "3. Manager services",
+      "text": "pass request off to … (per explicit federation agreements)"
+    },
+    {
+      "note": "Figure 3.2-1 caption is present with blank space; diagram is missing (page 8)",
+      "section": "2. XML SERVICES CAPABILITY REQUIREMENTS",
+      "text": "Figure 3.2-1"
+    },
+    {
+      "note": "Table for precedence and criticality mapping is marked TBD (page 18)",
+      "section": "14. PRECEDENCE AND CRITICALITY OF REQUIREMENTS",
+      "text": "TBD"
+    },
+    {
+      "note": "Blank e-mail recipient field in submission procedure (page 33)",
+      "section": "7. APPENDIX A",
+      "text": "Zip and attach submission package to e-mail message to: ____________________"
+    },
+    {
+      "note": "Sentence truncated at bottom of page 33 followed by blank page 34",
+      "section": "7. APPENDIX A",
+      "text": "Example: If the registered tag is ORG_ID, the description that includes references"
+    },
+    {
+      "note": "Detailed interface information deferred to design phase and currently unavailable (page 35)",
+      "section": "1. EXTERNAL PROGRAMMING INTERFACES",
+      "text": "Detailed information (as specified in paragraph 3.3 of the Data Item Description DI-IPSC-81433) defining these interfaces will be specified during the design phase of the COE XS architecture. At this time such detailed information is unavailable."
+    },
+    {
+      "note": "Detailed interface information deferred to design phase and currently unavailable (page 36)",
+      "section": "1. INTERNAL PROGRAMMING INTERFACES",
+      "text": "Detailed information (as specified in paragraph 3.4 of the Data Item Description DI-IPSC-81433) defining these interfaces will be specified during the design phase of the COE XS architecture. At this time such detailed information is unavailable."
+    },
+    {
+      "note": "Detailed interface information deferred to design phase and currently unavailable (page 38)",
+      "section": "1. INTERFACES TO COMMERCIAL PRODUCTS",
+      "text": "Detailed information (as specified in paragraph 3.3 of the Data Item Description DI-IPSC-81433) defining these interfaces will be specified during the design phase of the COE XS architecture. At this time such detailed information is unavailable."
+    }
+  ],
+  "validation": {
+    "problems": [
+      "duplicado de 1999-dii:E0018: \"The Package is to be compressed and emailed or sent ftp to an addressee.\"",
+      "duplicado de 1999-dii:E0016: \"To contribute metadata to a registry, the producer must be able to receive XML r\"",
+      "duplicado de 1999-dii:E0017: \"Produce and display submittal forms as part of the Information Resource Submitta\"",
+      "duplicado de 1999-dii:E0018: \"The Package is to be compressed and emailed or sent ftp to an addressee.\"",
+      "duplicado de 1999-dii:E0019: \"Download Information Resource Submittal Package from the web containing forms, i\"",
+      "duplicado de 1999-dii:E0020: \"Submit prescribed metadata related to information resource type, information res\"",
+      "duplicado de 1999-dii:E0021: \"These forms are part of the Information Resource Submittal Package containing th\"",
+      "duplicado de 1999-dii:E0018: \"The Package is to be compressed and emailed or sent ftp to an addressee.\"",
+      "duplicado de 1999-dii:E0022: \"Submit metadata by an on-line interactive process\"",
+      "duplicado de 1999-dii:E0023: \"Submit metadata by a off-line and interactive batch process\"",
+      "duplicado de 1999-dii:E0024: \"Parse submitted XML Registry specification forms\"",
+      "duplicado de 1999-dii:E0025: \"Populate XML Registry database\"",
+      "duplicado de 1999-dii:E0026: \"Modify of specified terms & definitions of metadata and status of Information Re\"",
+      "duplicado de 1999-dii:E0027: \"Associate Information Resources specified in Appendix A.\"",
+      "duplicado de 1999-dii:E0028: \"Annotate rejected?\"",
+      "duplicado de 1999-dii:E0029: \"Assemble registered information resources to form new components.\"",
+      "duplicado de 1999-dii:E0030: \"Assemble new DTDs from current\"",
+      "duplicado de 1999-dii:E0031: \"Produce DTD as an instantiation (others are database schema, message definition)\"",
+      "duplicado de 1999-dii:E0032: \"Notify change in Information Resources or authorized producer of tag.\"",
+      "duplicado de 1999-dii:E0033: \"Provide a capability to post planned changes to a registry\"",
+      "duplicado de 1999-dii:E0034: \"Approve and reject submissions\"",
+      "duplicado de 1999-dii:E0035: \"Forward request to different registry\"",
+      "duplicado de 1999-dii:E0036: \"Record structure\"",
+      "duplicado de 1999-dii:E0037: \"Check against standard (e.g., style guide wizard for tags)\"",
+      "duplicado de 1999-dii:E0038: \"Validate\"",
+      "duplicado de 1999-dii:E0039: \"Use and reference existing tags and associated semantic structures\"",
+      "duplicado de 1999-dii:E0038: \"Validate\"",
+      "duplicado de 1999-dii:E0083: \"Check conformance\"",
+      "duplicado de 1999-dii:E0084: \"Well-formed\"",
+      "duplicado de 1999-dii:E0038: \"Validate\"",
+      "duplicado de 1999-dii:E0087: \"Render\"",
+      "duplicado de 1999-dii:E0045: \"Discovery\"",
+      "duplicado de 1999-dii:E0047: \"Ancestor/ Descendant relationship: Provide the capability to view a Tag’s origin\"",
+      "duplicado de 1999-dii:E0048: \"Uses/Used by relationship: Provide the capability to view a complex Container Ta\"",
+      "duplicado de 1999-dii:E0049: \"Data type information: Provide the capability to view a tag’s data type and rela\"",
+      "duplicado de 1999-dii:E0050: \"Versioning relationship: Provide the capability to view an Information resource’\"",
+      "duplicado de 1999-dii:E0051: \"Reference Sets: Provide the capability to view text related to the domain values\"",
+      "duplicado de 1999-dii:E0052: \"Amplifying information: Provide the capability to view other information resourc\"",
+      "duplicado de 1999-dii:E0053: \"View the XML Tags via a tree/ hierarchy structure or tabular format.\"",
+      "duplicado de 1999-dii:E0054: \"View the XML Tags by giving the user multiple search options to find a specific \"",
+      "duplicado de 1999-dii:E0055: \"View the XML tags by giving the user the search option to find all tags of a giv\"",
+      "duplicado de 1999-dii:E0056: \"Each Information Resource will have its own web page to allow the user to view a\"",
+      "duplicado de 1999-dii:E0057: \"View the Information Resource Submittal Package containing the following Informa\"",
+      "duplicado de 1999-dii:E0058: \"Display an XML Tag Specification form to the author of a given information resou\"",
+      "duplicado de 1999-dii:E0059: \"This XML Tag Spec will be used for inputting the requesting information for a sp\"",
+      "duplicado de 1999-dii:E0060: \"Provide capabilities to download the XML Tags or other selected Information Reso\"",
+      "duplicado de 1999-dii:E0061: \"Catalog entities and attributes within servers to enable browsing, searching, re\"",
+      "duplicado de 1999-dii:E0062: \"Process ANSI standard SQL as specified in FIPS PUB 127-2\"",
+      "duplicado de 1999-dii:E0063: \"Establish rules to ensure maximum semantic understanding of a term as it appears\"",
+      "duplicado de 1999-dii:E0064: \"Links to DTDs, DCDs,\"",
+      "duplicado de 1999-dii:E0065: \"Namespace\"",
+      "duplicado de 1999-dii:E0066: \"Provide a capability to subscribe for notification of changes to Communities of \"",
+      "duplicado de 1999-dii:E0074: \"Use & reference existing tags & associated semantic structures (extracted from R\"",
+      "duplicado de 1999-dii:E0075: \"create new tags & associated semantic structures\"",
+      "duplicado de 1999-dii:E0076: \"interchange w/other design tools & environments\"",
+      "duplicado de 1999-dii:E0077: \"Record semantic structure in JTA-compliant formalism\"",
+      "duplicado de 1999-dii:E0078: \"Generate standard views\"",
+      "duplicado de 1999-dii:E0079: \"Version metadata objects\"",
+      "duplicado de 1999-dii:E0067: \"create and manage usernames, superusers\"",
+      "duplicado de 1999-dii:E0068: \"Establish acceptable naming convention not to be in conflict with the DOD data s\"",
+      "duplicado de 1999-dii:E0069: \"Create a naming structure within the COE architecture to express the context and\"",
+      "duplicado de 1999-dii:E0070: \"Define a set of metadata tags, information attributed to metadata tags (meta-met\"",
+      "duplicado de 1999-dii:E0071: \"Review/approve submission\"",
+      "duplicado de 1999-dii:E0072: \"Monitor changes to data models recorded in Registry\"",
+      "duplicado de 1999-dii:E0073: \"pass request off to … (per explicit federation agreements)\"",
+      "duplicado de 1999-dii:E0080: \"Generate a document that includes (by ref or by value) a schema\"",
+      "duplicado de 1999-dii:E0081: \"Develop scheme to permit dynamic cross-referencing and indexing of XML objects.\"",
+      "duplicado de 1999-dii:E0082: \"Generate language (natural language) and charset values\"",
+      "duplicado de 1999-dii:E0083: \"Check conformance\"",
+      "duplicado de 1999-dii:E0084: \"Well-formed\"",
+      "duplicado de 1999-dii:E0038: \"Validate\"",
+      "duplicado de 1999-dii:E0085: \"Extract views of data\"",
+      "duplicado de 1999-dii:E0086: \"Disassemble document to materialize different query results into different tree \"",
+      "duplicado de 1999-dii:E0087: \"Render\"",
+      "duplicado de 1999-dii:E0088: \"Interrogate document\"",
+      "duplicado de 1999-dii:E0089: \"Transmit sufficient metadata to construct alternate, semantically-valid views (e\"",
+      "duplicado de 1999-dii:E0090: \"Express version\"",
+      "duplicado de 1999-dii:E0091: \"Parsers (dom, sax)\"",
+      "duplicado de 1999-dii:E0083: \"Check conformance\"",
+      "duplicado de 1999-dii:E0084: \"Well-formed\"",
+      "duplicado de 1999-dii:E0038: \"Validate\"",
+      "duplicado de 1999-dii:E0092: \"Create validation constraints shall enable a meaningful sharing of XML-based sch\"",
+      "duplicado de 1999-dii:E0093: \"Extract semantically-valid views from an XML document (e.g., XSL)\"",
+      "duplicado de 1999-dii:E0094: \"Disassemble hierarchical view to relational representation\"",
+      "duplicado de 1999-dii:E0087: \"Render\"",
+      "duplicado de 1999-dii:E0003: \"XML Services shall be segmented.\"",
+      "duplicado de 1999-dii:E0004: \"COE sponsors shall adhere to compliance level requirements described in the I&RT\"",
+      "duplicado de 1999-dii:E0005: \"In the fixed (static) mode of operation (base or data processing megacenter), th\"",
+      "duplicado de 1999-dii:E0006: \"The XS shall have the ability to redefine or reset names of connect descriptors \"",
+      "duplicado de 1999-dii:E0007: \"At a minimum, the session time-out values shall be user definable and be able to\"",
+      "duplicado de 1999-dii:E0008: \"The goal is to provide the option of dynamically changing session time values ba\"",
+      "duplicado de 1999-dii:E0010: \"Some of these uses of the data management services will entail unique requiremen\"",
+      "duplicado de 1999-dii:E0012: \"In addition, maintenance also shall pertain to shutdown, open not-mounted and on\"",
+      "duplicado de 1999-dii:E0013: \"The data management services shall support managing various types of data, datab\"",
+      "duplicado de 1999-dii:E0014: \"In support of training activities, the data management services shall provide fo\"",
+      "duplicado de 1999-dii:E0015: \"However, access to the database may be via a training application access to the \"",
+      "duplicado de 1999-dii:E0044: \"The XS shall deliver inter-related components as shown in figure 3.2-1\"",
+      "duplicado de 1999-dii:E0016: \"To contribute metadata to a registry, the producer must be able to receive XML r\"",
+      "duplicado de 1999-dii:E0017: \"Produce and display submittal forms as part of the Information Resource Submitta\"",
+      "duplicado de 1999-dii:E0018: \"The Package is to be compressed and emailed or sent ftp to an addressee.\"",
+      "duplicado de 1999-dii:E0019: \"Download Information Resource Submittal Package from the web containing forms, i\"",
+      "duplicado de 1999-dii:E0020: \"Submit prescribed metadata related to information resource type, information res\"",
+      "duplicado de 1999-dii:E0021: \"These forms are part of the Information Resource Submittal Package containing th\"",
+      "duplicado de 1999-dii:E0018: \"The Package is to be compressed and emailed or sent ftp to an addressee.\"",
+      "duplicado de 1999-dii:E0022: \"Submit metadata by an on-line interactive process\"",
+      "duplicado de 1999-dii:E0023: \"Submit metadata by a off-line and interactive batch process\"",
+      "duplicado de 1999-dii:E0024: \"Parse submitted XML Registry specification forms\"",
+      "duplicado de 1999-dii:E0025: \"Populate XML Registry database\"",
+      "duplicado de 1999-dii:E0026: \"Modify of specified terms & definitions of metadata and status of Information Re\"",
+      "duplicado de 1999-dii:E0027: \"Associate Information Resources specified in Appendix A.\"",
+      "duplicado de 1999-dii:E0028: \"Annotate rejected?\"",
+      "duplicado de 1999-dii:E0029: \"Assemble registered information resources to form new components.\"",
+      "duplicado de 1999-dii:E0030: \"Assemble new DTDs from current\"",
+      "duplicado de 1999-dii:E0031: \"Produce DTD as an instantiation (others are database schema, message definition)\"",
+      "duplicado de 1999-dii:E0032: \"Notify change in Information Resources or authorized producer of tag.\"",
+      "duplicado de 1999-dii:E0033: \"Provide a capability to post planned changes to a registry\"",
+      "duplicado de 1999-dii:E0034: \"Approve and reject submissions\"",
+      "duplicado de 1999-dii:E0035: \"Forward request to different registry\"",
+      "duplicado de 1999-dii:E0045: \"Discovery\"",
+      "duplicado de 1999-dii:E0047: \"Ancestor/ Descendant relationship: Provide the capability to view a Tag’s origin\"",
+      "duplicado de 1999-dii:E0048: \"Uses/Used by relationship: Provide the capability to view a complex Container Ta\"",
+      "duplicado de 1999-dii:E0049: \"Data type information: Provide the capability to view a tag’s data type and rela\"",
+      "duplicado de 1999-dii:E0050: \"Versioning relationship: Provide the capability to view an Information resource’\"",
+      "duplicado de 1999-dii:E0051: \"Reference Sets: Provide the capability to view text related to the domain values\"",
+      "duplicado de 1999-dii:E0052: \"Amplifying information: Provide the capability to view other information resourc\"",
+      "duplicado de 1999-dii:E0053: \"View the XML Tags via a tree/ hierarchy structure or tabular format.\"",
+      "duplicado de 1999-dii:E0054: \"View the XML Tags by giving the user multiple search options to find a specific \"",
+      "duplicado de 1999-dii:E0055: \"View the XML tags by giving the user the search option to find all tags of a giv\"",
+      "duplicado de 1999-dii:E0056: \"Each Information Resource will have its own web page to allow the user to view a\"",
+      "duplicado de 1999-dii:E0057: \"View the Information Resource Submittal Package containing the following Informa\"",
+      "duplicado de 1999-dii:E0058: \"Display an XML Tag Specification form to the author of a given information resou\"",
+      "duplicado de 1999-dii:E0059: \"This XML Tag Spec will be used for inputting the requesting information for a sp\"",
+      "duplicado de 1999-dii:E0060: \"Provide capabilities to download the XML Tags or other selected Information Reso\"",
+      "duplicado de 1999-dii:E0061: \"Catalog entities and attributes within servers to enable browsing, searching, re\"",
+      "duplicado de 1999-dii:E0062: \"Process ANSI standard SQL as specified in FIPS PUB 127-2\"",
+      "duplicado de 1999-dii:E0063: \"Establish rules to ensure maximum semantic understanding of a term as it appears\"",
+      "duplicado de 1999-dii:E0064: \"Links to DTDs, DCDs,\"",
+      "duplicado de 1999-dii:E0065: \"Namespace\"",
+      "duplicado de 1999-dii:E0066: \"Provide a capability to subscribe for notification of changes to Communities of \"",
+      "duplicado de 1999-dii:E0067: \"create and manage usernames, superusers\"",
+      "duplicado de 1999-dii:E0068: \"Establish acceptable naming convention not to be in conflict with the DOD data s\"",
+      "duplicado de 1999-dii:E0069: \"Create a naming structure within the COE architecture to express the context and\"",
+      "duplicado de 1999-dii:E0070: \"Define a set of metadata tags, information attributed to metadata tags (meta-met\"",
+      "duplicado de 1999-dii:E0071: \"Review/approve submission\"",
+      "duplicado de 1999-dii:E0072: \"Monitor changes to data models recorded in Registry\"",
+      "duplicado de 1999-dii:E0073: \"pass request off to … (per explicit federation agreements)\"",
+      "duplicado de 1999-dii:E0036: \"Record structure\"",
+      "duplicado de 1999-dii:E0037: \"Check against standard (e.g., style guide wizard for tags)\"",
+      "duplicado de 1999-dii:E0038: \"Validate\"",
+      "duplicado de 1999-dii:E0039: \"Use and reference existing tags and associated semantic structures\"",
+      "duplicado de 1999-dii:E0074: \"Use & reference existing tags & associated semantic structures (extracted from R\"",
+      "duplicado de 1999-dii:E0075: \"create new tags & associated semantic structures\"",
+      "duplicado de 1999-dii:E0076: \"interchange w/other design tools & environments\"",
+      "duplicado de 1999-dii:E0077: \"Record semantic structure in JTA-compliant formalism\"",
+      "duplicado de 1999-dii:E0078: \"Generate standard views\"",
+      "duplicado de 1999-dii:E0079: \"Version metadata objects\"",
+      "duplicado de 1999-dii:E0080: \"Generate a document that includes (by ref or by value) a schema\"",
+      "duplicado de 1999-dii:E0081: \"Develop scheme to permit dynamic cross-referencing and indexing of XML objects.\"",
+      "duplicado de 1999-dii:E0082: \"Generate language (natural language) and charset values\"",
+      "duplicado de 1999-dii:E0083: \"Check conformance\"",
+      "duplicado de 1999-dii:E0084: \"Well-formed\"",
+      "duplicado de 1999-dii:E0038: \"Validate\"",
+      "duplicado de 1999-dii:E0085: \"Extract views of data\"",
+      "duplicado de 1999-dii:E0086: \"Disassemble document to materialize different query results into different tree \"",
+      "duplicado de 1999-dii:E0087: \"Render\"",
+      "duplicado de 1999-dii:E0088: \"Interrogate document\"",
+      "duplicado de 1999-dii:E0089: \"Transmit sufficient metadata to construct alternate, semantically-valid views (e\"",
+      "duplicado de 1999-dii:E0090: \"Express version\"",
+      "duplicado de 1999-dii:E0091: \"Parsers (dom, sax)\"",
+      "duplicado de 1999-dii:E0083: \"Check conformance\"",
+      "duplicado de 1999-dii:E0084: \"Well-formed\"",
+      "duplicado de 1999-dii:E0038: \"Validate\"",
+      "duplicado de 1999-dii:E0092: \"Create validation constraints shall enable a meaningful sharing of XML-based sch\"",
+      "duplicado de 1999-dii:E0093: \"Extract semantically-valid views from an XML document (e.g., XSL)\"",
+      "duplicado de 1999-dii:E0094: \"Disassemble hierarchical view to relational representation\"",
+      "duplicado de 1999-dii:E0087: \"Render\"",
+      "duplicado de 1999-dii:E0116: \"The Registry shall provide standard APIs as specified in Appendix B.\"",
+      "duplicado de 1999-dii:E0123: \"Personnel requirements shall be determined by the developers of the system in wh\"",
+      "duplicado de 1999-dii:E0124: \"Training requirements shall be determined by the developers of the system in whi\"",
+      "duplicado de 1999-dii:E0125: \"The XS software shall be delivered in accordance with DII COE guidelines.\""
+    ],
+    "coverage": {
+      "declared": {
+        "sections": [
+          "1. IDENTIFICATION OF FUNCTIONAL AREA",
+          "2. FUNCTIONAL AREA OVERVIEW",
+          "1. REQUIRED STATES AND MODES",
+          "2. XML SERVICES CAPABILITY REQUIREMENTS",
+          "1. Producer services.",
+          "2. Consumer services.",
+          "3. Manager services",
+          "1. Structure services",
+          "2. Content services",
+          "3. Generate xml & schema documents",
+          "3. Consume xml & schema documents",
+          "4. REGISTRY SERVICES EXTERNAL INTERFACE REQUIREMENTS",
+          "5. DATA ACCESS SERVICES INTERNAL INTERFACE REQUIREMENTS",
+          "6. DATA ACCESS SERVICES INTERNAL DATA REQUIREMENTS",
+          "7. REGISTRY SERVICES ENVIRONMENT REQUIREMENTS",
+          "8. PERSONNEL-RELATED REQUIREMENTS",
+          "9. TRAINING-RELATED REQUIREMENTS",
+          "10. LOGISTICS-RELATED REQUIREMENTS",
+          "12. PACKAGING REQUIREMENTS",
+          "14. PRECEDENCE AND CRITICALITY OF REQUIREMENTS",
+          "2. QUALIFICATION PROVISIONS",
+          "7. APPENDIX A",
+          "1. EXTERNAL PROGRAMMING INTERFACES",
+          "1. INTERNAL PROGRAMMING INTERFACES",
+          "1. INTERFACES TO COMMERCIAL PRODUCTS"
+        ],
+        "last_section": "1."
+      },
+      "secoes_declaradas_sem_requisitos": [
+        "5. DATA ACCESS SERVICES INTERNAL INTERFACE REQUIREMENTS",
+        "6. DATA ACCESS SERVICES INTERNAL DATA REQUIREMENTS",
+        "8. PERSONNEL-RELATED REQUIREMENTS",
+        "9. TRAINING-RELATED REQUIREMENTS",
+        "12. PACKAGING REQUIREMENTS",
+        "14. PRECEDENCE AND CRITICALITY OF REQUIREMENTS"
+      ],
+      "secoes_do_xml_sem_requisitos": {
+        "4.2": 1,
+        "4.4": 1
+      }
+    },
+    "lista_xml": {
+      "n_referencia": 19,
+      "encontrados": 13,
+      "encontrados_inteiros": 9,
+      "encontrados_divididos": 4,
+      "recall": 0.684,
+      "faltando": [
+        {
+          "id": "1999-dii:R0003",
+          "text": "In the fixed (static) mode of operation (base or data processing megacenter), the data management services shall have the capability of being tuned by on-site personnel to adjust for varying workloads and sizes of associated databases. These workloads and databases are expected to change more frequently and to a greater extent than for processing associated with deployed units",
+          "class": "FR",
+          "best_score": 0.71
+        },
+        {
+          "id": "1999-dii:R0004",
+          "text": "In a changing (dynamic) environment, such as with deployed units, the workload and database sizes may be more predetermined (given a more precise mission) and require access to fewer data management administrative capabilities than needed in a fixed environment. The XS shall have the ability to redefine or reset names of connect descriptors to database server instances. Connect descriptors are fully qualified object names and include address (protocol/host/port) and instance name.",
+          "class": "FR",
+          "best_score": 0.39
+        },
+        {
+          "id": "1999-dii:R0005",
+          "text": "In a degraded communications environment, there is a need, for example, to be able to reset session time-out values if the data management services are being accessed by users affected by the communications degradation. At a minimum, the session time-out values shall be user definable and be able to be reset prior to initialization of a user session. The goal is to provide the option of dynamically changing session time values based on current communications performance identified by capabilities of the network management or DBMS.",
+          "class": "FR",
+          "best_score": 0.75
+        },
+        {
+          "id": "1999-dii:R0010",
+          "text": "Producer services A producer is an agent that contributes metadata for inclusion into an XML Registry for the purposes of ensuring maximum semantic understanding of a term as it appears in an XML document. To contribute metadata to a registry, the producer must be able to receive XML registry forms, submit metadata and the related information resource artifacts, and notify. Produce and display submittal forms as part of the Information Resource Submittal Package from the web containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted. The Package is to be compressed and emailed or sent ftp to an addressee. Download Information Resource Submittal Package from the web containing forms, instructions, and tools for submission to XML Registry. Submit prescribed metadata related to information resource type, information resource association, status code, data types specified and other related information specified in Appendix A within a combination of forms. These forms are part of the Information Resource Submittal Package containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted. The Package is to be compressed and emailed or sent ftp to an addressee. Submit metadata by an on-line interactive process Submit metadata by a off-line and interactive batch process Parse submitted XML Registry specification forms Populate XML Registry database Modify of specified terms & definitions of metadata and status of Information Resources. Associate Information Resources specified in Appendix A. Annotate rejected? Assemble registered information resources to form new components. Assemble new DTDs from current Produce DTD as an instantiation (others are database schema, message definition) for modeling environment. Notify change in Information Resources or authorized producer of tag. Provide a capability to post planned changes to a registry Approve and reject submissions Forward request to different registry",
+          "class": "FR",
+          "best_score": 0.33
+        },
+        {
+          "id": "1999-dii:R0011",
+          "text": "Consumer services. A consumer examines a registry to select a tag structure for reuse in one or more applications that will exchange data according to a pre-defined agreement. Discovery View the XML Tags with the following relationships: Ancestor/ Descendant relationship: Provide the capability to view a Tag's origin Uses/Used by relationship: Provide the capability to view a complex Container Tag's parent/child relationship Data type information: Provide the capability to view a tag's data type and related information. Versioning relationship: Provide the capability to view an Information resource's versions Reference Sets: Provide the capability to view text related to the domai values or the related reference set Amplifying information: Provide the capability to view other information resources such as ERwin models, DTDs, documents, etc., which describe or otherwise provide amplifying information. View the XML Tags via a tree/hierarchy structure or tabular format. View the XML Tags by giving the user multiple search options to find a specific Tag. View the XML tags by giving the user the search option to find all tags of a given subscriber/author. Each Information Resource will have its own web page to allow the user to view all pertinent information, according to its information resource type. View the Information Resource Submittal Package containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted. Display an XML Tag Specification form to the author of a given information resource. This XML Tag Spec will be used for inputting the requesting information for a specific Information Resource. Provide capabilities to download the XML Tags or other selected Information Resources. Catalog entities and attributes within servers to enable browsing, searching, retrieving of data related to XML sources. Process ANSI standard SQL as specified in FIPS PUB 127-2 Establish rules to ensure maximum semantic understanding of a term as it appears in an XML document Links to DTDs, DCDs, Namespace Provide a capability to subscribe for notification of changes to Communities of Interest (COE) or Information Resources.",
+          "class": "FR",
+          "best_score": 0.17
+        },
+        {
+          "id": "1999-dii:R0012",
+          "text": "Consume xml & schema documents Parsers (dom, sax) Check conformance Well-formed Validate Create validation constraints shall enable a meaningful sharing of XML-based schemas and related information. Extract semantically-valid views from an XML document (e.g., XSL) Disassemble hierarchical view to relational representation Render",
+          "class": "FR",
+          "best_score": 0.58
+        }
+      ],
+      "so_na_extracao": [
+        {
+          "id": "1999-dii:E0001",
+          "text": "The XS functional area includes Registration of terms (tags and structures), Design of XML schemas, Generation and Consumption of XML documents."
+        },
+        {
+          "id": "1999-dii:E0005",
+          "text": "In the fixed (static) mode of operation (base or data processing megacenter), the data management services shall have the capability of being tuned by on-site personnel to adjust for varying workloads and sizes of associated databases."
+        },
+        {
+          "id": "1999-dii:E0006",
+          "text": "The XS shall have the ability to redefine or reset names of connect descriptors to database server instances."
+        },
+        {
+          "id": "1999-dii:E0007",
+          "text": "At a minimum, the session time-out values shall be user definable and be able to be reset prior to initialization of a user session."
+        },
+        {
+          "id": "1999-dii:E0008",
+          "text": "The goal is to provide the option of dynamically changing session time values based on current communications performance identified by capabilities of the network management or DBMS."
+        },
+        {
+          "id": "1999-dii:E0016",
+          "text": "To contribute metadata to a registry, the producer must be able to receive XML registry forms, submit metadata and the related information resource artifacts, and notify."
+        },
+        {
+          "id": "1999-dii:E0017",
+          "text": "Produce and display submittal forms as part of the Information Resource Submittal Package from the web containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted."
+        },
+        {
+          "id": "1999-dii:E0018",
+          "text": "The Package is to be compressed and emailed or sent ftp to an addressee."
+        },
+        {
+          "id": "1999-dii:E0019",
+          "text": "Download Information Resource Submittal Package from the web containing forms, instructions, and tools for submission to XML Registry."
+        },
+        {
+          "id": "1999-dii:E0020",
+          "text": "Submit prescribed metadata related to information resource type, information resource association, status code, data types specified and other related information specified in Appendix A within a combination of forms."
+        },
+        {
+          "id": "1999-dii:E0021",
+          "text": "These forms are part of the Information Resource Submittal Package containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted."
+        },
+        {
+          "id": "1999-dii:E0022",
+          "text": "Submit metadata by an on-line interactive process"
+        },
+        {
+          "id": "1999-dii:E0023",
+          "text": "Submit metadata by a off-line and interactive batch process"
+        },
+        {
+          "id": "1999-dii:E0024",
+          "text": "Parse submitted XML Registry specification forms"
+        },
+        {
+          "id": "1999-dii:E0025",
+          "text": "Populate XML Registry database"
+        },
+        {
+          "id": "1999-dii:E0026",
+          "text": "Modify of specified terms & definitions of metadata and status of Information Resources."
+        },
+        {
+          "id": "1999-dii:E0027",
+          "text": "Associate Information Resources specified in Appendix A."
+        },
+        {
+          "id": "1999-dii:E0028",
+          "text": "Annotate rejected?"
+        },
+        {
+          "id": "1999-dii:E0029",
+          "text": "Assemble registered information resources to form new components."
+        },
+        {
+          "id": "1999-dii:E0030",
+          "text": "Assemble new DTDs from current"
+        },
+        {
+          "id": "1999-dii:E0031",
+          "text": "Produce DTD as an instantiation (others are database schema, message definition) for modeling environment."
+        },
+        {
+          "id": "1999-dii:E0032",
+          "text": "Notify change in Information Resources or authorized producer of tag."
+        },
+        {
+          "id": "1999-dii:E0033",
+          "text": "Provide a capability to post planned changes to a registry"
+        },
+        {
+          "id": "1999-dii:E0034",
+          "text": "Approve and reject submissions"
+        },
+        {
+          "id": "1999-dii:E0035",
+          "text": "Forward request to different registry"
+        },
+        {
+          "id": "1999-dii:E0036",
+          "text": "Record structure"
+        },
+        {
+          "id": "1999-dii:E0037",
+          "text": "Check against standard (e.g., style guide wizard for tags)"
+        },
+        {
+          "id": "1999-dii:E0038",
+          "text": "Validate"
+        },
+        {
+          "id": "1999-dii:E0039",
+          "text": "Use and reference existing tags and associated semantic structures"
+        },
+        {
+          "id": "1999-dii:E0040",
+          "text": "Detailed information (as specified in paragraph 3.3 of the Data Item Description DI-IPSC-81433) defining these interfaces will be specified during the design phase of the COE XS architecture."
+        },
+        {
+          "id": "1999-dii:E0041",
+          "text": "XML Services provide infrastructure services for mission and support applications using XML technology."
+        },
+        {
+          "id": "1999-dii:E0042",
+          "text": "These services isolate vendor-unique implementations of data access and provide applications a means of avoiding dependencies on physical access models."
+        },
+        {
+          "id": "1999-dii:E0043",
+          "text": "These services also provide data management functions for access to distributed (local and remote) database management systems as one of the solutions for interoperablity."
+        },
+        {
+          "id": "1999-dii:E0045",
+          "text": "Discovery"
+        },
+        {
+          "id": "1999-dii:E0046",
+          "text": "View the XML Tags with the following relationships:"
+        },
+        {
+          "id": "1999-dii:E0047",
+          "text": "Ancestor/ Descendant relationship: Provide the capability to view a Tag’s origin"
+        },
+        {
+          "id": "1999-dii:E0048",
+          "text": "Uses/Used by relationship: Provide the capability to view a complex Container Tag’s parent/child relationship"
+        },
+        {
+          "id": "1999-dii:E0049",
+          "text": "Data type information: Provide the capability to view a tag’s data type and related information."
+        },
+        {
+          "id": "1999-dii:E0050",
+          "text": "Versioning relationship: Provide the capability to view an Information resource’s versions"
+        },
+        {
+          "id": "1999-dii:E0051",
+          "text": "Reference Sets: Provide the capability to view text related to the domain values or the related reference set"
+        },
+        {
+          "id": "1999-dii:E0052",
+          "text": "Amplifying information: Provide the capability to view other information resources such as ERwin models, DTDs, documents, etc., which describe or otherwise provide amplifying information."
+        },
+        {
+          "id": "1999-dii:E0053",
+          "text": "View the XML Tags via a tree/ hierarchy structure or tabular format."
+        },
+        {
+          "id": "1999-dii:E0054",
+          "text": "View the XML Tags by giving the user multiple search options to find a specific Tag."
+        },
+        {
+          "id": "1999-dii:E0055",
+          "text": "View the XML tags by giving the user the search option to find all tags of a given subscriber/author."
+        },
+        {
+          "id": "1999-dii:E0056",
+          "text": "Each Information Resource will have its own web page to allow the user to view all pertinent information, according to its information resource type."
+        },
+        {
+          "id": "1999-dii:E0057",
+          "text": "View the Information Resource Submittal Package containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted."
+        },
+        {
+          "id": "1999-dii:E0058",
+          "text": "Display an XML Tag Specification form to the author of a given information resource."
+        },
+        {
+          "id": "1999-dii:E0059",
+          "text": "This XML Tag Spec will be used for inputting the requesting information for a specific Information Resource."
+        },
+        {
+          "id": "1999-dii:E0060",
+          "text": "Provide capabilities to download the XML Tags or other selected Information Resources."
+        },
+        {
+          "id": "1999-dii:E0061",
+          "text": "Catalog entities and attributes within servers to enable browsing, searching, retrieving of data related to XML sources."
+        },
+        {
+          "id": "1999-dii:E0062",
+          "text": "Process ANSI standard SQL as specified in FIPS PUB 127-2"
+        },
+        {
+          "id": "1999-dii:E0063",
+          "text": "Establish rules to ensure maximum semantic understanding of a term as it appears in an XML document"
+        },
+        {
+          "id": "1999-dii:E0064",
+          "text": "Links to DTDs, DCDs,"
+        },
+        {
+          "id": "1999-dii:E0065",
+          "text": "Namespace"
+        },
+        {
+          "id": "1999-dii:E0066",
+          "text": "Provide a capability to subscribe for notification of changes to Communities of Interest (COE) or Information Resources."
+        },
+        {
+          "id": "1999-dii:E0067",
+          "text": "create and manage usernames, superusers"
+        },
+        {
+          "id": "1999-dii:E0068",
+          "text": "Establish acceptable naming convention not to be in conflict with the DOD data standards convention and establish a relationship to other naming conventions."
+        },
+        {
+          "id": "1999-dii:E0069",
+          "text": "Create a naming structure within the COE architecture to express the context and relationship of the naming convention to other naming conventions specified in the I&RTS."
+        },
+        {
+          "id": "1999-dii:E0070",
+          "text": "Define a set of metadata tags, information attributed to metadata tags (meta-metadata) and other related terms for the maintenance and control of XML tags."
+        },
+        {
+          "id": "1999-dii:E0071",
+          "text": "Review/approve submission"
+        },
+        {
+          "id": "1999-dii:E0072",
+          "text": "Monitor changes to data models recorded in Registry"
+        },
+        {
+          "id": "1999-dii:E0073",
+          "text": "pass request off to … (per explicit federation agreements)"
+        },
+        {
+          "id": "1999-dii:E0074",
+          "text": "Use & reference existing tags & associated semantic structures (extracted from Registry)"
+        },
+        {
+          "id": "1999-dii:E0075",
+          "text": "create new tags & associated semantic structures"
+        },
+        {
+          "id": "1999-dii:E0076",
+          "text": "interchange w/other design tools & environments"
+        },
+        {
+          "id": "1999-dii:E0077",
+          "text": "Record semantic structure in JTA-compliant formalism"
+        },
+        {
+          "id": "1999-dii:E0078",
+          "text": "Generate standard views"
+        },
+        {
+          "id": "1999-dii:E0079",
+          "text": "Version metadata objects"
+        },
+        {
+          "id": "1999-dii:E0080",
+          "text": "Generate a document that includes (by ref or by value) a schema"
+        },
+        {
+          "id": "1999-dii:E0081",
+          "text": "Develop scheme to permit dynamic cross-referencing and indexing of XML objects."
+        },
+        {
+          "id": "1999-dii:E0082",
+          "text": "Generate language (natural language) and charset values"
+        },
+        {
+          "id": "1999-dii:E0083",
+          "text": "Check conformance"
+        },
+        {
+          "id": "1999-dii:E0084",
+          "text": "Well-formed"
+        },
+        {
+          "id": "1999-dii:E0085",
+          "text": "Extract views of data"
+        },
+        {
+          "id": "1999-dii:E0086",
+          "text": "Disassemble document to materialize different query results into different tree structure"
+        },
+        {
+          "id": "1999-dii:E0087",
+          "text": "Render"
+        },
+        {
+          "id": "1999-dii:E0088",
+          "text": "Interrogate document"
+        },
+        {
+          "id": "1999-dii:E0089",
+          "text": "Transmit sufficient metadata to construct alternate, semantically-valid views (e.g., XSL)"
+        },
+        {
+          "id": "1999-dii:E0090",
+          "text": "Express version"
+        },
+        {
+          "id": "1999-dii:E0091",
+          "text": "Parsers (dom, sax)"
+        },
+        {
+          "id": "1999-dii:E0092",
+          "text": "Create validation constraints shall enable a meaningful sharing of XML-based schemas and related information."
+        },
+        {
+          "id": "1999-dii:E0093",
+          "text": "Extract semantically-valid views from an XML document (e.g., XSL)"
+        },
+        {
+          "id": "1999-dii:E0094",
+          "text": "Disassemble hierarchical view to relational representation"
+        },
+        {
+          "id": "1999-dii:E0095",
+          "text": "Network Administration"
+        },
+        {
+          "id": "1999-dii:E0096",
+          "text": "System Administration"
+        },
+        {
+          "id": "1999-dii:E0097",
+          "text": "Security Administration"
+        },
+        {
+          "id": "1999-dii:E0098",
+          "text": "Communications"
+        },
+        {
+          "id": "1999-dii:E0099",
+          "text": "Network Services"
+        },
+        {
+          "id": "1999-dii:E0100",
+          "text": "Distributed Computing Services"
+        },
+        {
+          "id": "1999-dii:E0101",
+          "text": "Data Interchange Services"
+        },
+        {
+          "id": "1999-dii:E0102",
+          "text": "Executive Manager"
+        },
+        {
+          "id": "1999-dii:E0103",
+          "text": "Multi-Media Support"
+        },
+        {
+          "id": "1999-dii:E0104",
+          "text": "Office Automation"
+        },
+        {
+          "id": "1999-dii:E0105",
+          "text": "Message Processing"
+        },
+        {
+          "id": "1999-dii:E0106",
+          "text": "Correlation"
+        },
+        {
+          "id": "1999-dii:E0107",
+          "text": "MCG&I"
+        },
+        {
+          "id": "1999-dii:E0108",
+          "text": "Alerts"
+        },
+        {
+          "id": "1999-dii:E0109",
+          "text": "On-line Help"
+        },
+        {
+          "id": "1999-dii:E0110",
+          "text": "Developer’s Toolkit"
+        },
+        {
+          "id": "1999-dii:E0111",
+          "text": "Sybase"
+        },
+        {
+          "id": "1999-dii:E0112",
+          "text": "Oracle"
+        },
+        {
+          "id": "1999-dii:E0113",
+          "text": "Informix."
+        },
+        {
+          "id": "1999-dii:E0114",
+          "text": "COE Software will be qualified through formal validation tests of the SRS level requirements."
+        },
+        {
+          "id": "1999-dii:E0115",
+          "text": "The Qualification Methods applied to the software shall include test, demonstration, analysis, and inspection (T, D, A, I)."
+        },
+        {
+          "id": "1999-dii:E0117",
+          "text": "This is the real-time operations that must react to varying degrees of readiness to full scale wartime operations such as crisis planning with the use of heterogeneous data types and sources, transfer capabilities, data management services."
+        },
+        {
+          "id": "1999-dii:E0118",
+          "text": "Portion of XS services shall be used by various classes of users: data consumers, data and database managers, network information infrastructure resource managers."
+        },
+        {
+          "id": "1999-dii:E0119",
+          "text": "This mode includes modification and/or addition of application data segments, user permission, privileges, and restructuring storage and memory areas."
+        },
+        {
+          "id": "1999-dii:E0126",
+          "text": "The XS developer is responsible for software maintenance, software support, and software updates."
+        },
+        {
+          "id": "1999-dii:E0127",
+          "text": "The DISA Configuration Manager (CM) is responsible for distribution of the XS product to system developers."
+        },
+        {
+          "id": "1999-dii:E0128",
+          "text": "To ensure interoperability, this registry provides a baseline set of tags developed through coordination and approval among the Community."
+        },
+        {
+          "id": "1999-dii:E0129",
+          "text": "The Registry allows a user to browse, search, and retrieve data that satisfy your requirements."
+        },
+        {
+          "id": "1999-dii:E0130",
+          "text": "The Registry has a substring search capability so that the user may easily find information resources that meet the criteria."
+        },
+        {
+          "id": "1999-dii:E0131",
+          "text": "The user may specify whether to search for the term within the name of the information resource or the definition or both."
+        },
+        {
+          "id": "1999-dii:E0132",
+          "text": "Developers are urged to review the baseline tags, adopt them where possible, and subscribe to future notifications about the tags."
+        },
+        {
+          "id": "1999-dii:E0133",
+          "text": "If, after reviewing the tags in the Registry, you cannot reuse an existing specification (a.k.a. Document Type Definition (DTD)) or existing tags, you may submit your proposed tag to a Community of Interest (COI) and provide amplifying information for all to understand the semantics for its proper use."
+        },
+        {
+          "id": "1999-dii:E0134",
+          "text": "The COE Chief Engineer will approve a single Point of Contact (POC) for a COI to manage the tags within that COI."
+        },
+        {
+          "id": "1999-dii:E0135",
+          "text": "The COE Chief Engineer will reserve ultimate authority to mediate any unresolved disputes within all COIs."
+        },
+        {
+          "id": "1999-dii:E0136",
+          "text": "Tags and semantics will be analyzed to identify opportunities to consolidate tags towards a single or a minimal number of representations."
+        },
+        {
+          "id": "1999-dii:E0137",
+          "text": "The POC responsibilities will include the transitioning of information resources from one status to another."
+        },
+        {
+          "id": "1999-dii:E0138",
+          "text": "Review Tags in Registry and decide what additions/ modifications to submit (if any)"
+        },
+        {
+          "id": "1999-dii:E0139",
+          "text": "Fill out one XML submission document to package multiple Tags"
+        },
+        {
+          "id": "1999-dii:E0140",
+          "text": "Specify relationships among Tags, provide valid values, and add to submission package"
+        },
+        {
+          "id": "1999-dii:E0141",
+          "text": "Include amplifying info associated with specific Tag(s)"
+        },
+        {
+          "id": "1999-dii:E0142",
+          "text": "Zip and attach submission package to e-mail message to: ____________________"
+        },
+        {
+          "id": "1999-dii:E0143",
+          "text": "Use \"XML_Attributes\" sparingly"
+        },
+        {
+          "id": "1999-dii:E0144",
+          "text": "If the term is well recognized outside its container term, designate it as an element."
+        },
+        {
+          "id": "1999-dii:E0145",
+          "text": "Include descriptive definitions AND synonyms for the Information Resource Definition."
+        },
+        {
+          "id": "1999-dii:E0146",
+          "text": "Initially, the Registry will not have keyword, thesaurus, or ontology support but it will have a substring search for a number of fields, including definition."
+        },
+        {
+          "id": "1999-dii:E0147",
+          "text": "The status levels are developmental, candidate, approved, rejected, and retired."
+        }
+      ]
+    },
+    "gabarito_reunioes": {
+      "n_referencia": 19,
+      "encontrados": 13,
+      "encontrados_inteiros": 9,
+      "encontrados_divididos": 4,
+      "recall": 0.684,
+      "faltando": [
+        {
+          "id": "1999-dii:R0003",
+          "text": "In the fixed (static) mode of operation (base or data processing megacenter), the data management services shall have the capability of being tuned by on-site personnel to adjust for varying workloads and sizes of associated databases. These workloads and databases are expected to change more frequently and to a greater extent than for processing associated with deployed units",
+          "class": "FR",
+          "best_score": 0.71
+        },
+        {
+          "id": "1999-dii:R0004",
+          "text": "In a changing (dynamic) environment, such as with deployed units, the workload and database sizes may be more predetermined (given a more precise mission) and require access to fewer data management administrative capabilities than needed in a fixed environment. The XS shall have the ability to redefine or reset names of connect descriptors to database server instances. Connect descriptors are fully qualified object names and include address (protocol/host/port) and instance name.",
+          "class": "FR",
+          "best_score": 0.39
+        },
+        {
+          "id": "1999-dii:R0005",
+          "text": "In a degraded communications environment, there is a need, for example, to be able to reset session time-out values if the data management services are being accessed by users affected by the communications degradation. At a minimum, the session time-out values shall be user definable and be able to be reset prior to initialization of a user session. The goal is to provide the option of dynamically changing session time values based on current communications performance identified by capabilities of the network management or DBMS.",
+          "class": "FR",
+          "best_score": 0.75
+        },
+        {
+          "id": "1999-dii:R0010",
+          "text": "Producer services A producer is an agent that contributes metadata for inclusion into an XML Registry for the purposes of ensuring maximum semantic understanding of a term as it appears in an XML document. To contribute metadata to a registry, the producer must be able to receive XML registry forms, submit metadata and the related information resource artifacts, and notify. Produce and display submittal forms as part of the Information Resource Submittal Package from the web containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted. The Package is to be compressed and emailed or sent ftp to an addressee. Download Information Resource Submittal Package from the web containing forms, instructions, and tools for submission to XML Registry. Submit prescribed metadata related to information resource type, information resource association, status code, data types specified and other related information specified in Appendix A within a combination of forms. These forms are part of the Information Resource Submittal Package containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted. The Package is to be compressed and emailed or sent ftp to an addressee. Submit metadata by an on-line interactive process Submit metadata by a off-line and interactive batch process Parse submitted XML Registry specification forms Populate XML Registry database Modify of specified terms & definitions of metadata and status of Information Resources. Associate Information Resources specified in Appendix A. Annotate rejected? Assemble registered information resources to form new components. Assemble new DTDs from current Produce DTD as an instantiation (others are database schema, message definition) for modeling environment. Notify change in Information Resources or authorized producer of tag. Provide a capability to post planned changes to a registry Approve and reject submissions Forward request to different registry",
+          "class": "FR",
+          "best_score": 0.33
+        },
+        {
+          "id": "1999-dii:R0011",
+          "text": "Consumer services. A consumer examines a registry to select a tag structure for reuse in one or more applications that will exchange data according to a pre-defined agreement. Discovery View the XML Tags with the following relationships: Ancestor/ Descendant relationship: Provide the capability to view a Tag's origin Uses/Used by relationship: Provide the capability to view a complex Container Tag's parent/child relationship Data type information: Provide the capability to view a tag's data type and related information. Versioning relationship: Provide the capability to view an Information resource's versions Reference Sets: Provide the capability to view text related to the domai values or the related reference set Amplifying information: Provide the capability to view other information resources such as ERwin models, DTDs, documents, etc., which describe or otherwise provide amplifying information. View the XML Tags via a tree/hierarchy structure or tabular format. View the XML Tags by giving the user multiple search options to find a specific Tag. View the XML tags by giving the user the search option to find all tags of a given subscriber/author. Each Information Resource will have its own web page to allow the user to view all pertinent information, according to its information resource type. View the Information Resource Submittal Package containing the following Information Resource artifacts: XML Tag Specification, XML Spec (i.e. DTD, DCD etc.), Sample of XML document of the tag to be submitted. Display an XML Tag Specification form to the author of a given information resource. This XML Tag Spec will be used for inputting the requesting information for a specific Information Resource. Provide capabilities to download the XML Tags or other selected Information Resources. Catalog entities and attributes within servers to enable browsing, searching, retrieving of data related to XML sources. Process ANSI standard SQL as specified in FIPS PUB 127-2 Establish rules to ensure maximum semantic understanding of a term as it appears in an XML document Links to DTDs, DCDs, Namespace Provide a capability to subscribe for notification of changes to Communities of Interest (COE) or Information Resources.",
+          "class": "FR",
+          "best_score": 0.17
+        },
+        {
+          "id": "1999-dii:R0012",
+          "text": "Consume xml & schema documents Parsers (dom, sax) Check conformance Well-formed Validate Create validation constraints shall enable a meaningful sharing of XML-based schemas and related information. Extract semantically-valid views from an XML document (e.g., XSL) Disassemble hierarchical view to relational representation Render",
+          "class": "FR",
+          "best_score": 0.58
+        }
+      ]
+    }
+  }
+}

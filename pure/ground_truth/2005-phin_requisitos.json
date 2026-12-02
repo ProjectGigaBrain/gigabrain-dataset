@@ -1,0 +1,3238 @@
+{
+  "doc_id": "2005-phin",
+  "source": "pure/originais/2005-phin.pdf",
+  "n_requirements": 149,
+  "by_class": {
+    "FR": 131,
+    "NFR": 18
+  },
+  "n_flagged_not_requirement": 0,
+  "requirements": [
+    {
+      "id": "2005-phin:E0001",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "High-level requirement from Introduction.",
+      "parts": [],
+      "section": "1 INTRODUCTION",
+      "subtype": null,
+      "text": "OM should aid in the collection and analysis of data to support identifying and containing the health event.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0002",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "Contains both a configurability requirement and a data capture requirement.",
+      "parts": [
+        "OM systems should be configurable to meet the needs of different types of health events",
+        "OM systems should capture data related to cases, contacts, investigations, exposures, relationships, clinical and environmental specimens/samples, laboratory results, vaccinations and treatments, travel history, and conveyance information"
+      ],
+      "section": "1 INTRODUCTION",
+      "subtype": null,
+      "text": "OM systems should be configurable to meet the needs of different types of health events, and capture data related to cases, contacts, investigations, exposures, relationships, clinical and environmental specimens/samples, laboratory results, vaccinations and treatments, travel history, and conveyance information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0003",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "1 INTRODUCTION",
+      "subtype": null,
+      "text": "The application should also allow for new objects to be defined and created during the course of an investigation.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0004",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Descriptive statement of core system functionality without a modal verb.",
+      "parts": [
+        "Ability to collect data related to cases and exposures",
+        "Ability to create traceable links between all appropriate entities"
+      ],
+      "section": "1 INTRODUCTION",
+      "subtype": null,
+      "text": "Central to the functionality of a system supporting OM is the ability to collect data related to cases and exposures and to create traceable links between all appropriate entities.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0005",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "1 INTRODUCTION",
+      "subtype": null,
+      "text": "Systems supporting OM should also be integrated with the systems supporting early event detection, countermeasure administration, laboratory, and surveillance to achieve the primary goal of managing the response to and mitigating the effects of an event.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0006",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1",
+      "modality": "should",
+      "note": "Prefixed in the document with \"2.1 System Architecture:\".",
+      "parts": [],
+      "section": "2 OUTBREAK MANAGEMENT FUNCTIONAL REQUIREMENTS",
+      "subtype": "MN",
+      "text": "Broad system-level needs, such as flexible configuration, should be addressed by systems supporting OM.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0001"
+      ]
+    },
+    {
+      "id": "2005-phin:E0007",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2",
+      "modality": "other",
+      "note": "Prefixed in the document with \"2.2 Data Requirements:\". Uses \"need\" as the obligation verb.",
+      "parts": [],
+      "section": "2 OUTBREAK MANAGEMENT FUNCTIONAL REQUIREMENTS",
+      "subtype": null,
+      "text": "Systems supporting OM need a variety of data to support investigations, including data regarding demographics, cases, exposures, investigations, agents, contacts, specimen/sample collection, laboratory tests, travel and conveyance, and restriction monitoring.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0008",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.3",
+      "modality": "should",
+      "note": "Prefixed in the document with \"2.3 System Functions and Behaviors:\".",
+      "parts": [
+        "Systems supporting OM should support case investigation",
+        "Systems supporting OM should maintain detailed and comprehensive linkages",
+        "Systems supporting OM should trace contacts",
+        "Systems supporting OM should support quarantine and isolation monitoring activities"
+      ],
+      "section": "2 OUTBREAK MANAGEMENT FUNCTIONAL REQUIREMENTS",
+      "subtype": null,
+      "text": "Systems supporting OM should support case investigation, maintain detailed and comprehensive linkages, trace contacts, and quarantine and isolation monitoring activities.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0002"
+      ]
+    },
+    {
+      "id": "2005-phin:E0009",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4",
+      "modality": "should",
+      "note": "Prefixed in the document with \"2.4 Analysis, Visualization, and Report Generation:\".",
+      "parts": [],
+      "section": "2 OUTBREAK MANAGEMENT FUNCTIONAL REQUIREMENTS",
+      "subtype": null,
+      "text": "Systems supporting OM should enable investigators to produce both aggregated and individual reports about affected entities and events.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0003"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0003"
+      ]
+    },
+    {
+      "id": "2005-phin:E0010",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5",
+      "modality": "must",
+      "note": "Prefixed in the document with \"2.5 System Integration and Data Exchange:\". Also constrains exchange to established standards.",
+      "parts": [],
+      "section": "2 OUTBREAK MANAGEMENT FUNCTIONAL REQUIREMENTS",
+      "subtype": null,
+      "text": "OM information must be exchangeable, based on established standards, between systems involved in the investigation, identification, confirmation, and reporting of a health event.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0004"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0004"
+      ]
+    },
+    {
+      "id": "2005-phin:E0011",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.6",
+      "modality": "should",
+      "note": "Prefixed in the document with \"2.6 Vocabulary Standards:\". \"they\" and \"them\" refer to \"Standard vocabulary lists and data structures\" defined by standards organizations in the preceding sentence.",
+      "parts": [],
+      "section": "2 OUTBREAK MANAGEMENT FUNCTIONAL REQUIREMENTS",
+      "subtype": "OT",
+      "text": "Where they exist, systems supporting OM should use them.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0012",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.6",
+      "modality": "should",
+      "note": "\"they\" refers to additional standard vocabulary lists and data structures. No trailing period in source document.",
+      "parts": [
+        "As additional standards are defined, they should be accepted",
+        "As additional standards are defined, they should be implemented"
+      ],
+      "section": "2 OUTBREAK MANAGEMENT FUNCTIONAL REQUIREMENTS",
+      "subtype": "OT",
+      "text": "As additional standards are defined, they should be accepted and implemented",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0013",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "2.7",
+      "modality": "should",
+      "note": "Prefixed in the document with \"2.7 Operations:\". Operational/organizational requirement.",
+      "parts": [],
+      "section": "2 OUTBREAK MANAGEMENT FUNCTIONAL REQUIREMENTS",
+      "subtype": "OT",
+      "text": "Personnel, roles, activities, and responsibilities necessary to support all aspects of OM should be clearly defined.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0006"
+      ]
+    },
+    {
+      "id": "2005-phin:E0014",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": "2.8",
+      "modality": "none",
+      "note": "Prefixed in the document with \"2.8 System Security and Availability:\". Descriptive statement without modal verb defining required security protections.",
+      "parts": [
+        "Security of OM data includes the protection of data from corruption and access by unauthorized individuals",
+        "Security of OM data includes the protection of the actual systems supporting OM from sabotage or other failure"
+      ],
+      "section": "2 OUTBREAK MANAGEMENT FUNCTIONAL REQUIREMENTS",
+      "subtype": "SE",
+      "text": "Security of OM data includes the protection of data from corruption and access by unauthorized individuals, as well as the protection of the actual systems supporting OM from sabotage or other failure.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0007"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0007"
+      ]
+    },
+    {
+      "id": "2005-phin:E0015",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.8",
+      "modality": "must",
+      "note": "Continuity of operations / availability requirement.",
+      "parts": [],
+      "section": "2 OUTBREAK MANAGEMENT FUNCTIONAL REQUIREMENTS",
+      "subtype": "A",
+      "text": "A plan must be established for continuing activities when systems supporting OM are unavailable.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0007"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0007"
+      ]
+    },
+    {
+      "id": "2005-phin:E0016",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.9",
+      "modality": "must",
+      "note": "Prefixed in the document with \"2.9 Privacy:\".",
+      "parts": [],
+      "section": "2 OUTBREAK MANAGEMENT FUNCTIONAL REQUIREMENTS",
+      "subtype": "SE",
+      "text": "Patients, organizations, and personnel must be protected from fraudulent and unauthorized use of their information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0008"
+      ]
+    },
+    {
+      "id": "2005-phin:E0017",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.1",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.1 SYSTEM ARCHITECTURE",
+      "subtype": null,
+      "text": "Systems designed to support OM must offer configuration flexibility so that new data fields, entities, entity types and relationship types may be added to capture information unique to each particular health event.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0009"
+      ]
+    },
+    {
+      "id": "2005-phin:E0018",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.2",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.1 SYSTEM ARCHITECTURE",
+      "subtype": null,
+      "text": "Systems supporting OM must support structured data entry for common forms and fields to ensure data integrity, validity, and standardization.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0010"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0010"
+      ]
+    },
+    {
+      "id": "2005-phin:E0019",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.3",
+      "modality": "should",
+      "note": "Deployment / portability requirement.",
+      "parts": [],
+      "section": "2.1 SYSTEM ARCHITECTURE",
+      "subtype": "PO",
+      "text": "Systems supporting OM should support multiple deployment options (e.g., client server, disconnected, and potentially web based).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0012"
+      ]
+    },
+    {
+      "id": "2005-phin:E0020",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.3.1",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.1 SYSTEM ARCHITECTURE",
+      "subtype": null,
+      "text": "Systems supporting OM should provide the ability for computers in disconnected mode to reconnect to a server to share OM data among other computers that operate in disconnected mode.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0013"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0013"
+      ]
+    },
+    {
+      "id": "2005-phin:E0021",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.3.2",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.1 SYSTEM ARCHITECTURE",
+      "subtype": null,
+      "text": "OM data should be synchronized so that all instances of OM applications working from the same server are able to share and use the same data.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0014"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0014"
+      ]
+    },
+    {
+      "id": "2005-phin:E0022",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.4",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.1 SYSTEM ARCHITECTURE",
+      "subtype": null,
+      "text": "Systems supporting OM should be able to electronically record and store data from remote devices that may be uploaded to an aggregating system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0015"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0015"
+      ]
+    },
+    {
+      "id": "2005-phin:E0023",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.1.5",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.1 SYSTEM ARCHITECTURE",
+      "subtype": null,
+      "text": "Systems supporting OM should be capable of using configurable, domain-specific vocabulary.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0016"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0016"
+      ]
+    },
+    {
+      "id": "2005-phin:E0024",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Introductory sentence in 2.2.1; may be considered a high-level requirement or introductory framing for 2.2.1.1-2.2.1.9. Uses verb 'requires'.",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "Each type of entity requires specific data to be collected.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0025",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.1",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "Systems supporting OM must have the capability to capture demographic data about persons involved in an OM investigation, including: Subject ID, name, address, date of birth, gender, phone number, race, ethnicity, and country of citizenship.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0017"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0017"
+      ]
+    },
+    {
+      "id": "2005-phin:E0026",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.1.a",
+      "modality": "may",
+      "note": "",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "Other descriptive details may be captured, such as occupation and work history.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0027",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.2",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "Systems supporting OM must have the capability to capture data about organizations (e.g., a local health department, a university, a professional association) involved in an OM investigation, including: organization name, location, and contact information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0018"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0018"
+      ]
+    },
+    {
+      "id": "2005-phin:E0028",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.3",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "Systems supporting OM must have the capability to capture data about locations involved in an OM investigation, including: name (if applicable), type (e.g., floor, building, room, store), street address, city, state, zip code, country, GPS coordinates, and other specific details (e.g., a specific building on a campus, a business branch location, a local chapter’s meeting hall)",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0019"
+      ]
+    },
+    {
+      "id": "2005-phin:E0029",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.4",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "Systems supporting OM must have the capability to capture data about any animals involved in an OM investigation, including: type (dog, monkey, etc), age, gender, owner’s name and address, color, weight, and species.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0020"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0020"
+      ]
+    },
+    {
+      "id": "2005-phin:E0030",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.4",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "A Subject ID should also be collected for animals in an OM investigation.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0021"
+      ]
+    },
+    {
+      "id": "2005-phin:E0031",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "2.2.1.4",
+      "modality": "may",
+      "note": "Rationale/operational note about animal identification; included with low confidence because it states animals 'may need to be tagged'.",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "It may be a challenge to ensure unambiguous identification because demographic details of an animal are not easily identified; therefore, animals involved in investigations may need to be tagged.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0022"
+      ]
+    },
+    {
+      "id": "2005-phin:E0032",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.5",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "Systems supporting OM must have the capability to capture data for any object involved in an OM investigation, such as a letter, invoice, food item, or any object that cannot be classified as a “person, organization, place, or animal.”",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0023"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0023"
+      ]
+    },
+    {
+      "id": "2005-phin:E0033",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.5",
+      "modality": "may",
+      "note": "Specifies optional data fields for objects in 2.2.1.5.",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "Collected data may include: name of the object, type, physical descriptors, address, identification number (e.g. serial number, package slip number), and relevant dates and times (e.g., invoice date, shipping date, packaging date).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0023"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0023"
+      ]
+    },
+    {
+      "id": "2005-phin:E0034",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.6",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "Systems supporting OM must have the capability to capture data about any conveyance involved in an OM investigation, including: type of conveyance, route taken (e.g., flight number), etc.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0024"
+      ]
+    },
+    {
+      "id": "2005-phin:E0035",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.7",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "Systems supporting OM must have the capability to capture data about any public or private gathering of people (e.g., church social, ball game) involved in an OM investigation, including: time, location, nature of the event, etc.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0025"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0025"
+      ]
+    },
+    {
+      "id": "2005-phin:E0036",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.8",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "Systems supporting OM must have the capability to capture data about any living things other than persons or animals that are involved in an OM investigation, including: type of living thing, and other customizable data collection questions.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0026"
+      ]
+    },
+    {
+      "id": "2005-phin:E0037",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.1.9",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.1 Entity Data",
+      "subtype": null,
+      "text": "Systems supporting OM must have the capability to capture an entity’s travel history to support investigations of entities infected, exposed or potentially exposed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0027"
+      ]
+    },
+    {
+      "id": "2005-phin:E0038",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.2.1",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.2 Health Event Data",
+      "subtype": null,
+      "text": "When a health event is investigated, it must be assigned an event identifier (i.e., Event ID) that is unique within the jurisdiction.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0028"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0028"
+      ]
+    },
+    {
+      "id": "2005-phin:E0039",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.2.2",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.2 Health Event Data",
+      "subtype": null,
+      "text": "Data describing the health event should be captured, including the reason for the investigation, the category of event (e.g. environmental, infectious), the date the event began, the suspected agent (if known) or investigation focus, the geographic area impacted by the event, as well as the event status (e.g., open, closed).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0029"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0029"
+      ]
+    },
+    {
+      "id": "2005-phin:E0040",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.2.3",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.2 Health Event Data",
+      "subtype": null,
+      "text": "Systems supporting OM should have the ability to record the case definition for a health event.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0030"
+      ]
+    },
+    {
+      "id": "2005-phin:E0041",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.2.4",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.2 Health Event Data",
+      "subtype": null,
+      "text": "Systems supporting OM should have the ability to capture changes to the case definition that occur as the health event evolves.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0031"
+      ]
+    },
+    {
+      "id": "2005-phin:E0042",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.3.1",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.3 Travel History and Conveyance Data",
+      "subtype": null,
+      "text": "Travel history data should include information such as the method of transportation (e.g. bus, plane, boat, car), flight number, departure and arrival dates and times, and the origination and destination locations (city, state, and country).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0032"
+      ]
+    },
+    {
+      "id": "2005-phin:E0043",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.3.1.a",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.3 Travel History and Conveyance Data",
+      "subtype": null,
+      "text": "Information about each leg of a trip, as well as the parent information about the trip, should be captured.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0033"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0033"
+      ]
+    },
+    {
+      "id": "2005-phin:E0044",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.3.2",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.3 Travel History and Conveyance Data",
+      "subtype": null,
+      "text": "Travel history data to be collected for an animal or object should include shipping invoices, animal shelter delivery and adoption receipts, and delivery schedules (including delivery vehicle and driver information).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0035"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0035"
+      ]
+    },
+    {
+      "id": "2005-phin:E0045",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.3.3",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.3 Travel History and Conveyance Data",
+      "subtype": null,
+      "text": "Detailed conveyance data must be collected when relevant to the investigation, including the carrier identifier, the type of conveyance (such as airplane, bus, or train, among countless others), as well as the make, model, year, and identification number (e.g., VIN) of each vehicle with which the entity was in contact (if this information is relevant to the investigation).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0036"
+      ]
+    },
+    {
+      "id": "2005-phin:E0046",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.1",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.4 Case Investigation and Exposure Contact Data",
+      "subtype": null,
+      "text": "Because attributes of both case and exposure data may describe the same entity, systems supporting OM must have the ability to avoid capturing redundant entity demographic information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0037"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0037"
+      ]
+    },
+    {
+      "id": "2005-phin:E0047",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.2.a",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.4.2 Public Health Case Data",
+      "subtype": null,
+      "text": "Case data about the entity should include: a case identifier (i.e., Case ID) that is unique within the jurisdiction being reported, the suspected agent, case diagnosis, health status (e.g., no symptoms, acute illness), case status (e.g., confirmed, probable, suspect), investigation dates, clinical history, symptom onset date and time, epidemiological links to other cases, and priority (e.g., high, medium, low).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0038"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0038"
+      ]
+    },
+    {
+      "id": "2005-phin:E0048",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.2.b",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.4.2 Public Health Case Data",
+      "subtype": null,
+      "text": "There must be a means to update the case diagnosis either manually or automatically if the case definition changes during an event.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0039"
+      ]
+    },
+    {
+      "id": "2005-phin:E0049",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.2.c",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.4.2 Public Health Case Data",
+      "subtype": null,
+      "text": "Epidemiological (epi) data must be collected to assist in the case investigation of events.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0040"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0040"
+      ]
+    },
+    {
+      "id": "2005-phin:E0050",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "2.2.4.2.c",
+      "modality": "none",
+      "note": "Second sentence of 2.2.4.2.c; specifies standard epidemiological data fields to be collected.",
+      "parts": [],
+      "section": "2.2.4.2 Public Health Case Data",
+      "subtype": null,
+      "text": "Standard epi data to be collected includes: onset date and time of symptoms, type of symptoms, risk factors, medical history data, laboratory data, procedure data, and questionnaire responses.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0051",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.2.d",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.4.2 Public Health Case Data",
+      "subtype": null,
+      "text": "Systems supporting OM must allow for dynamic, event-specific case investigation data to be captured.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0041"
+      ]
+    },
+    {
+      "id": "2005-phin:E0052",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.2.e",
+      "modality": "must",
+      "note": "",
+      "parts": [
+        "In the context of a case, all entities exposed to a case must be recorded.",
+        "In the context of a case, all entities exposed to a case must be linked to the case."
+      ],
+      "section": "2.2.4.2 Public Health Case Data",
+      "subtype": null,
+      "text": "In the context of a case, all entities exposed to a case must be recorded and linked to the case.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0042"
+      ]
+    },
+    {
+      "id": "2005-phin:E0053",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.2.f",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.4.2 Public Health Case Data",
+      "subtype": null,
+      "text": "Demographic information should be collected about the investigator, including their name, address, and contact information, so that the investigator may be contacted to answer questions or to provide additional information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0043"
+      ]
+    },
+    {
+      "id": "2005-phin:E0054",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.2.g",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.4.2 Public Health Case Data",
+      "subtype": null,
+      "text": "Both the jurisdiction investigating the event and the jurisdiction reporting the cases and associated investigations must be captured.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0044"
+      ]
+    },
+    {
+      "id": "2005-phin:E0055",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.2.h",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.4.2 Public Health Case Data",
+      "subtype": null,
+      "text": "Systems supporting OM should have the ability to classify entities associated with the investigation as investigation controls.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0046"
+      ]
+    },
+    {
+      "id": "2005-phin:E0056",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.3.a",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.4.3 Exposure Contact Data",
+      "subtype": null,
+      "text": "Exposure investigation data to be captured must include information related to exposure levels, type of exposure (e.g., intimate, social, household, common conveyance), place of exposure, length of time the entity was exposed, frequency of exposure, and the entity’s proximity to the source of exposure.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0047"
+      ]
+    },
+    {
+      "id": "2005-phin:E0057",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.3.b",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.4.3 Exposure Contact Data",
+      "subtype": null,
+      "text": "Detailed data must be collected about the source of exposure as well as the exposed entity to support contact exposure tracing.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0048"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0048"
+      ]
+    },
+    {
+      "id": "2005-phin:E0058",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "2.2.4.3.b",
+      "modality": "none",
+      "note": "Second sentence of 2.2.4.3.b; specifies exposure data fields to be collected.",
+      "parts": [],
+      "section": "2.2.4.3 Exposure Contact Data",
+      "subtype": null,
+      "text": "Exposure data related to both the potential source and the potential spread include the entity’s type, Subject ID, Contact ID, contact’s name and address, exposure dates and times, health status, and priority code.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0059",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.3.c",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.4.3 Exposure Contact Data",
+      "subtype": null,
+      "text": "Epi data must be collected to assist in the exposure investigation of health events.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0049"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0049"
+      ]
+    },
+    {
+      "id": "2005-phin:E0060",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "2.2.4.3.c",
+      "modality": "none",
+      "note": "Second sentence of 2.2.4.3.c; specifies standard epidemiological data fields for exposure investigation.",
+      "parts": [],
+      "section": "2.2.4.3 Exposure Contact Data",
+      "subtype": null,
+      "text": "Standard epi data to be collected for exposure investigation parallels the data to be collected for case investigation and includes: onset date and time of symptoms, type of symptoms, risk factors, laboratory data, procedure data, and questionnaire responses.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0061",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.4.3.d",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.4.3 Exposure Contact Data",
+      "subtype": null,
+      "text": "Systems supporting OM must support capturing dynamic, event-specific data that describes contact between two subjects.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "2005-phin:R0050"
+      ]
+    },
+    {
+      "id": "2005-phin:E0062",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.5.1",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.5 Monitoring and Follow-up Data",
+      "subtype": null,
+      "text": "Systems supporting OM should support the monitoring and follow-up activities required when tracking the status of cases and exposed individuals.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0051"
+      ]
+    },
+    {
+      "id": "2005-phin:E0063",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.5.1.a",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.5 Monitoring and Follow-up Data",
+      "subtype": null,
+      "text": "Monitoring data should be collected about cases and exposed individuals who are isolated or quarantined because of a health event.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0052"
+      ]
+    },
+    {
+      "id": "2005-phin:E0064",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.5.1.b",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.5 Monitoring and Follow-up Data",
+      "subtype": null,
+      "text": "Follow-up data should be collected from subjects or their proxies to track symptoms and compliance with recommended treatment plans or prophylaxis.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0053"
+      ]
+    },
+    {
+      "id": "2005-phin:E0065",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.5.1.c",
+      "modality": "may",
+      "note": "",
+      "parts": [],
+      "section": "2.2.5 Monitoring and Follow-up Data",
+      "subtype": null,
+      "text": "Follow-up data may be received from take response exams of persons who received a countermeasure that requires such an exam (i.e., smallpox vaccination).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0066",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.1",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Specimens/samples collected for laboratory testing must be assigned an identifier (i.e., Specimen ID) that is unique within the jurisdiction.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0055"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0055"
+      ]
+    },
+    {
+      "id": "2005-phin:E0067",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.2",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "The subject of a specimen/sample collected for laboratory testing must be linked to the specimen/sample by an identifier (i.e., Subject ID) that is unique within the jurisdiction.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0056"
+      ]
+    },
+    {
+      "id": "2005-phin:E0068",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.3",
+      "modality": "must",
+      "note": "The second sentence ('Examples of this data are: ...') was excluded as it provides examples.",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Systems supporting OM must be able to store data about the specimens/samples that are collected for laboratory testing.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0057"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0057"
+      ]
+    },
+    {
+      "id": "2005-phin:E0069",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.3.a",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Clinical specimen data should include information about the specimen source/site from which the specimen was taken, symptom date of onset, and whether the sample is acute or convalescent.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0058"
+      ]
+    },
+    {
+      "id": "2005-phin:E0070",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.3.b",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Environmental sample data should include information about the collection method, location (geocoded if possible) from which the sample was taken, source (e.g., rain or well for water, radiation release, asbestos, chair or desk in a specified location), nature of the sample (e.g., soil, water, air), quality control data, collection begin and end date and time for air samples, and original volume and volume of concentrate tested for water samples.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0059"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0059"
+      ]
+    },
+    {
+      "id": "2005-phin:E0071",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.3.c",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Food sample data should include information about the lot number, batch number, manufacturer name, shipping invoice, temperature, sample type (e.g., dairy – milk, red meat, spice), and product storage condition.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0060"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0060"
+      ]
+    },
+    {
+      "id": "2005-phin:E0072",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.3.d",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Bar-coding should be supported for the capture of detailed specimen/sample data to improve the quality and efficiency of data collection.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0061"
+      ]
+    },
+    {
+      "id": "2005-phin:E0073",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.4",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Chain of custody information for all specimens/samples should be captured.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0062"
+      ]
+    },
+    {
+      "id": "2005-phin:E0074",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.5",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Chain of custody information for forensic and select agent samples must be captured, including the person who collected the sample, the location of collection, all people who came into contact with the sample during the preparation for shipment to the laboratory, and the acceptance of the package by the shipper.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0063"
+      ]
+    },
+    {
+      "id": "2005-phin:E0075",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.6",
+      "modality": "must",
+      "note": "The second sentence ('More information about creating laboratory test requests is found in section 2.5 System Integration and Data Exchange of this document.') was excluded as a cross-reference about the document.",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Systems supporting OM must be able to create a laboratory test request for a specimen/sample or group of specimens/samples.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0064"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0064"
+      ]
+    },
+    {
+      "id": "2005-phin:E0076",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.7",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Information about batch shipments of specimens/samples that are transferred to test laboratories or other facilities must be collected, including the shipper (e.g., UPS, FedEx), shipment tracking number, and the sending organization’s contact information.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0065"
+      ]
+    },
+    {
+      "id": "2005-phin:E0077",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.8",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Systems supporting OM should be able to support the inclusion of labeling, packaging and shipping instructions (e.g., container type, storage condition, preservative), and the shipping manifest with batch shipments of specimens/samples.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0066"
+      ]
+    },
+    {
+      "id": "2005-phin:E0078",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.9",
+      "modality": "must",
+      "note": "The second sentence ('More information about receiving and linking laboratory test requests is found in section 2.5 System Integration and Data Exchange of this document.') was excluded as a cross-reference about the document.",
+      "parts": [
+        "Systems supporting OM must be able to store laboratory result(s)",
+        "link the result(s) to the original laboratory test request"
+      ],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Systems supporting OM must be able to store laboratory result(s) and link the result(s) to the original laboratory test request.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0067"
+      ]
+    },
+    {
+      "id": "2005-phin:E0079",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.10",
+      "modality": "must",
+      "note": "The second sentence ('Examples of this data include ...') was excluded as it provides examples.",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "Systems supporting OM must store data about laboratory results.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0068"
+      ]
+    },
+    {
+      "id": "2005-phin:E0080",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.10.a",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "If the specimen/sample collection record exists, the laboratory result must be linked to the specimen collection record by the Specimen ID.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0069"
+      ]
+    },
+    {
+      "id": "2005-phin:E0081",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.10.b",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "If the specimen/sample collection record does not exist, the laboratory result must be linked to the subject by the Subject ID.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0070"
+      ]
+    },
+    {
+      "id": "2005-phin:E0082",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.6.10.c",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+      "subtype": null,
+      "text": "All levels of granularity of results (e.g., specimen/sample level, assay level) must be supported.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0071"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0071"
+      ]
+    },
+    {
+      "id": "2005-phin:E0083",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.7.1",
+      "modality": "should",
+      "note": "The second sentence ('For specific data requirements ...') was excluded as a reference to another document.",
+      "parts": [],
+      "section": "2.2.7 Prophylaxis and Treatment Data",
+      "subtype": null,
+      "text": "Systems supporting OM should capture or be linked to data regarding the prophylaxis or treatment to cases, exposed individuals, or at risk persons, including the person who ordered the prophylaxis or treatment, and the name, date, type, duration, and dosage of the treatment or prophylaxis given.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0072"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0072"
+      ]
+    },
+    {
+      "id": "2005-phin:E0084",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.7.2",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.7 Prophylaxis and Treatment Data",
+      "subtype": null,
+      "text": "Contraindication information should be collected to indicate why vaccinations, treatments, or antidotes may not have been administered or why the patient may not have complied with prescribed interventions.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0073"
+      ]
+    },
+    {
+      "id": "2005-phin:E0085",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.8.1",
+      "modality": "may",
+      "note": "The second sentence ('For specific data requirements ...') was excluded as a reference to another document.",
+      "parts": [],
+      "section": "2.2.8 Adverse Event Data",
+      "subtype": null,
+      "text": "If an affected person suffers a negative reaction to a vaccine or prophylaxis that was administered, adverse event data may be collected and used to determine the need for additional interventions or to determine if there is a problem with the pharmaceutical, batch, or the administering facility or person.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0086",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.9.1",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.2.9 Activity Logging Data",
+      "subtype": null,
+      "text": "Systems supporting OM should capture information such as the date and time of an activity, activity type, who initiated the activity, and contact information to generate activity logs for management purposes.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0074"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0074"
+      ]
+    },
+    {
+      "id": "2005-phin:E0087",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.2.9.2",
+      "modality": "should",
+      "note": "The second sentence ('For example, investigators may log calls made to monitor symptoms or calls made to schedule follow-up visits.') was excluded as an example.",
+      "parts": [],
+      "section": "2.2.9 Activity Logging Data",
+      "subtype": null,
+      "text": "Activity logs, which are tools for investigators to track their actions during a case, should be supported.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0075"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0075"
+      ]
+    },
+    {
+      "id": "2005-phin:E0088",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "2.2.9.3",
+      "modality": "may",
+      "note": "Uses 'may' to describe a potential capability/use of activity logs; included for completeness. The second sentence ('For example, ...') was excluded as an example.",
+      "parts": [],
+      "section": "2.2.9 Activity Logging Data",
+      "subtype": null,
+      "text": "Activity logs may also provide information needed to support communication with various jurisdictions in the event that the investigation crosses jurisdictional boundaries.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0089",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.3.1.1",
+      "modality": "must",
+      "note": "",
+      "parts": [
+        "Electronic questionnaires must be developed.",
+        "Electronic questionnaires must be validated."
+      ],
+      "section": "2.3.1 Case Investigation",
+      "subtype": null,
+      "text": "Electronic questionnaires must be developed and validated.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0077"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0077"
+      ]
+    },
+    {
+      "id": "2005-phin:E0090",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.1.1",
+      "modality": "will",
+      "note": "Subject: Electronic questionnaires (from previous sentence in 2.3.1.1).",
+      "parts": [],
+      "section": "2.3.1 Case Investigation",
+      "subtype": null,
+      "text": "They will be designed by investigators to collect common data elements (e.g., patient demographics, test results, exposure contacts), agent-specific data elements (e.g., specific laboratory test), and other customized data elements.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0078"
+      ]
+    },
+    {
+      "id": "2005-phin:E0091",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.1.1.a",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.3.1 Case Investigation",
+      "subtype": null,
+      "text": "Electronic questionnaires should provide the capability to accept digital signatures.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0079"
+      ]
+    },
+    {
+      "id": "2005-phin:E0092",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.1.2",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.3.1 Case Investigation",
+      "subtype": null,
+      "text": "Systems supporting OM must provide the ability to control the configuration of and revisions to investigation-specific questionnaires.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0080"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0080"
+      ]
+    },
+    {
+      "id": "2005-phin:E0093",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.1.3",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.3.1 Case Investigation",
+      "subtype": null,
+      "text": "Systems supporting OM must provide the ability to publish investigation-specific questionnaires and implementation guides.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "2005-phin:R0081"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0081"
+      ]
+    },
+    {
+      "id": "2005-phin:E0094",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.1.4",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.3.1 Case Investigation",
+      "subtype": null,
+      "text": "Case investigation should be supported by reusable questionnaire libraries that use common terminology (where available) to maximize the efficiency of data exchange.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0082"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0082"
+      ]
+    },
+    {
+      "id": "2005-phin:E0095",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.1.5",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.3.1 Case Investigation",
+      "subtype": null,
+      "text": "Systems supporting OM should provide a manual or automatic means of updating the status of case records as the case definition changes.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0083"
+      ]
+    },
+    {
+      "id": "2005-phin:E0096",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.1.6",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.3.1 Case Investigation",
+      "subtype": null,
+      "text": "Systems supporting OM should track the changes made to the status of case records as a result of changes in the case definition.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0084"
+      ]
+    },
+    {
+      "id": "2005-phin:E0097",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Italicized section overview/rationale sentence; included as doubtful in case it is considered a capability description.",
+      "parts": [],
+      "section": "2.3.2 Linking",
+      "subtype": null,
+      "text": "Linkages allow investigators to create meaningful analysis, characterize the event, and identify at-risk populations.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0098",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.2.1",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.3.2 Linking",
+      "subtype": null,
+      "text": "Systems supporting OM must support dynamically defined associations between entities for the purpose of defining relationships.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0085"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0085"
+      ]
+    },
+    {
+      "id": "2005-phin:E0099",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.2.2",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.3.2 Linking",
+      "subtype": null,
+      "text": "Entity-to-epi data links must match the entity to their symptoms, survey questions, specimens/samples collected, laboratory results, and prophylaxis and treatment data.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0086"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0086"
+      ]
+    },
+    {
+      "id": "2005-phin:E0100",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.2.3",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.3.2 Linking",
+      "subtype": null,
+      "text": "Each new case must be able to link an assigned Entity ID to an Event ID within the scope of the investigation.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0087"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0087"
+      ]
+    },
+    {
+      "id": "2005-phin:E0101",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.2.4",
+      "modality": "other",
+      "note": "Uses 'require the ability to'.",
+      "parts": [],
+      "section": "2.3.2 Linking",
+      "subtype": null,
+      "text": "Systems supporting OM require the ability to capture information about possible cases and potential contacts from the identification process through the treatment and follow-up process, as supported by linkages among entities, events, and actions.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0102",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.2.5",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.3.2 Linking",
+      "subtype": null,
+      "text": "Laboratory results must be linked to corresponding specimens/samples including multiple results from one specimen/sample), and subjects when the participating laboratory returns the results.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0088"
+      ]
+    },
+    {
+      "id": "2005-phin:E0103",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.2.5",
+      "modality": "must",
+      "note": "Subject 'These linkages' refers to the linkages between laboratory results, specimens/samples, and subjects in the previous sentence of 2.3.2.5.",
+      "parts": [],
+      "section": "2.3.2 Linking",
+      "subtype": null,
+      "text": "These linkages must unambiguously associate multiple laboratory results to case and contact identifiers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0089"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0089"
+      ]
+    },
+    {
+      "id": "2005-phin:E0104",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.2.5.a",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.3.2 Linking",
+      "subtype": null,
+      "text": "If the specimen/sample was created from another specimen/sample (e.g., aliquots, and new specimen types created from a source sample), laboratory results for the child specimens/samples must be linked to the corresponding parent specimen/sample.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0090"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0090"
+      ]
+    },
+    {
+      "id": "2005-phin:E0105",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.3.3.1",
+      "modality": "may",
+      "note": "",
+      "parts": [],
+      "section": "2.3.3 Contact Exposure Tracing",
+      "subtype": null,
+      "text": "Each investigation subject may be associated with exposure contacts, including unambiguous links to contacts in other jurisdictions.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0106",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.3.3.2",
+      "modality": "may",
+      "note": "",
+      "parts": [
+        "Contacts of exposed entities (e.g., people, animals, places) may be traced.",
+        "Contacts of exposed entities (e.g., people, animals, places) may be investigated.",
+        "Contacts of exposed entities (e.g., people, animals, places) may be monitored."
+      ],
+      "section": "2.3.3 Contact Exposure Tracing",
+      "subtype": null,
+      "text": "Contacts of exposed entities (e.g., people, animals, places) may be traced, investigated, and monitored.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0107",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.3.3.3",
+      "modality": "should",
+      "note": "",
+      "parts": [
+        "Systems supporting OM should be able to create new contacts from existing case records.",
+        "Systems supporting OM should also identify the contact type."
+      ],
+      "section": "2.3.3 Contact Exposure Tracing",
+      "subtype": null,
+      "text": "Systems supporting OM should be able to create new contacts from existing case records, and should also identify the contact type.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0091"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0091"
+      ]
+    },
+    {
+      "id": "2005-phin:E0108",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.3.3.4",
+      "modality": "must",
+      "note": "",
+      "parts": [
+        "Systems supporting OM must support contact exposure tracing by allowing one contact to be linked to multiple cases.",
+        "Systems supporting OM must support contact exposure tracing by allowing multiple contacts to be linked to a single case."
+      ],
+      "section": "2.3.3 Contact Exposure Tracing",
+      "subtype": null,
+      "text": "Systems supporting OM must support contact exposure tracing by allowing one contact to be linked to multiple cases, and allowing multiple contacts to be linked to a single case.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0092"
+      ]
+    },
+    {
+      "id": "2005-phin:E0109",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.3.3.5",
+      "modality": "should",
+      "note": "",
+      "parts": [
+        "Systems supporting OM should be able to produce contact work lists for each investigator to use.",
+        "Systems supporting OM should allow sorting by priority or geography."
+      ],
+      "section": "2.3.3 Contact Exposure Tracing",
+      "subtype": null,
+      "text": "Systems supporting OM should be able to produce contact work lists for each investigator to use, and should allow sorting by priority or geography.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0093"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0093"
+      ]
+    },
+    {
+      "id": "2005-phin:E0110",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.1",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": null,
+      "text": "Systems supporting OM should allow for analytical searches based upon multiple criteria.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0094"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0094"
+      ]
+    },
+    {
+      "id": "2005-phin:E0111",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.2",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": null,
+      "text": "Systems supporting OM should have the ability to produce charts, maps, and graphs that illustrate OM data, such as epi-curves and the effect of vaccination or prophylaxis on the number of new cases (demonstrating the effectiveness in containing the health event) or maps that illustrate the number of cases by zip code.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0095"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0095"
+      ]
+    },
+    {
+      "id": "2005-phin:E0112",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.3",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": null,
+      "text": "Systems supporting OM should generate electronic data dictionaries for dynamic data (or other user-defined data descriptions to assist with effective data exchange), line lists, activity logs, aggregate data, and call-back lists to assist the emergency response group and investigators in responding to and containing a health event.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0096"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0096"
+      ]
+    },
+    {
+      "id": "2005-phin:E0113",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.4",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": null,
+      "text": "Reports generated by systems supporting OM should clearly indicate the number of cases, the number of contacts per case, the number of cases with no known epi-link at the time of diagnosis, the laboratory results, and the number of vaccinations and/or treatments administered.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0097"
+      ]
+    },
+    {
+      "id": "2005-phin:E0114",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "2.4.5",
+      "modality": "should",
+      "note": "",
+      "parts": [
+        "Systems supporting OM should have the ability to produce pre-formatted queries and reports to allow faster and more accurate reporting.",
+        "Systems supporting OM should allow the flexibility of ad-hoc reporting."
+      ],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": null,
+      "text": "Systems supporting OM should have the ability to produce pre-formatted queries and reports to allow faster and more accurate reporting, while still allowing the flexibility of ad-hoc reporting.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0098"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0098"
+      ]
+    },
+    {
+      "id": "2005-phin:E0115",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.6",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": null,
+      "text": "Systems supporting OM should have the ability to produce individual reports for each emergency team member or investigator.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0099"
+      ]
+    },
+    {
+      "id": "2005-phin:E0116",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.7",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": null,
+      "text": "Systems supporting OM should have the ability to compare characteristics of exposed and non-exposed (i.e., controls) persons.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0100"
+      ]
+    },
+    {
+      "id": "2005-phin:E0117",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.8",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": null,
+      "text": "Systems supporting OM should have the ability to produce lists of action items (e.g., to do lists).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0101"
+      ]
+    },
+    {
+      "id": "2005-phin:E0118",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.9",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": null,
+      "text": "Systems supporting OM must have the ability to print questionnaires for multiple uses, including taking to the field, use during phone interviews, etc.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0102"
+      ]
+    },
+    {
+      "id": "2005-phin:E0119",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.10",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": null,
+      "text": "Systems supporting OM must be able to aggregate data.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0103"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0103"
+      ]
+    },
+    {
+      "id": "2005-phin:E0120",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "2.4.10",
+      "modality": "none",
+      "note": "Second sentence of 2.4.10; provides examples of aggregated data to be supported by the system.",
+      "parts": [],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": null,
+      "text": "Examples of aggregated data to be supported are: number of cases, number of contacts per case, and number of vaccinations and/or treatments administered.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0121",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.11",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": null,
+      "text": "Health event data should be aggregated into a centralized data store (i.e., data warehouse) designed specifically to support analysis of events over time.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0104"
+      ]
+    },
+    {
+      "id": "2005-phin:E0122",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.4.12",
+      "modality": "should",
+      "note": "Interoperability/compatibility requirement for data accessibility with external analytical tools.",
+      "parts": [],
+      "section": "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+      "subtype": "OT",
+      "text": "Data should be accessible for use with commonly available analytical tools (e.g., SAS, SPSS, EPI-INFO, MS Access, MS Excel, Crystal Reports).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0105"
+      ]
+    },
+    {
+      "id": "2005-phin:E0123",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.1",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Contact information for key response partner organizations should be stored in a local instance of a public health directory for associating to a health event, as described in section 2.2.2 Health event Data of this document.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0108"
+      ]
+    },
+    {
+      "id": "2005-phin:E0124",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.2",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Systems supporting OM must be able to accept data from other partner systems supporting OM.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0109"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0109"
+      ]
+    },
+    {
+      "id": "2005-phin:E0125",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.3",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Systems supporting OM must be able to create and send messages for laboratory test requests.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0110"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0110"
+      ]
+    },
+    {
+      "id": "2005-phin:E0126",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.4",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Systems supporting OM should be able to receive, parse and process messages for laboratory test request responses, in accordance with PHIN Laboratory Test Order Response Message Implementation Guide, available at www.cdc.gov/phin.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0111"
+      ]
+    },
+    {
+      "id": "2005-phin:E0127",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.5",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Systems supporting OM must be able to receive, parse and process messages for laboratory results.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0112"
+      ]
+    },
+    {
+      "id": "2005-phin:E0128",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.5.1",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Laboratory results should be linked to laboratory test requests, which are linked to subjects.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0113"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0113"
+      ]
+    },
+    {
+      "id": "2005-phin:E0129",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.6",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Systems supporting OM should be able to exchange messages for laboratory results with systems supporting surveillance, early event detection (EED), and other preparedness areas.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0114"
+      ]
+    },
+    {
+      "id": "2005-phin:E0130",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.7",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Systems supporting OM must be able to exchange messages for confirmed, probable and suspect cases, and the other case classifications that are noted in the PHIN message implementation guide, with systems supporting surveillance, early event detection (EED), and other preparedness areas.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0115"
+      ]
+    },
+    {
+      "id": "2005-phin:E0131",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.8",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Systems supporting OM must exchange messages for investigations and for exposure contacts.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0116"
+      ]
+    },
+    {
+      "id": "2005-phin:E0132",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.9",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Systems supporting OM must be able to receive, parse and process messages for countermeasures that have been administered.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0117"
+      ]
+    },
+    {
+      "id": "2005-phin:E0133",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.9.1",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Countermeasures that have been administered must be linked to the entity that was administered the countermeasures.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0118"
+      ]
+    },
+    {
+      "id": "2005-phin:E0134",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.10",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Systems supporting OM must be able to create and send messages for countermeasure administration requests.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0119"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0119"
+      ]
+    },
+    {
+      "id": "2005-phin:E0135",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.11",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Systems supporting OM must be able to exchange aggregated data.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0120"
+      ]
+    },
+    {
+      "id": "2005-phin:E0136",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.12",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Systems supporting OM should be able to provide the aggregate data necessary for health event monitoring to systems that support response tracking, such as the number of suspect cases, number of persons under isolation or quarantine, and the number of patients receiving countermeasures.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0121"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0121"
+      ]
+    },
+    {
+      "id": "2005-phin:E0137",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.13",
+      "modality": "must",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Mapping interfaces and data dictionaries must be clearly defined and included in data exchanges to indicate and describe both standard and customized fields because systems supporting OM are configurable to meet the individual needs of each event and therefore collect data specific to each event.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0122"
+      ]
+    },
+    {
+      "id": "2005-phin:E0138",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.14",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Message components should be grouped by observation type (e.g., laboratory, symptom, exposure, risk, treatment) by systems supporting OM.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0123"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0123"
+      ]
+    },
+    {
+      "id": "2005-phin:E0139",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.15",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Systems supporting OM should support multiple file formats for import and export, such as databases, spreadsheets, messages, and text files, among others.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0124"
+      ]
+    },
+    {
+      "id": "2005-phin:E0140",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.5.16",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+      "subtype": null,
+      "text": "Data exchange should support analysis and information sharing of possible health events at all levels of public health (e.g., national, state, local).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0125"
+      ]
+    },
+    {
+      "id": "2005-phin:E0141",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Uses 'recommended' and 'required' instead of standard modal verbs.",
+      "parts": [
+        "It is recommended that standards be used across systems supporting OM",
+        "it is required that vocabulary standards be used when exchanging data."
+      ],
+      "section": "2.6 VOCABULARY STANDARDS",
+      "subtype": "OT",
+      "text": "It is recommended that standards be used across systems supporting OM; however, it is required that vocabulary standards be used when exchanging data.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2005-phin:E0142",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.1",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.7 OPERATIONS",
+      "subtype": "OT",
+      "text": "Policies and procedures for communicating information to appropriate stakeholders (e.g., state and federal emergency management organizations, FEMA, hazmat teams, public works facilities, intelligence organizations, the media, and the public) should be clearly defined.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0128"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0128"
+      ]
+    },
+    {
+      "id": "2005-phin:E0143",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.2",
+      "modality": "should",
+      "note": "Source text has typo 'Polices' for 'Policies'.",
+      "parts": [],
+      "section": "2.7 OPERATIONS",
+      "subtype": "OT",
+      "text": "Polices regarding data synchronization should be defined to support multiple deployment options as discussed in section 2.1 System Architecture of this document.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0129"
+      ]
+    },
+    {
+      "id": "2005-phin:E0144",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.3",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.7 OPERATIONS",
+      "subtype": "OT",
+      "text": "Configuration management protocols and personnel should be identified to support multiple deployment options.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0130"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0130"
+      ]
+    },
+    {
+      "id": "2005-phin:E0145",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.3.1",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.7 OPERATIONS",
+      "subtype": "OT",
+      "text": "Protocols and personnel should be identified to support the set-up and configuration of laptops and other field devices used in OM investigations.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0131"
+      ]
+    },
+    {
+      "id": "2005-phin:E0146",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.3.2",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.7 OPERATIONS",
+      "subtype": "OT",
+      "text": "Processes and personnel should be identified to support agent-specific deployment packages, including syndromic grouping libraries and vocabulary sub-sets, which will be used to efficiently collect data specific to the particular health event being investigated.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0132"
+      ]
+    },
+    {
+      "id": "2005-phin:E0147",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "2.7.4",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.7 OPERATIONS",
+      "subtype": "OT",
+      "text": "Policies and procedures should be in place for determining when follow up and isolation and quarantine monitoring should be done as a part of a focused countermeasure administration and response effort, rather than as a function of contact exposure tracing.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0133"
+      ]
+    },
+    {
+      "id": "2005-phin:E0148",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "must",
+      "note": "Compound NFR covering both security (SE: protection from sabotage, corruption, unauthorized access) and availability (A: available subsequent to a catastrophic event).",
+      "parts": [
+        "Systems and data supporting OM must be protected from sabotage, corruption and unauthorized access",
+        "must be available subsequent to a catastrophic event."
+      ],
+      "section": "2.8 SYSTEM SECURITY AND AVAILABILITY",
+      "subtype": "SE",
+      "text": "Systems and data supporting OM must be protected from sabotage, corruption and unauthorized access, and must be available subsequent to a catastrophic event.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2005-phin:R0134"
+      ],
+      "gabarito_ids": [
+        "2005-phin:R0134"
+      ]
+    },
+    {
+      "id": "2005-phin:E0149",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Introductory statement in section 2.9 without a modal verb, describing the goal of privacy requirements (security/privacy). Included with low confidence for completeness; 'accessibly' is verbatim from the PDF.",
+      "parts": [],
+      "section": "2.9 PRIVACY",
+      "subtype": "SE",
+      "text": "Privacy requirements ensure that sensitive information is not accessibly to unauthorized uses.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    }
+  ],
+  "open_items": [],
+  "validation": {
+    "problems": [],
+    "coverage": {
+      "declared": {
+        "sections": [
+          "1 INTRODUCTION",
+          "2 OUTBREAK MANAGEMENT FUNCTIONAL REQUIREMENTS",
+          "2.1 SYSTEM ARCHITECTURE",
+          "2.2.1 Entity Data",
+          "2.2.2 Health Event Data",
+          "2.2.3 Travel History and Conveyance Data",
+          "2.2.4 Case Investigation and Exposure Contact Data",
+          "2.2.5 Monitoring and Follow-up Data",
+          "2.2.6 Specimen/Sample Collection and Laboratory Response Data",
+          "2.2.7 Prophylaxis and Treatment Data",
+          "2.2.8 Adverse Event Data",
+          "2.2.9 Activity Logging Data",
+          "2.3.1 Case Investigation",
+          "2.3.2 Linking",
+          "2.3.3 Contact Exposure Tracing",
+          "2.4 ANALYSIS, VISUALIZATION, AND REPORT GENERATION",
+          "2.5 SYSTEM INTEGRATION AND DATA EXCHANGE",
+          "2.6 VOCABULARY STANDARDS",
+          "2.7 OPERATIONS",
+          "2.8 SYSTEM SECURITY AND AVAILABILITY",
+          "2.9 PRIVACY"
+        ],
+        "last_section": "2.9"
+      },
+      "secoes_declaradas_sem_requisitos": [],
+      "secoes_do_xml_sem_requisitos": {}
+    },
+    "lista_xml": {
+      "n_referencia": 136,
+      "encontrados": 124,
+      "encontrados_inteiros": 122,
+      "encontrados_divididos": 2,
+      "recall": 0.912,
+      "faltando": [
+        {
+          "id": "2005-phin:R0005",
+          "text": "Vocabulary Standards: Standard vocabulary lists and data structures have been defined by standards organizations. Where they exist, systems supporting OM should use them. As additional standards are defined, they should be accepted and implemented",
+          "class": "FR",
+          "best_score": 0.67
+        },
+        {
+          "id": "2005-phin:R0011",
+          "text": "A standardized data structure ensures that data mapping of common elements will only be necessary one time, rather than for each event.",
+          "class": "FR",
+          "best_score": 0.43
+        },
+        {
+          "id": "2005-phin:R0034",
+          "text": "For example, if a person who lives in Georgia travels to Seattle and becomes exposed to monkey pox, then visits a friend in Santa Fe, travel history and conveyance data should be noted accordingly for each place the exposed person traveled.",
+          "class": "FR",
+          "best_score": 0.32
+        },
+        {
+          "id": "2005-phin:R0045",
+          "text": "For example, if a person becomes ill during travel in one jurisdiction but is the resident of another, the illness will be reported by the state (jurisdiction) of residence and investigated by the jurisdiction visited.",
+          "class": "FR",
+          "best_score": 0.29
+        },
+        {
+          "id": "2005-phin:R0054",
+          "text": "Specimen/sample collection and laboratory response data supports the collection of clinical specimens, food samples, environmental samples, and other types of samples that will be tested for biological, chemical, and radiological agents.",
+          "class": "FR",
+          "best_score": 0.5
+        },
+        {
+          "id": "2005-phin:R0076",
+          "text": "For example, if a person becomes ill during travel in one jurisdiction but is the resident of another, the illness will be reported by the state (jurisdiction) of residence, rather than by the jurisdiction visited.",
+          "class": "FR",
+          "best_score": 0.29
+        },
+        {
+          "id": "2005-phin:R0106",
+          "text": "SYSTEM INTEGRATION AND DATA EXCHANGE Systems integration requirements specific to systems supporting OM are included in the section below and describe the types of data that OM should be able to send and receive.",
+          "class": "FR",
+          "best_score": 0.73
+        },
+        {
+          "id": "2005-phin:R0107",
+          "text": "Message construction and parsing, and secure data transport requirements that span PHIN functional areas are separately defined and should be reviewed in \"PHIN Preparedness Cross Functional Components Requirements\", available at www.cdc.gov/phin.",
+          "class": "FR",
+          "best_score": 0.39
+        },
+        {
+          "id": "2005-phin:R0126",
+          "text": "Vocabulary requirements that span PHIN functional areas should be reviewed in \"PHIN Preparedness Cross Functional Components Requirements\", available at www.cdc.gov/phin.",
+          "class": "FR",
+          "best_score": 0.47
+        },
+        {
+          "id": "2005-phin:R0127",
+          "text": "Operational requirements that span PHIN functional areas are separately defined and should be reviewed in \"PHIN Preparedness Cross Functional Components Requirements\", available at www.cdc.gov/phin.",
+          "class": "FR",
+          "best_score": 0.43
+        },
+        {
+          "id": "2005-phin:R0135",
+          "text": "Security and Availability requirements that span PHIN functional areas should be reviewed in \"PHIN Preparedness Cross Functional Components Requirements\", available at www.cdc.gov/phin.",
+          "class": "NFR",
+          "best_score": 0.48
+        },
+        {
+          "id": "2005-phin:R0136",
+          "text": "These requirements should be reviewed in \"PHIN Preparedness Cross Functional Components Requirements\", available at www.cdc.gov/phin.",
+          "class": "FR",
+          "best_score": 0.56
+        }
+      ],
+      "so_na_extracao": [
+        {
+          "id": "2005-phin:E0001",
+          "text": "OM should aid in the collection and analysis of data to support identifying and containing the health event."
+        },
+        {
+          "id": "2005-phin:E0002",
+          "text": "OM systems should be configurable to meet the needs of different types of health events, and capture data related to cases, contacts, investigations, exposures, relationships, clinical and environmental specimens/samples, laboratory results, vaccinations and treatments, travel history, and conveyance information."
+        },
+        {
+          "id": "2005-phin:E0003",
+          "text": "The application should also allow for new objects to be defined and created during the course of an investigation."
+        },
+        {
+          "id": "2005-phin:E0004",
+          "text": "Central to the functionality of a system supporting OM is the ability to collect data related to cases and exposures and to create traceable links between all appropriate entities."
+        },
+        {
+          "id": "2005-phin:E0005",
+          "text": "Systems supporting OM should also be integrated with the systems supporting early event detection, countermeasure administration, laboratory, and surveillance to achieve the primary goal of managing the response to and mitigating the effects of an event."
+        },
+        {
+          "id": "2005-phin:E0007",
+          "text": "Systems supporting OM need a variety of data to support investigations, including data regarding demographics, cases, exposures, investigations, agents, contacts, specimen/sample collection, laboratory tests, travel and conveyance, and restriction monitoring."
+        },
+        {
+          "id": "2005-phin:E0011",
+          "text": "Where they exist, systems supporting OM should use them."
+        },
+        {
+          "id": "2005-phin:E0012",
+          "text": "As additional standards are defined, they should be accepted and implemented"
+        },
+        {
+          "id": "2005-phin:E0024",
+          "text": "Each type of entity requires specific data to be collected."
+        },
+        {
+          "id": "2005-phin:E0026",
+          "text": "Other descriptive details may be captured, such as occupation and work history."
+        },
+        {
+          "id": "2005-phin:E0050",
+          "text": "Standard epi data to be collected includes: onset date and time of symptoms, type of symptoms, risk factors, medical history data, laboratory data, procedure data, and questionnaire responses."
+        },
+        {
+          "id": "2005-phin:E0058",
+          "text": "Exposure data related to both the potential source and the potential spread include the entity’s type, Subject ID, Contact ID, contact’s name and address, exposure dates and times, health status, and priority code."
+        },
+        {
+          "id": "2005-phin:E0060",
+          "text": "Standard epi data to be collected for exposure investigation parallels the data to be collected for case investigation and includes: onset date and time of symptoms, type of symptoms, risk factors, laboratory data, procedure data, and questionnaire responses."
+        },
+        {
+          "id": "2005-phin:E0065",
+          "text": "Follow-up data may be received from take response exams of persons who received a countermeasure that requires such an exam (i.e., smallpox vaccination)."
+        },
+        {
+          "id": "2005-phin:E0085",
+          "text": "If an affected person suffers a negative reaction to a vaccine or prophylaxis that was administered, adverse event data may be collected and used to determine the need for additional interventions or to determine if there is a problem with the pharmaceutical, batch, or the administering facility or person."
+        },
+        {
+          "id": "2005-phin:E0088",
+          "text": "Activity logs may also provide information needed to support communication with various jurisdictions in the event that the investigation crosses jurisdictional boundaries."
+        },
+        {
+          "id": "2005-phin:E0097",
+          "text": "Linkages allow investigators to create meaningful analysis, characterize the event, and identify at-risk populations."
+        },
+        {
+          "id": "2005-phin:E0101",
+          "text": "Systems supporting OM require the ability to capture information about possible cases and potential contacts from the identification process through the treatment and follow-up process, as supported by linkages among entities, events, and actions."
+        },
+        {
+          "id": "2005-phin:E0105",
+          "text": "Each investigation subject may be associated with exposure contacts, including unambiguous links to contacts in other jurisdictions."
+        },
+        {
+          "id": "2005-phin:E0106",
+          "text": "Contacts of exposed entities (e.g., people, animals, places) may be traced, investigated, and monitored."
+        },
+        {
+          "id": "2005-phin:E0120",
+          "text": "Examples of aggregated data to be supported are: number of cases, number of contacts per case, and number of vaccinations and/or treatments administered."
+        },
+        {
+          "id": "2005-phin:E0141",
+          "text": "It is recommended that standards be used across systems supporting OM; however, it is required that vocabulary standards be used when exchanging data."
+        },
+        {
+          "id": "2005-phin:E0149",
+          "text": "Privacy requirements ensure that sensitive information is not accessibly to unauthorized uses."
+        }
+      ]
+    },
+    "gabarito_reunioes": {
+      "n_referencia": 60,
+      "encontrados": 56,
+      "encontrados_inteiros": 54,
+      "encontrados_divididos": 2,
+      "recall": 0.933,
+      "faltando": [
+        {
+          "id": "2005-phin:R0034",
+          "text": "For example, if a person who lives in Georgia travels to Seattle and becomes exposed to monkey pox, then visits a friend in Santa Fe, travel history and conveyance data should be noted accordingly for each place the exposed person traveled.",
+          "class": "FR",
+          "best_score": 0.32
+        },
+        {
+          "id": "2005-phin:R0054",
+          "text": "Specimen/sample collection and laboratory response data supports the collection of clinical specimens, food samples, environmental samples, and other types of samples that will be tested for biological, chemical, and radiological agents.",
+          "class": "FR",
+          "best_score": 0.5
+        },
+        {
+          "id": "2005-phin:R0076",
+          "text": "For example, if a person becomes ill during travel in one jurisdiction but is the resident of another, the illness will be reported by the state (jurisdiction) of residence, rather than by the jurisdiction visited.",
+          "class": "FR",
+          "best_score": 0.29
+        },
+        {
+          "id": "2005-phin:R0135",
+          "text": "Security and Availability requirements that span PHIN functional areas should be reviewed in \"PHIN Preparedness Cross Functional Components Requirements\", available at www.cdc.gov/phin.",
+          "class": "NFR",
+          "best_score": 0.48
+        }
+      ]
+    }
+  }
+}

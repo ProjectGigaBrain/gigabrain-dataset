@@ -1,0 +1,3231 @@
+{
+  "doc_id": "1998-themas",
+  "source": "pure/originais/1998-themas.pdf",
+  "n_requirements": 146,
+  "by_class": {
+    "FR": 133,
+    "NFR": 13
+  },
+  "n_flagged_not_requirement": 3,
+  "requirements": [
+    {
+      "id": "1998-themas:E0001",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Uses 'shall' and specifies providing a prototype of a simulated thermostat for verification and validation of THEMAS reliability, though phrased as 'The SRS shall give...'.",
+      "parts": [],
+      "section": "1.2 Scope",
+      "subtype": null,
+      "text": "The SRS shall give a prototype of a simulated thermostat for verification and validation of THEMAS reliability.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0002",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes architectural independence of the THEMAS system; Section 2.0 states this section does not state specific requirements, only makes them easier understood.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": "OT",
+      "text": "The THEMAS system is a system that operates independent of any other system, or any components of the heating and cooling system to which it is attached.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0003",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Product function description without modal verb.",
+      "parts": [],
+      "section": "2.2.1 Monitor Temperature",
+      "subtype": null,
+      "text": "The monitor temperature function receives the valid temperature and system parameters.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0004",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject 'The function' refers to the monitor temperature function.",
+      "parts": [],
+      "section": "2.2.1 Monitor Temperature",
+      "subtype": null,
+      "text": "The function then goes through the process of determining temperature status.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0005",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Describes the two outcomes of determining temperature status in the monitor temperature function; doubtful whether explanatory or a functional requirement.",
+      "parts": [],
+      "section": "2.2.1 Monitor Temperature",
+      "subtype": null,
+      "text": "After this process is done, either temperature limit is exceeded or the temperature change is requested.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0006",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Product function description without modal verb.",
+      "parts": [],
+      "section": "2.2.1 Monitor Temperature",
+      "subtype": null,
+      "text": "If the temperature change is requested, then the determine heating/cooling mode process is activated and makes a heating/cooling request.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0007",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Lists supporting processes for the monitor temperature function; may be considered structural/explanatory rather than a standalone requirement.",
+      "parts": [],
+      "section": "2.2.1 Monitor Temperature",
+      "subtype": null,
+      "text": "Some other processes that help the monitor temperature function are: validate temperature, change thermostat setting, generate alarm, and system initialization.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0008",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-001",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-001 | Load H/C Unit Definitions",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0009",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-002",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-002 | Turn off H/C Units | 2.5",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0010",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-003",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-003 | Load Thermostat Definition",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0011",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-004",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-004 | Load Utilization Parameters",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0012",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-005",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-005 | Set Trigger Values",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0013",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-006",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-006 | Set Overtemp Values",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0014",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-007",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-007 | Establish Valid Temperature Range",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0015",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-008",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-008 | Validate Temperature | 3.1",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0016",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-009",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-009 | Determine Temperature Status | 3.2",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0017",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-010",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-010 | Determine H/C Mode",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0018",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-011",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-011 | Determine Status of all H/C Units",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0019",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-012",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-012 | Generate Unit Unavailable Event",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0020",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-013",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-013 | Generate H/C Request | 2.5",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0021",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-014",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-014 | Generate H/C Signal | 2.1,2.2,2.5",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0022",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-015",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-015 | Generate Alarm Data | 3.1",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0023",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-016",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-016 | Generate Event Data | 5.1, 5.2",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0024",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-017",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-017 | Change Thermostat Setting | 2.4",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0025",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-018",
+      "modality": "none",
+      "note": "Traceability matrix table row without modal verb.",
+      "parts": [],
+      "section": "APPENDIX A - TRACEABILITY MATRIX",
+      "subtype": null,
+      "text": "SRS-018 | Generate Reports | 5.2",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0026",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Description of what the determine utilization function does without a modal verb.",
+      "parts": [],
+      "section": "2.2.2 Determine Utilization",
+      "subtype": null,
+      "text": "The determine utilization function receives the heating/cooling request and utilization parameters.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0027",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Description of what the determine utilization function does without a modal verb.",
+      "parts": [
+        "The function then processes the status of all heating/cooling units",
+        "sends out either unit unavailable or heating/cooling unit needed"
+      ],
+      "section": "2.2.2 Determine Utilization",
+      "subtype": null,
+      "text": "The function then processes the status of all heating/cooling units and sends out either unit unavailable or heating/cooling unit needed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0028",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject 'The function' refers to the determine utilization function. Description without a modal verb.",
+      "parts": [],
+      "section": "2.2.2 Determine Utilization",
+      "subtype": null,
+      "text": "The function generates either a unit unavailable event which goes into the System Reports function or it generates a heating/cooling signal to turn on/off the units.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "1998-themas:E0029",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Doubtful: describes interaction/support between internal functions rather than a specific functional requirement.",
+      "parts": [],
+      "section": "2.2.2 Determine Utilization",
+      "subtype": null,
+      "text": "The Monitor Temperature and Initialize System functions help the determine utilization to do its processes.",
+      "flagged_not_requirement": "Explanatory statement describing internal relationships between functions rather than a requirement for the system.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "1998-themas:E0030",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Description of what the initialize system function does without a modal verb.",
+      "parts": [],
+      "section": "2.2.3 Initialize System",
+      "subtype": null,
+      "text": "The initialize system function receives the initialization data for the THEMAS system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0031",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject 'it' refers to the initialize system function. Lists associated processes without a modal verb.",
+      "parts": [
+        "load heating/cooling unit definitions",
+        "turn off all heating/cooling units",
+        "load thermostat definitions",
+        "load utilization parameters",
+        "set trigger values",
+        "set overtemperature values",
+        "establish valid temperature range"
+      ],
+      "section": "2.2.3 Initialize System",
+      "subtype": null,
+      "text": "The processes that are associated with it are: load heating/cooling unit definitions, turn off all heating/cooling units, load thermostat definitions, load utilization parameters, set trigger values, set overtemperature values, and establish valid temperature range.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "1998-themas:E0032",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Lists outgoing information/actions of the initialize system function without a modal verb.",
+      "parts": [
+        "clear all heating/cooling signals",
+        "send thermostat definitions",
+        "send utilization parameters",
+        "send trigger values",
+        "send overtemperature values",
+        "send valid temperature range"
+      ],
+      "section": "2.2.3 Initialize System",
+      "subtype": null,
+      "text": "The outgoing information that starts the entire THEMAS system is: clear all heating/cooling signals, send thermostat definitions, send utilization parameters, send trigger values, send overtemperature values, and send valid temperature range.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0033",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Description of what the system reports function does without a modal verb.",
+      "parts": [],
+      "section": "2.2.4 System Reports",
+      "subtype": null,
+      "text": "The system reports function receives event data from the THEMAS system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0034",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject 'This function' refers to the system reports function. Description without a modal verb.",
+      "parts": [],
+      "section": "2.2.4 System Reports",
+      "subtype": null,
+      "text": "This function is a database that stores all the events in the THEMAS system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0035",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Doubtful: describes internal interaction constraint (only the generate event data process interacts with the system reports function).",
+      "parts": [],
+      "section": "2.2.4 System Reports",
+      "subtype": null,
+      "text": "The only process that interacts with the system reports function is the generate event data process.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0036",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.3 User Characteristics",
+      "subtype": "US",
+      "text": "The system should not need intervention from outside users other than the supervisor to maintain operation of THEMAS.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0037",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.3 User Characteristics",
+      "subtype": null,
+      "text": "The system should provide warnings to the supervisor about faulty temperatures.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0038",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.3 User Characteristics",
+      "subtype": "US",
+      "text": "The displaying of the current status of the system to the supervisor should not contain excessive information which could confuse the supervisor.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0039",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "2.3 User Characteristics",
+      "subtype": null,
+      "text": "The system should provide information in the form of reports to the supervisor so that the system can be run efficiently.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0040",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "External hardware/interface constraint on thermostats.",
+      "parts": [],
+      "section": "2.4 General Constraints",
+      "subtype": "OT",
+      "text": "The thermostats shall only provide temperature values and temperature settings.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0041",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "External hardware/interface constraint stated without a modal verb.",
+      "parts": [],
+      "section": "2.4 General Constraints",
+      "subtype": "OT",
+      "text": "The heating and cooling units provide no feedback to the THEMAS system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0042",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "External hardware/interface constraint on feedback from heating or cooling units.",
+      "parts": [],
+      "section": "2.4 General Constraints",
+      "subtype": "OT",
+      "text": "When a signal is sent to a heating or cooling unit, no signal shall be available to allow the THEMAS system to determine if the signal sent to the unit was realized by the unit.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0043",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Platform/operating system constraint despite appearing under section 2.5.1 Operating System Assumptions.",
+      "parts": [],
+      "section": "2.5.1 Operating System Assumptions",
+      "subtype": "PO",
+      "text": "The THEMAS system shall be designed to run on the Microsoft® Windows NT™ operating system.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.75,
+      "literal_status": "alterado"
+    },
+    {
+      "id": "1998-themas:E0044",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "'this operating system' refers to the Microsoft® Windows NT™ operating system.",
+      "parts": [],
+      "section": "2.5.1 Operating System Assumptions",
+      "subtype": "PO",
+      "text": "All the internal process communications shall be designed to operate on this operating system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0045",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Hardware interface constraint.",
+      "parts": [],
+      "section": "2.5.1 Operating System Assumptions",
+      "subtype": "OT",
+      "text": "Any communication with the thermostats and heating and cooling units shall be done through the interface to these units.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0046",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "'These interfaces' refers to the interfaces to the thermostats and heating and cooling units; 'this operating system' refers to the Microsoft® Windows NT™ operating system.",
+      "parts": [],
+      "section": "2.5.1 Operating System Assumptions",
+      "subtype": "PO",
+      "text": "These interfaces shall run on this operating system as well.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0047",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "shall",
+      "note": "Uses 'shall', though located in an Assumptions section (2.5.3) and describes a capability of the heating/cooling unit hardware; could also be classified as NFR (OT).",
+      "parts": [],
+      "section": "2.5.3 Heating/Cooling Hardware Assumptions",
+      "subtype": null,
+      "text": "The heating/cooling unit shall have the capability of being turned off and on by the supervisor of the THEMAS system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0048",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-001",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1.1.1 Introduction",
+      "subtype": null,
+      "text": "The THEMAS system shall control the heating and cooling units that are defined as part of the THEMAS system.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "1998-themas:R0011"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0011"
+      ]
+    },
+    {
+      "id": "1998-themas:E0049",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "SRS-001",
+      "modality": "none",
+      "note": "Doubtful: states where the definitions reside (initialization file) without a modal verb.",
+      "parts": [],
+      "section": "3.1.1.1.1 Introduction",
+      "subtype": "OT",
+      "text": "The definitions of the individual heating and cooling systems reside in an initialization file.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0050",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-001",
+      "modality": "shall",
+      "note": "'this file' refers to the initialization file.",
+      "parts": [
+        "The system shall read this file",
+        "the definitions shall be derived from the initialization data in the file"
+      ],
+      "section": "3.1.1.1.1 Introduction",
+      "subtype": null,
+      "text": "The system shall read this file and the definitions shall be derived from the initialization data in the file.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0012"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0012"
+      ]
+    },
+    {
+      "id": "1998-themas:E0051",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-001",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1.1.3 Processing",
+      "subtype": null,
+      "text": "The THEMAS system shall use the information contained in the initialization data file to determine which heating and cooling units are part of the THEMAS system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0052",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "SRS-001",
+      "modality": "none",
+      "note": "Doubtful: describes the physical/environment mapping (one H/C unit per thermostat in each of four quadrants on three floors) rather than a software requirement.",
+      "parts": [],
+      "section": "3.1.1.1.3 Processing",
+      "subtype": "OT",
+      "text": "There is one heating and cooling unit that corresponds to one thermostat in each of four quadrants on each of three floors of the office building.",
+      "flagged_not_requirement": "Description of the existing physical environment (the office building's heating/cooling units and thermostats), not a requirement on the software system to be built.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.96,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "1998-themas:E0053",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-002",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1.2.1 Introduction",
+      "subtype": null,
+      "text": "Each thermostat shall have a unique identifier by which that thermostat is identified in the THEMAS system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0013"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0013"
+      ]
+    },
+    {
+      "id": "1998-themas:E0054",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-002",
+      "modality": "will",
+      "note": "\"This procedure\" refers to Load Thermostat Definitions (SRS-002); \"these definitions\" refers to the unique thermostat identifiers from the previous sentence.",
+      "parts": [],
+      "section": "3.1.1.2.1 Introduction",
+      "subtype": null,
+      "text": "This procedure will load these definitions into the THEMAS software.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0014"
+      ]
+    },
+    {
+      "id": "1998-themas:E0055",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-002",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1.2.3 Processing",
+      "subtype": null,
+      "text": "Each quadrant of each floor shall have a thermostat which is to be used to provide temperature data to the THEMAS system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0056",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-002",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1.2.3 Processing",
+      "subtype": null,
+      "text": "The initialization file shall contain a unique identifier for each thermostat that the system is to monitor.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout"
+    },
+    {
+      "id": "1998-themas:E0057",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-002",
+      "modality": "shall",
+      "note": "\"These identifiers\" refers to the unique identifier for each thermostat from the previous sentence.",
+      "parts": [
+        "These identifiers shall be read from the initialization file",
+        "These identifiers shall be loaded into the THEMAS system during the initialization process"
+      ],
+      "section": "3.1.1.2.3 Processing",
+      "subtype": null,
+      "text": "These identifiers shall be read from the initialization file and loaded into the THEMAS system during the initialization process.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0058",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-003",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1.3.1 Introduction",
+      "subtype": null,
+      "text": "There shall be a maximum number of heating or cooling units that can be on at any given time.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.93,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "1998-themas:R0015"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0015"
+      ]
+    },
+    {
+      "id": "1998-themas:E0059",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-003",
+      "modality": "none",
+      "note": "\"This procedure\" refers to Load Utilization Parameters (SRS-003).",
+      "parts": [],
+      "section": "3.1.1.3.1 Introduction",
+      "subtype": null,
+      "text": "This procedure loads the maximum number of concurrently running units allowed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0060",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-003",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1.3.3 Processing",
+      "subtype": null,
+      "text": "The maximum number of heating or cooling units that can run concurrently shall reside in an initialization file.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0061",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-003",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "The maximum number of concurrently running units shall be read from the initialization file",
+        "The maximum number of concurrently running units shall be stored in the THEMAS system"
+      ],
+      "section": "3.1.1.3.3 Processing",
+      "subtype": null,
+      "text": "The maximum number of concurrently running units shall be read from the initialization file and stored in the THEMAS system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0062",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-004",
+      "modality": "shall",
+      "note": "Describes the purpose/use of the trigger value in determining when a heating or cooling unit is turned on or off.",
+      "parts": [],
+      "section": "3.1.1.4.1 Introduction",
+      "subtype": null,
+      "text": "The trigger value is used in combination with the current temperature to determine when a heating or cooling unit shall be turned on or off.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0016"
+      ]
+    },
+    {
+      "id": "1998-themas:E0063",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-004",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1.4.3 Processing",
+      "subtype": null,
+      "text": "The trigger values shall reside in an initialization file.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0064",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-004",
+      "modality": "shall",
+      "note": "\"This procedure\" refers to Set Trigger Values (SRS-004).",
+      "parts": [
+        "This procedure shall read the initialization file",
+        "This procedure shall establish the trigger value from the data in that file"
+      ],
+      "section": "3.1.1.4.3 Processing",
+      "subtype": null,
+      "text": "This procedure shall read the initialization file and establish the trigger value from the data in that file.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0065",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-005",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1.5.1 Introduction",
+      "subtype": null,
+      "text": "The THEMAS system shall ensure the temperature reported by a given thermostat shall not exceed a maximum deviation value of 3 degrees Fahrenheit.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "1998-themas:R0017"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0017"
+      ]
+    },
+    {
+      "id": "1998-themas:E0066",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-005",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1.5.3 Processing",
+      "subtype": null,
+      "text": "The overtemperature values shall reside in an initialization file.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0067",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-005",
+      "modality": "shall",
+      "note": "\"This procedure\" refers to Set Overtemp Values (SRS-005).",
+      "parts": [
+        "This procedure shall read the initialization file",
+        "This procedure shall establish the overtemperature value from the data in that file"
+      ],
+      "section": "3.1.1.5.3 Processing",
+      "subtype": null,
+      "text": "This procedure shall read the initialization file and establish the overtemperature value from the data in that file.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0068",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-006",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1.6.1 Introduction",
+      "subtype": null,
+      "text": "The THEMAS system shall only respond to temperatures that are within a reasonable value.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "1998-themas:R0018"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0018"
+      ]
+    },
+    {
+      "id": "1998-themas:E0069",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-006",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1.6.3 Processing",
+      "subtype": null,
+      "text": "The valid temperature range value shall reside in an initialization file.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0070",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-006",
+      "modality": "shall",
+      "note": "\"This procedure\" refers to Establish Valid Temperature Range (SRS-006).",
+      "parts": [
+        "This procedure shall read the initialization file",
+        "This procedure shall establish the valid temperature range from the data in it"
+      ],
+      "section": "3.1.1.6.3 Processing",
+      "subtype": null,
+      "text": "This procedure shall read the initialization file and establish the valid temperature range from the data in it.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0071",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-007",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.2.1 Introduction",
+      "subtype": null,
+      "text": "When the THEMAS system is initialized, it shall first turn off all the heating and cooling units.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0019"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0019"
+      ]
+    },
+    {
+      "id": "1998-themas:E0072",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-007",
+      "modality": "shall",
+      "note": "\"it\" refers to the THEMAS system from the previous sentence. Note: \"turned on back on\" is verbatim from the source document.",
+      "parts": [
+        "Then, it shall check all the thermostats",
+        "Then, it shall determine if any thermostat’s settings require a heating or cooling unit to be turned on back on"
+      ],
+      "section": "3.1.2.1 Introduction",
+      "subtype": null,
+      "text": "Then, it shall check all the thermostats and determine if any thermostat’s settings require a heating or cooling unit to be turned on back on.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0020"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0020"
+      ]
+    },
+    {
+      "id": "1998-themas:E0073",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-007",
+      "modality": "shall",
+      "note": "\"This process\" refers to Initialize System (SRS-007).",
+      "parts": [],
+      "section": "3.1.2.3 Processing",
+      "subtype": null,
+      "text": "This process shall first determine a known state of all the heating and cooling units by issuing a request to turn off all the units.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0021"
+      ]
+    },
+    {
+      "id": "1998-themas:E0074",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-007",
+      "modality": "shall",
+      "note": "\"It\" refers to the Initialize System (SRS-007) process.",
+      "parts": [],
+      "section": "3.1.2.3 Processing",
+      "subtype": null,
+      "text": "It shall then read the current temperature values and current temperature settings of each thermostat.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0022"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0022"
+      ]
+    },
+    {
+      "id": "1998-themas:E0075",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-007",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.2.3 Processing",
+      "subtype": null,
+      "text": "If the settings reflect a need for a heating or cooling unit to be turned on, the process shall issue a request to turn on the appropriate unit.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.86,
+      "literal_status": "alterado",
+      "xml_ids": [
+        "1998-themas:R0023"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0023"
+      ]
+    },
+    {
+      "id": "1998-themas:E0076",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-007",
+      "modality": "shall",
+      "note": "\"This determination\" refers to determining whether the thermostat settings reflect a need for a heating or cooling unit to be turned on.",
+      "parts": [],
+      "section": "3.1.2.3 Processing",
+      "subtype": null,
+      "text": "This determination shall be made in accordance with the rules outlined in section 3.1.4.1 and 3.1.4.2.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0024"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0024"
+      ]
+    },
+    {
+      "id": "1998-themas:E0077",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-008",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.3.1 Introduction",
+      "subtype": null,
+      "text": "The THEMAS system shall only respond to temperatures from the thermostats that are within the specified valid range.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0025"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0025"
+      ]
+    },
+    {
+      "id": "1998-themas:E0078",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-008",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.3.3 Processing",
+      "subtype": null,
+      "text": "Two types of temperature data shall be recognized from the thermostats: 1) the temperature setting and 2) the current temperature.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.73,
+      "literal_status": "alterado",
+      "xml_ids": [
+        "1998-themas:R0026"
+      ]
+    },
+    {
+      "id": "1998-themas:E0079",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-008",
+      "modality": "shall",
+      "note": "\"This module\" refers to Validate Temperature (SRS-008); \"both types of data\" refers to the temperature setting and the current temperature.",
+      "parts": [],
+      "section": "3.1.3.3 Processing",
+      "subtype": null,
+      "text": "This module shall process both types of data.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0027"
+      ]
+    },
+    {
+      "id": "1998-themas:E0080",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-008",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.3.3 Processing",
+      "subtype": null,
+      "text": "A current temperature value that is received from an individual thermostat shall be compared to the valid temperature range values.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0028"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0028"
+      ]
+    },
+    {
+      "id": "1998-themas:E0081",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-008",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "If the current temperature value is strictly less than the lower value of the valid temperature range or if the received temperature value is strictly greater than the upper value of the valid temperature range, then the THEMAS system shall identify the current temperature value as an invalid temperature",
+        "If the current temperature value is strictly less than the lower value of the valid temperature range or if the received temperature value is strictly greater than the upper value of the valid temperature range, then the THEMAS system shall output an invalid temperature status"
+      ],
+      "section": "3.1.3.3 Processing",
+      "subtype": null,
+      "text": "If the current temperature value is strictly less than the lower value of the valid temperature range or if the received temperature value is strictly greater than the upper value of the valid temperature range, then the THEMAS system shall identify the current temperature value as an invalid temperature and shall output an invalid temperature status.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0029"
+      ]
+    },
+    {
+      "id": "1998-themas:E0082",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-008",
+      "modality": "shall",
+      "note": "Depends on the previous sentence: \"Otherwise\" means if the current temperature value is within the valid temperature range (not strictly less than the lower value and not strictly greater than the upper value).",
+      "parts": [],
+      "section": "3.1.3.3 Processing",
+      "subtype": null,
+      "text": "Otherwise, the THEMAS system shall output a valid temperature status.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0030"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0030"
+      ]
+    },
+    {
+      "id": "1998-themas:E0083",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-008",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.3.3 Processing",
+      "subtype": null,
+      "text": "A temperature setting value that is received from an individual thermostat shall be compared to the valid temperature range values.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0031"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0031"
+      ]
+    },
+    {
+      "id": "1998-themas:E0084",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-008",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "If the temperature setting value is strictly less than the lower value of the valid temperature range or if the temperature setting value is strictly greater than the upper value of the valid temperature range, then the THEMAS system shall identify the temperature setting as an invalid temperature",
+        "If the temperature setting value is strictly less than the lower value of the valid temperature range or if the temperature setting value is strictly greater than the upper value of the valid temperature range, then the THEMAS system shall output an invalid temperature status"
+      ],
+      "section": "3.1.3.3 Processing",
+      "subtype": null,
+      "text": "If the temperature setting value is strictly less than the lower value of the valid temperature range or if the temperature setting value is strictly greater than the upper value of the valid temperature range, then the THEMAS system shall identify the temperature setting as an invalid temperature and shall output an invalid temperature status.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0032"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0032"
+      ]
+    },
+    {
+      "id": "1998-themas:E0085",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-008",
+      "modality": "shall",
+      "note": "Depends on the previous sentence: \"Otherwise\" means if the temperature setting value is within the valid temperature range (not strictly less than the lower value and not strictly greater than the upper value).",
+      "parts": [],
+      "section": "3.1.3.3 Processing",
+      "subtype": null,
+      "text": "Otherwise, the THEMAS system shall realize the value for that thermostat’s temperature setting.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0033"
+      ]
+    },
+    {
+      "id": "1998-themas:E0086",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-009",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.4.1.1 Introduction",
+      "subtype": null,
+      "text": "The THEMAS system shall determine when a reported temperature or a changed temperature setting exceeds the limits set by the overtemperature values.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "1998-themas:R0034"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0034"
+      ]
+    },
+    {
+      "id": "1998-themas:E0087",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-009",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.4.1.1 Introduction",
+      "subtype": null,
+      "text": "Temperatures that exceed the overtemperature limits shall be reported as such.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0035"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0035"
+      ]
+    },
+    {
+      "id": "1998-themas:E0088",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-009",
+      "modality": "shall",
+      "note": "\"these limits\" refers to the overtemperature limits.",
+      "parts": [],
+      "section": "3.1.4.1.1 Introduction",
+      "subtype": null,
+      "text": "Temperatures that do not exceed these limits shall be output for subsequent processing.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0036"
+      ]
+    },
+    {
+      "id": "1998-themas:E0089",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-009",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "The THEMAS system shall compare the reported temperature value to the temperature setting",
+        "The THEMAS system shall detect when the temperature value exceeds the specified limits"
+      ],
+      "section": "3.1.4.1.3 Processing",
+      "subtype": null,
+      "text": "The THEMAS system shall compare the reported temperature value to the temperature setting and detect when the temperature value exceeds the specified limits.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0037"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0037"
+      ]
+    },
+    {
+      "id": "1998-themas:E0090",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-009",
+      "modality": "shall",
+      "note": "Uses definitions LO = TSET - OD and UO = TSET + OD.",
+      "parts": [],
+      "section": "3.1.4.1.3 Processing",
+      "subtype": null,
+      "text": "If T < LO or UO < T then the THEMAS system shall recognize this condition as the temperature limit has been exceeded.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "1998-themas:E0091",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-009",
+      "modality": "shall",
+      "note": "\"In this case\" refers to the condition T < LO or UO < T; \"this process\" refers to Determine Temperature Status (SRS-009).",
+      "parts": [],
+      "section": "3.1.4.1.3 Processing",
+      "subtype": null,
+      "text": "In this case this process shall output the condition of the temperature limit having been exceeded.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0039"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0039"
+      ]
+    },
+    {
+      "id": "1998-themas:E0092",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-009",
+      "modality": "shall",
+      "note": "\"this process\" refers to Determine Temperature Status (SRS-009).",
+      "parts": [],
+      "section": "3.1.4.1.3 Processing",
+      "subtype": null,
+      "text": "If LO < = T < = UO, then this process shall output the temperature status.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0040"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0040"
+      ]
+    },
+    {
+      "id": "1998-themas:E0093",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-010",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.4.2.1 Introduction",
+      "subtype": null,
+      "text": "When the current temperature value exceeds the current temperature setting by a pre-defined amount, the THEMAS system shall activate the appropriate heating or cooling unit.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0041"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0041"
+      ]
+    },
+    {
+      "id": "1998-themas:E0094",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-010",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.4.2.3 Processing",
+      "subtype": null,
+      "text": "There are two conditions for each individual thermostat that shall be tested for: 1) the thermostat’s settings are satisfied and 2) the thermostat’s temperature indicates it requires a heating or cooling unit to be turned on.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "1998-themas:R0042"
+      ]
+    },
+    {
+      "id": "1998-themas:E0095",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-010",
+      "modality": "shall",
+      "note": "\"this condition\" refers to Condition 1 (LT < = T < = UT); \"the module\" refers to Determine H/C Mode (SRS-010).",
+      "parts": [],
+      "section": "3.1.4.2.3 Processing",
+      "subtype": null,
+      "text": "If this condition is true, then the module shall output a request to turn off both the heating unit and the cooling unit.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0044"
+      ]
+    },
+    {
+      "id": "1998-themas:E0096",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-010",
+      "modality": "shall",
+      "note": "\"this condition\" refers to Condition 2 (LO < = T < LT or UT < T < = UO); \"this module\" refers to Determine H/C Mode (SRS-010).",
+      "parts": [
+        "If this condition is true, then this module shall output a request to turn on the heating unit if LO < = T < LT",
+        "If this condition is true, then this module shall output a request to turn on the cooling unit if UT < T < = UO"
+      ],
+      "section": "3.1.4.2.3 Processing",
+      "subtype": null,
+      "text": "If this condition is true, then this module shall output a request to turn on the heating unit if LO < = T < LT or the cooling unit if UT < T < = UO.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0045"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0045"
+      ]
+    },
+    {
+      "id": "1998-themas:E0097",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-011",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.5.1.1 Introduction",
+      "subtype": null,
+      "text": "The THEMAS system shall control each of the heating and cooling units that are defined for the system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0046"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0046"
+      ]
+    },
+    {
+      "id": "1998-themas:E0098",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-011",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.5.1.1 Introduction",
+      "subtype": null,
+      "text": "The THEMAS system shall limit the number of heating or cooling units that may be running simultaneously.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.79,
+      "literal_status": "alterado",
+      "xml_ids": [
+        "1998-themas:R0047"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0047"
+      ]
+    },
+    {
+      "id": "1998-themas:E0099",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-011",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.5.1.3 Processing",
+      "subtype": null,
+      "text": "The THEMAS system shall maintain the ON/OFF status of each heating and cooling unit.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0048"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0048"
+      ]
+    },
+    {
+      "id": "1998-themas:E0100",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "SRS-011",
+      "modality": "will",
+      "note": "Introductory sentence for the following processing rules (contains a grammatical omission in the original document after \"unit\").",
+      "parts": [],
+      "section": "3.1.5.1.3 Processing",
+      "subtype": null,
+      "text": "When a request to turn on or off a heating or cooling unit, the following processing will occur.",
+      "flagged_not_requirement": "This is a structural lead-in sentence introducing the following two paragraphs rather than a standalone requirement.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0049"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0049"
+      ]
+    },
+    {
+      "id": "1998-themas:E0101",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-011",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.5.1.3 Processing",
+      "subtype": null,
+      "text": "When a request to turn on a heating or cooling unit is received, the system shall determine if the request can be honored.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0050"
+      ]
+    },
+    {
+      "id": "1998-themas:E0102",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-011",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.1.5.1.3 Processing",
+      "subtype": null,
+      "text": "If the maximum number of heating or cooling units is already running, the request will be added to a LIFO queue.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "1998-themas:R0051"
+      ]
+    },
+    {
+      "id": "1998-themas:E0103",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-011",
+      "modality": "will",
+      "note": "\"this process\" refers to Determine Status of All H/C Units (SRS-011).",
+      "parts": [],
+      "section": "3.1.5.1.3 Processing",
+      "subtype": null,
+      "text": "If the maximum number of heating or cooling units is not running, this process will generate a request to turn on the requested unit.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0052"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0052"
+      ]
+    },
+    {
+      "id": "1998-themas:E0104",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-011",
+      "modality": "shall",
+      "note": "\"this process\" refers to Determine Status of All H/C Units (SRS-011).",
+      "parts": [],
+      "section": "3.1.5.1.3 Processing",
+      "subtype": null,
+      "text": "When a request to turn off a heating or cooling unit is received, this process shall check the queue of waiting heating and cooling requests.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0053"
+      ]
+    },
+    {
+      "id": "1998-themas:E0105",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-011",
+      "modality": "shall",
+      "note": "\"this process\" refers to Determine Status of All H/C Units (SRS-011).",
+      "parts": [
+        "If the queue is not empty, this process shall remove one request from the LIFO queue",
+        "If the queue is not empty, this process shall check the current state of the thermostat for which the queued request was made"
+      ],
+      "section": "3.1.5.1.3 Processing",
+      "subtype": null,
+      "text": "If the queue is not empty, this process shall remove one request from the LIFO queue and check the current state of the thermostat for which the queued request was made.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0054"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0054"
+      ]
+    },
+    {
+      "id": "1998-themas:E0106",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-011",
+      "modality": "shall",
+      "note": "\"that thermostat\" refers to the thermostat for which the queued request was made; \"this process\" refers to Determine Status of All H/C Units (SRS-011).",
+      "parts": [],
+      "section": "3.1.5.1.3 Processing",
+      "subtype": null,
+      "text": "If that thermostat still needs a heating or cooling unit turned on, this process shall submit a request to turn that unit on.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.83,
+      "literal_status": "alterado",
+      "xml_ids": [
+        "1998-themas:R0055"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0055"
+      ]
+    },
+    {
+      "id": "1998-themas:E0107",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-012",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "When a request for a heating unit or cooling to be turned is denied, an event shall be generated",
+        "When a request for a heating unit or cooling to be turned is denied, the THEMAS system shall record that event"
+      ],
+      "section": "3.1.5.2.1 Introduction",
+      "subtype": null,
+      "text": "When a request for a heating unit or cooling to be turned is denied, an event shall be generated and the THEMAS system shall record that event.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0056"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0056"
+      ]
+    },
+    {
+      "id": "1998-themas:E0108",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "SRS-012",
+      "modality": "will",
+      "note": "Refers to 'these events' from the previous sentence (unit unavailable events). Possibly rationale/purpose rather than a standalone requirement, included for completeness.",
+      "parts": [],
+      "section": "3.1.5.2.1 Introduction",
+      "subtype": null,
+      "text": "The information in these events will be used for creating statistical reports.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0057"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0057"
+      ]
+    },
+    {
+      "id": "1998-themas:E0109",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-012",
+      "modality": "shall",
+      "note": "Subject 'This procedure' refers to Generate Unit Unavailable Event (SRS-012).",
+      "parts": [
+        "This procedure shall realize the thermostat and heating or cooling information",
+        "This procedure shall use this information to generate a specific system event"
+      ],
+      "section": "3.1.5.2.3 Processing",
+      "subtype": null,
+      "text": "This procedure shall realize the thermostat and heating or cooling information and use this information to generate a specific system event.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0058"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0058"
+      ]
+    },
+    {
+      "id": "1998-themas:E0110",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-012",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.5.2.3 Processing",
+      "subtype": null,
+      "text": "This system event shall consist of a description of the event type (a request denied event), a designation of the thermostat that made the request, and a designation of the heating or cooling unit that was not turned on.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0059"
+      ]
+    },
+    {
+      "id": "1998-themas:E0111",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-013",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.5.3.1 Introduction",
+      "subtype": null,
+      "text": "The THEMAS system shall control the heating and cooling units that are designated as part of the THEMAS system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0060"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0060"
+      ]
+    },
+    {
+      "id": "1998-themas:E0112",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-013",
+      "modality": "shall",
+      "note": "Subject 'this process' refers to Generate H/C Request (SRS-013).",
+      "parts": [],
+      "section": "3.1.5.3.3 Processing",
+      "subtype": null,
+      "text": "When a request to turn on or off a heating or cooling unit is made, this process shall generate the appropriate request to carry out that request.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0061"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0061"
+      ]
+    },
+    {
+      "id": "1998-themas:E0113",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-013",
+      "modality": "shall",
+      "note": "Subject 'This request' refers to the request generated by Generate H/C Request (SRS-013) in the previous sentence.",
+      "parts": [],
+      "section": "3.1.5.3.3 Processing",
+      "subtype": null,
+      "text": "This request shall include the designation of the heating or cooling unit and a flag to indicate whether that unit is to be turned on or off.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0062"
+      ]
+    },
+    {
+      "id": "1998-themas:E0114",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-014",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.6.1 Introduction",
+      "subtype": null,
+      "text": "Once a request to turn on or off a heating or cooling unit, the THEMAS system shall provide the necessary control signal for the unit.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0063"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0063"
+      ]
+    },
+    {
+      "id": "1998-themas:E0115",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-014",
+      "modality": "shall",
+      "note": "Subject 'This control signal' refers to the control signal provided for the heating or cooling unit in the previous sentence.",
+      "parts": [],
+      "section": "3.1.6.1 Introduction",
+      "subtype": null,
+      "text": "This control signal shall also provide an indication of the unit’s status at the requesting thermostat.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0064"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0064"
+      ]
+    },
+    {
+      "id": "1998-themas:E0116",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-014",
+      "modality": "shall",
+      "note": "Subject 'This process' refers to Generate H/C Signal (SRS-014).",
+      "parts": [],
+      "section": "3.1.6.3 Processing",
+      "subtype": null,
+      "text": "This process shall recognize the values for the requested heating or cooling unit and the ON or OFF status that is being requested.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0065"
+      ]
+    },
+    {
+      "id": "1998-themas:E0117",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-014",
+      "modality": "will",
+      "note": "Uses 'will' instead of 'shall'.",
+      "parts": [],
+      "section": "3.1.6.3 Processing",
+      "subtype": null,
+      "text": "The necessary signal to the heating or cooling unit will be generated.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0066"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0066"
+      ]
+    },
+    {
+      "id": "1998-themas:E0118",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-014",
+      "modality": "shall",
+      "note": "Subject 'this procedure' refers to Generate H/C Signal (SRS-014).",
+      "parts": [],
+      "section": "3.1.6.3 Processing",
+      "subtype": null,
+      "text": "In order to provide an indication of the status of the heating or cooling unit back to the requesting thermostat, this procedure shall output the status information of the heating or cooling unit.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0068"
+      ]
+    },
+    {
+      "id": "1998-themas:E0119",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-014",
+      "modality": "shall",
+      "note": "Subject 'this process' refers to Generate H/C Signal (SRS-014).",
+      "parts": [],
+      "section": "3.1.6.3 Processing",
+      "subtype": null,
+      "text": "In order to provide an operational history and statistical reports, this process shall generate an event each time a change is made to the status of a heating or cooling unit.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0069"
+      ]
+    },
+    {
+      "id": "1998-themas:E0120",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-014",
+      "modality": "shall",
+      "note": "Subject 'This event' refers to the event generated when a change is made to the status of a heating or cooling unit in the previous sentence.",
+      "parts": [],
+      "section": "3.1.6.3 Processing",
+      "subtype": null,
+      "text": "This event shall contain the identification of the heating or cooling unit whose status is being changed.",
+      "verbatim_in_pdf": false,
+      "literal_score": 1.0,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "1998-themas:R0070"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0070"
+      ]
+    },
+    {
+      "id": "1998-themas:E0121",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-015",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "an invalid temperature value is reported from a thermostat shall result in an alarm condition",
+        "the reported temperature has exceeded the defined limits shall result in an alarm condition"
+      ],
+      "section": "3.1.7.1 Introduction",
+      "subtype": null,
+      "text": "There are two events that shall result in an alarm condition: 1) an invalid temperature value is reported from a thermostat, or 2) the reported temperature has exceeded the defined limits.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0071"
+      ]
+    },
+    {
+      "id": "1998-themas:E0122",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-015",
+      "modality": "shall",
+      "note": "Subject 'This process' refers to Generate Alarm Data (SRS-015).",
+      "parts": [],
+      "section": "3.1.7.1 Introduction",
+      "subtype": null,
+      "text": "This process shall determine which alarm event is to be generated.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0072"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0072"
+      ]
+    },
+    {
+      "id": "1998-themas:E0123",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-015",
+      "modality": "shall",
+      "note": "Subject 'this process' refers to Generate Alarm Data (SRS-015).",
+      "parts": [],
+      "section": "3.1.7.3 Processing",
+      "subtype": null,
+      "text": "When the THEMAS system detects a request for an alarm, this process shall detect which of the two alarms are being requested.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0073"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0073"
+      ]
+    },
+    {
+      "id": "1998-themas:E0124",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-015",
+      "modality": "shall",
+      "note": "Subject 'this process' refers to Generate Alarm Data (SRS-015).",
+      "parts": [],
+      "section": "3.1.7.3 Processing",
+      "subtype": null,
+      "text": "If the system detects an invalid temperature, this process shall output a continuous series of alternating 500 Hz and 700 Hz beeps on the supervisor’s computer.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0074"
+      ]
+    },
+    {
+      "id": "1998-themas:E0125",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-015",
+      "modality": "shall",
+      "note": "Refers to each beep of the invalid temperature alarm on the supervisor's computer from the previous sentence.",
+      "parts": [],
+      "section": "3.1.7.3 Processing",
+      "subtype": null,
+      "text": "Each beep shall have a three-quarter second duration.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0075"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0075"
+      ]
+    },
+    {
+      "id": "1998-themas:E0126",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-015",
+      "modality": "shall",
+      "note": "Refers to the series of alternating 500 Hz and 700 Hz beeps for the invalid temperature alarm.",
+      "parts": [],
+      "section": "3.1.7.3 Processing",
+      "subtype": null,
+      "text": "This series of beeps shall continue until the supervisor manually resets the alarm through the supervisor’s interface window.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0076"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0076"
+      ]
+    },
+    {
+      "id": "1998-themas:E0127",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-015",
+      "modality": "shall",
+      "note": "Subject 'this process' refers to Generate Alarm Data (SRS-015).",
+      "parts": [],
+      "section": "3.1.7.3 Processing",
+      "subtype": null,
+      "text": "If the system detects a temperature limit has been exceeded, this process shall output a continuous series of alternating 1000 Hz and 1500 Hz beeps on the supervisor’s computer.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0077"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0077"
+      ]
+    },
+    {
+      "id": "1998-themas:E0128",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-015",
+      "modality": "shall",
+      "note": "Refers to each beep of the temperature limit exceeded alarm on the supervisor's computer from the previous sentence.",
+      "parts": [],
+      "section": "3.1.7.3 Processing",
+      "subtype": null,
+      "text": "Each beep shall have a one-half second duration.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0078"
+      ]
+    },
+    {
+      "id": "1998-themas:E0129",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-015",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.7.3 Processing",
+      "subtype": null,
+      "text": "Each time an alarm is requested, an alarm event shall be recorded.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0079"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0079"
+      ]
+    },
+    {
+      "id": "1998-themas:E0130",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": "SRS-015",
+      "modality": "shall",
+      "note": "Subject 'This event' refers to the alarm event recorded in the previous sentence. States the purpose of the recorded alarm event.",
+      "parts": [],
+      "section": "3.1.7.3 Processing",
+      "subtype": null,
+      "text": "This event shall be used to provide operational and statistical reports about the system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0080"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0080"
+      ]
+    },
+    {
+      "id": "1998-themas:E0131",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-016",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "For each event that is generated, the THEMAS system shall identify each event",
+        "For each event that is generated, the THEMAS system shall generate the appropriate event data"
+      ],
+      "section": "3.1.8.1 Introduction",
+      "subtype": null,
+      "text": "For each event that is generated, the THEMAS system shall identify each event and generate the appropriate event data.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0081"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0081"
+      ]
+    },
+    {
+      "id": "1998-themas:E0132",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-016",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "When an event occurs, the THEMAS system shall identify the event type",
+        "When an event occurs, the THEMAS system shall format an appropriate event message"
+      ],
+      "section": "3.1.8.3 Processing",
+      "subtype": null,
+      "text": "When an event occurs, the THEMAS system shall identify the event type and format an appropriate event message.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0082"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0082"
+      ]
+    },
+    {
+      "id": "1998-themas:E0133",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-016",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.8.3 Processing",
+      "subtype": null,
+      "text": "The THEMAS system shall record each event by a description and the current system time for that event.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.71,
+      "literal_status": "alterado",
+      "xml_ids": [
+        "1998-themas:R0083"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0083"
+      ]
+    },
+    {
+      "id": "1998-themas:E0134",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": "SRS-016",
+      "modality": "shall",
+      "note": "Subject 'This information' refers to the event description and current system time from the previous sentence. Specifies both the database technology constraint (Microsoft Access) and deployment location constraint (supervisor's computer).",
+      "parts": [
+        "This information shall be recorded in a Microsoft® Access® database",
+        "that database shall reside on the supervisor’s computer"
+      ],
+      "section": "3.1.8.3 Processing",
+      "subtype": "OT",
+      "text": "This information shall be recorded in a Microsoft® Access® database that shall reside on the supervisor’s computer.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0084"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0084"
+      ]
+    },
+    {
+      "id": "1998-themas:E0135",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-017",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.9.1 Introduction",
+      "subtype": null,
+      "text": "The THEMAS system shall provide the supervisor a mechanism to change the temperature setting of any of the thermostats in the system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0085"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0085"
+      ]
+    },
+    {
+      "id": "1998-themas:E0136",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-017",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.9.4 Processing",
+      "subtype": null,
+      "text": "The supervisor’s interface shall display the available thermostats and their individual current temperature settings.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0086"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0086"
+      ]
+    },
+    {
+      "id": "1998-themas:E0137",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-017",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "The supervisor shall be able to select one of the thermostats",
+        "The supervisor shall be able to select a value for the current temperature from a list of valid temperatures"
+      ],
+      "section": "3.1.9.4 Processing",
+      "subtype": null,
+      "text": "The supervisor shall be able to select one of the thermostats and select a value for the current temperature from a list of valid temperatures.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0087"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0087"
+      ]
+    },
+    {
+      "id": "1998-themas:E0138",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-018",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "1) the operational history of the THEMAS system for the past twelve months",
+        "2) a statistical summary for any selected month"
+      ],
+      "section": "3.1.10.1 Introduction",
+      "subtype": null,
+      "text": "The THEMAS shall provide the ability for the supervisor to select between two different types of reports: 1) the operational history of the THEMAS system for the past twelve months and 2) a statistical summary for any selected month.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.97,
+      "literal_status": "ruido_de_layout",
+      "xml_ids": [
+        "1998-themas:R0088"
+      ]
+    },
+    {
+      "id": "1998-themas:E0139",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-018",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.10.3 Processing",
+      "subtype": null,
+      "text": "The supervisor’s interface to the THEMAS system shall provide a mechanism to select between an operational history report or a statistical summary report.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0089"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0089"
+      ]
+    },
+    {
+      "id": "1998-themas:E0140",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-018",
+      "modality": "shall",
+      "note": "ASCII file format requirement could alternatively be classified as NFR (OT).",
+      "parts": [
+        "Either report shall consist of an ASCII file",
+        "whose location and name shall be selectable by the operator"
+      ],
+      "section": "3.1.10.3 Processing",
+      "subtype": null,
+      "text": "Either report shall consist of an ASCII file whose location and name shall be selectable by the operator.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0090"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0090"
+      ]
+    },
+    {
+      "id": "1998-themas:E0141",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": "SRS-018",
+      "modality": "shall",
+      "note": "",
+      "parts": [
+        "select all the events from the event database",
+        "sort the events by date and time",
+        "create the ASCII report file"
+      ],
+      "section": "3.1.10.3 Processing",
+      "subtype": null,
+      "text": "If the operational history report is selected, the THEMAS system shall select all the events from the event database, sort the events by date and time, and create the ASCII report file.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0091"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0091"
+      ]
+    },
+    {
+      "id": "1998-themas:E0142",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-018",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.10.3 Processing",
+      "subtype": null,
+      "text": "If the statistical report is selected, the THEMAS system shall present the operator with a list of available months from which to make a selection.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0092"
+      ]
+    },
+    {
+      "id": "1998-themas:E0143",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-018",
+      "modality": "shall",
+      "note": "",
+      "parts": [],
+      "section": "3.1.10.3 Processing",
+      "subtype": null,
+      "text": "After selecting one of the months, the system shall generate the ASCII report file.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0093"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0093"
+      ]
+    },
+    {
+      "id": "1998-themas:E0144",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": "SRS-018",
+      "modality": "shall",
+      "note": "Lead-in sentence for the two numbered statistical report items that follow.",
+      "parts": [],
+      "section": "3.1.10.3 Processing",
+      "subtype": null,
+      "text": "The statistical reports shall consist of the following statistics:",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0094"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0094"
+      ]
+    },
+    {
+      "id": "1998-themas:E0145",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-018",
+      "modality": "none",
+      "note": "Statistic required in the statistical reports (depends on preceding sentence: 'The statistical reports shall consist of the following statistics:').",
+      "parts": [],
+      "section": "3.1.10.3 Processing",
+      "subtype": null,
+      "text": "1. The percentage of time each heating and cooling unit was on for each day of that month.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0094"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0094"
+      ]
+    },
+    {
+      "id": "1998-themas:E0146",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "SRS-018",
+      "modality": "none",
+      "note": "Statistic required in the statistical reports (depends on preceding sentence: 'The statistical reports shall consist of the following statistics:').",
+      "parts": [],
+      "section": "3.1.10.3 Processing",
+      "subtype": null,
+      "text": "2. For each thermometer, the ratio of the number of requests for a heating and cooling unit that was granted to the number of requests for a heating or cooling unit that was denied.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "1998-themas:R0094"
+      ],
+      "gabarito_ids": [
+        "1998-themas:R0094"
+      ]
+    }
+  ],
+  "open_items": [
+    {
+      "note": "Marked as TBD(to be determined) because the interface to control the heating/cooling units has not been defined.",
+      "section": "3.1.6.3 Processing (under 3.1.6 Generate H/C Signal (SRS-014))",
+      "text": "Since the interface to control the units has not been defined, the part of this process that will issue the signal is designated as TBD(to be determined)."
+    }
+  ],
+  "validation": {
+    "problems": [
+      "duplicado de 1998-themas:E0126: \"This series of beeps shall continue until the supervisor manually resets the ala\"",
+      "1998-themas:E0043: texto alterado em relação ao PDF (75% das sequências encontradas): \"The THEMAS system shall be designed to run on the Microsoft® Windows NT™ operati\"",
+      "1998-themas:E0075: texto alterado em relação ao PDF (86% das sequências encontradas): \"If the settings reflect a need for a heating or cooling unit to be turned on, th\"",
+      "1998-themas:E0078: texto alterado em relação ao PDF (73% das sequências encontradas): \"Two types of temperature data shall be recognized from the thermostats: 1) the t\"",
+      "1998-themas:E0098: texto alterado em relação ao PDF (79% das sequências encontradas): \"The THEMAS system shall limit the number of heating or cooling units that may be\"",
+      "1998-themas:E0106: texto alterado em relação ao PDF (83% das sequências encontradas): \"If that thermostat still needs a heating or cooling unit turned on, this process\"",
+      "1998-themas:E0133: texto alterado em relação ao PDF (71% das sequências encontradas): \"The THEMAS system shall record each event by a description and the current syste\""
+    ],
+    "coverage": {
+      "declared": {
+        "sections": [
+          "1.2 Scope",
+          "2.1 Product Perspective",
+          "2.2.1 Monitor Temperature",
+          "2.2.2 Determine Utilization",
+          "2.2.3 Initialize System",
+          "2.2.4 System Reports",
+          "2.3 User Characteristics",
+          "2.4 General Constraints",
+          "2.5.1 Operating System Assumptions",
+          "2.5.2 Thermostat Hardware Assumptions",
+          "2.5.3 Heating/Cooling Hardware Assumptions",
+          "3.1.1.1 Load H/C Unit Definitions (SRS-001)",
+          "3.1.1.2 Load Thermostat Definitions (SRS-002)",
+          "3.1.1.3 Load Utilization Parameters (SRS-003)",
+          "3.1.1.4 Set Trigger Values (SRS-004)",
+          "3.1.1.5 Set Overtemp Values (SRS-005)",
+          "3.1.1.6 Establish Valid Temperature Range (SRS-006)",
+          "3.1.2 Initialize System (SRS-007)",
+          "3.1.3 Validate Temperature (SRS-008)",
+          "3.1.4.1 Determine Temperature Status (SRS-009)",
+          "3.1.4.2 Determine H/C Mode (SRS-010)",
+          "3.1.5.1 Determine Status of All H/C Units (SRS-011)",
+          "3.1.5.2 Generate Unit Unavailable Event (SRS-012)",
+          "3.1.5.3 Generate H/C Request (SRS-013)",
+          "3.1.6 Generate H/C Signal (SRS-014)",
+          "3.1.7 Generate Alarm Data (SRS-015)",
+          "3.1.8 Generate Event Data (SRS-016)",
+          "3.1.9 Change Thermostat Setting (SRS-017)",
+          "3.1.10 Generate Reports (SRS-018)",
+          "APPENDIX A TRACEABILITY MATRIX",
+          "APPENDIX B DATAFLOW DIAGRAMS",
+          "APPENDIX C DATA DICTIONARY"
+        ],
+        "last_section": "APPENDIX C"
+      },
+      "secoes_declaradas_sem_requisitos": [
+        "2.5.2 Thermostat Hardware Assumptions",
+        "APPENDIX A TRACEABILITY MATRIX",
+        "APPENDIX B DATAFLOW DIAGRAMS",
+        "APPENDIX C DATA DICTIONARY"
+      ],
+      "secoes_do_xml_sem_requisitos": {}
+    },
+    "lista_xml": {
+      "n_referencia": 84,
+      "encontrados": 81,
+      "encontrados_inteiros": 80,
+      "encontrados_divididos": 1,
+      "recall": 0.964,
+      "faltando": [
+        {
+          "id": "1998-themas:R0038",
+          "text": "To clarify these conditions, the following definitions will be used: LO : Lower Overtemperature Value = TSET - OD UO : Upper Overtemperature Value = TSET + OD If T = LO or UO = T then the THEMAS system shall recognize this condition as the temperature limit has been exceeded.",
+          "class": "FR",
+          "best_score": 0.62
+        },
+        {
+          "id": "1998-themas:R0043",
+          "text": "To clarify these conditions, the following definitions will be used: LT : Lower Trigger Value = TSET - TD UT : Upper Trigger Value = TSET + TD Condition 1: LT = T = UT This condition indicates the thermostat's current temperature setting is satisfied.",
+          "class": "FR",
+          "best_score": 0.63
+        },
+        {
+          "id": "1998-themas:R0067",
+          "text": "Since the interface to con trol the units has not been defined, the part of this process that will issue the signal is designated as TBD(to be determined).",
+          "class": "FR",
+          "best_score": 0.4
+        }
+      ],
+      "so_na_extracao": [
+        {
+          "id": "1998-themas:E0001",
+          "text": "The SRS shall give a prototype of a simulated thermostat for verification and validation of THEMAS reliability."
+        },
+        {
+          "id": "1998-themas:E0002",
+          "text": "The THEMAS system is a system that operates independent of any other system, or any components of the heating and cooling system to which it is attached."
+        },
+        {
+          "id": "1998-themas:E0003",
+          "text": "The monitor temperature function receives the valid temperature and system parameters."
+        },
+        {
+          "id": "1998-themas:E0004",
+          "text": "The function then goes through the process of determining temperature status."
+        },
+        {
+          "id": "1998-themas:E0005",
+          "text": "After this process is done, either temperature limit is exceeded or the temperature change is requested."
+        },
+        {
+          "id": "1998-themas:E0006",
+          "text": "If the temperature change is requested, then the determine heating/cooling mode process is activated and makes a heating/cooling request."
+        },
+        {
+          "id": "1998-themas:E0007",
+          "text": "Some other processes that help the monitor temperature function are: validate temperature, change thermostat setting, generate alarm, and system initialization."
+        },
+        {
+          "id": "1998-themas:E0008",
+          "text": "SRS-001 | Load H/C Unit Definitions"
+        },
+        {
+          "id": "1998-themas:E0009",
+          "text": "SRS-002 | Turn off H/C Units | 2.5"
+        },
+        {
+          "id": "1998-themas:E0010",
+          "text": "SRS-003 | Load Thermostat Definition"
+        },
+        {
+          "id": "1998-themas:E0011",
+          "text": "SRS-004 | Load Utilization Parameters"
+        },
+        {
+          "id": "1998-themas:E0012",
+          "text": "SRS-005 | Set Trigger Values"
+        },
+        {
+          "id": "1998-themas:E0013",
+          "text": "SRS-006 | Set Overtemp Values"
+        },
+        {
+          "id": "1998-themas:E0014",
+          "text": "SRS-007 | Establish Valid Temperature Range"
+        },
+        {
+          "id": "1998-themas:E0015",
+          "text": "SRS-008 | Validate Temperature | 3.1"
+        },
+        {
+          "id": "1998-themas:E0016",
+          "text": "SRS-009 | Determine Temperature Status | 3.2"
+        },
+        {
+          "id": "1998-themas:E0017",
+          "text": "SRS-010 | Determine H/C Mode"
+        },
+        {
+          "id": "1998-themas:E0018",
+          "text": "SRS-011 | Determine Status of all H/C Units"
+        },
+        {
+          "id": "1998-themas:E0019",
+          "text": "SRS-012 | Generate Unit Unavailable Event"
+        },
+        {
+          "id": "1998-themas:E0020",
+          "text": "SRS-013 | Generate H/C Request | 2.5"
+        },
+        {
+          "id": "1998-themas:E0021",
+          "text": "SRS-014 | Generate H/C Signal | 2.1,2.2,2.5"
+        },
+        {
+          "id": "1998-themas:E0022",
+          "text": "SRS-015 | Generate Alarm Data | 3.1"
+        },
+        {
+          "id": "1998-themas:E0023",
+          "text": "SRS-016 | Generate Event Data | 5.1, 5.2"
+        },
+        {
+          "id": "1998-themas:E0024",
+          "text": "SRS-017 | Change Thermostat Setting | 2.4"
+        },
+        {
+          "id": "1998-themas:E0025",
+          "text": "SRS-018 | Generate Reports | 5.2"
+        },
+        {
+          "id": "1998-themas:E0026",
+          "text": "The determine utilization function receives the heating/cooling request and utilization parameters."
+        },
+        {
+          "id": "1998-themas:E0027",
+          "text": "The function then processes the status of all heating/cooling units and sends out either unit unavailable or heating/cooling unit needed."
+        },
+        {
+          "id": "1998-themas:E0028",
+          "text": "The function generates either a unit unavailable event which goes into the System Reports function or it generates a heating/cooling signal to turn on/off the units."
+        },
+        {
+          "id": "1998-themas:E0029",
+          "text": "The Monitor Temperature and Initialize System functions help the determine utilization to do its processes."
+        },
+        {
+          "id": "1998-themas:E0030",
+          "text": "The initialize system function receives the initialization data for the THEMAS system."
+        },
+        {
+          "id": "1998-themas:E0031",
+          "text": "The processes that are associated with it are: load heating/cooling unit definitions, turn off all heating/cooling units, load thermostat definitions, load utilization parameters, set trigger values, set overtemperature values, and establish valid temperature range."
+        },
+        {
+          "id": "1998-themas:E0032",
+          "text": "The outgoing information that starts the entire THEMAS system is: clear all heating/cooling signals, send thermostat definitions, send utilization parameters, send trigger values, send overtemperature values, and send valid temperature range."
+        },
+        {
+          "id": "1998-themas:E0033",
+          "text": "The system reports function receives event data from the THEMAS system."
+        },
+        {
+          "id": "1998-themas:E0034",
+          "text": "This function is a database that stores all the events in the THEMAS system."
+        },
+        {
+          "id": "1998-themas:E0035",
+          "text": "The only process that interacts with the system reports function is the generate event data process."
+        },
+        {
+          "id": "1998-themas:E0036",
+          "text": "The system should not need intervention from outside users other than the supervisor to maintain operation of THEMAS."
+        },
+        {
+          "id": "1998-themas:E0037",
+          "text": "The system should provide warnings to the supervisor about faulty temperatures."
+        },
+        {
+          "id": "1998-themas:E0038",
+          "text": "The displaying of the current status of the system to the supervisor should not contain excessive information which could confuse the supervisor."
+        },
+        {
+          "id": "1998-themas:E0039",
+          "text": "The system should provide information in the form of reports to the supervisor so that the system can be run efficiently."
+        },
+        {
+          "id": "1998-themas:E0040",
+          "text": "The thermostats shall only provide temperature values and temperature settings."
+        },
+        {
+          "id": "1998-themas:E0041",
+          "text": "The heating and cooling units provide no feedback to the THEMAS system."
+        },
+        {
+          "id": "1998-themas:E0042",
+          "text": "When a signal is sent to a heating or cooling unit, no signal shall be available to allow the THEMAS system to determine if the signal sent to the unit was realized by the unit."
+        },
+        {
+          "id": "1998-themas:E0043",
+          "text": "The THEMAS system shall be designed to run on the Microsoft® Windows NT™ operating system."
+        },
+        {
+          "id": "1998-themas:E0044",
+          "text": "All the internal process communications shall be designed to operate on this operating system."
+        },
+        {
+          "id": "1998-themas:E0045",
+          "text": "Any communication with the thermostats and heating and cooling units shall be done through the interface to these units."
+        },
+        {
+          "id": "1998-themas:E0046",
+          "text": "These interfaces shall run on this operating system as well."
+        },
+        {
+          "id": "1998-themas:E0047",
+          "text": "The heating/cooling unit shall have the capability of being turned off and on by the supervisor of the THEMAS system."
+        },
+        {
+          "id": "1998-themas:E0049",
+          "text": "The definitions of the individual heating and cooling systems reside in an initialization file."
+        },
+        {
+          "id": "1998-themas:E0051",
+          "text": "The THEMAS system shall use the information contained in the initialization data file to determine which heating and cooling units are part of the THEMAS system."
+        },
+        {
+          "id": "1998-themas:E0052",
+          "text": "There is one heating and cooling unit that corresponds to one thermostat in each of four quadrants on each of three floors of the office building."
+        },
+        {
+          "id": "1998-themas:E0055",
+          "text": "Each quadrant of each floor shall have a thermostat which is to be used to provide temperature data to the THEMAS system."
+        },
+        {
+          "id": "1998-themas:E0056",
+          "text": "The initialization file shall contain a unique identifier for each thermostat that the system is to monitor."
+        },
+        {
+          "id": "1998-themas:E0057",
+          "text": "These identifiers shall be read from the initialization file and loaded into the THEMAS system during the initialization process."
+        },
+        {
+          "id": "1998-themas:E0059",
+          "text": "This procedure loads the maximum number of concurrently running units allowed."
+        },
+        {
+          "id": "1998-themas:E0060",
+          "text": "The maximum number of heating or cooling units that can run concurrently shall reside in an initialization file."
+        },
+        {
+          "id": "1998-themas:E0061",
+          "text": "The maximum number of concurrently running units shall be read from the initialization file and stored in the THEMAS system."
+        },
+        {
+          "id": "1998-themas:E0063",
+          "text": "The trigger values shall reside in an initialization file."
+        },
+        {
+          "id": "1998-themas:E0064",
+          "text": "This procedure shall read the initialization file and establish the trigger value from the data in that file."
+        },
+        {
+          "id": "1998-themas:E0066",
+          "text": "The overtemperature values shall reside in an initialization file."
+        },
+        {
+          "id": "1998-themas:E0067",
+          "text": "This procedure shall read the initialization file and establish the overtemperature value from the data in that file."
+        },
+        {
+          "id": "1998-themas:E0069",
+          "text": "The valid temperature range value shall reside in an initialization file."
+        },
+        {
+          "id": "1998-themas:E0070",
+          "text": "This procedure shall read the initialization file and establish the valid temperature range from the data in it."
+        },
+        {
+          "id": "1998-themas:E0090",
+          "text": "If T < LO or UO < T then the THEMAS system shall recognize this condition as the temperature limit has been exceeded."
+        }
+      ]
+    },
+    "gabarito_reunioes": {
+      "n_referencia": 60,
+      "encontrados": 58,
+      "encontrados_inteiros": 57,
+      "encontrados_divididos": 1,
+      "recall": 0.967,
+      "faltando": [
+        {
+          "id": "1998-themas:R0043",
+          "text": "To clarify these conditions, the following definitions will be used: LT : Lower Trigger Value = TSET - TD UT : Upper Trigger Value = TSET + TD Condition 1: LT = T = UT This condition indicates the thermostat's current temperature setting is satisfied.",
+          "class": "FR",
+          "best_score": 0.63
+        },
+        {
+          "id": "1998-themas:R0067",
+          "text": "Since the interface to con trol the units has not been defined, the part of this process that will issue the signal is designated as TBD(to be determined).",
+          "class": "FR",
+          "best_score": 0.4
+        }
+      ]
+    }
+  }
+}

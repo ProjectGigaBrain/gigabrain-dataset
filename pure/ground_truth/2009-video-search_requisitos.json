@@ -1,0 +1,2090 @@
+{
+  "doc_id": "2009-video-search",
+  "source": "pure/originais/2009-video-search.pdf",
+  "n_requirements": 94,
+  "by_class": {
+    "FR": 72,
+    "NFR": 22
+  },
+  "n_flagged_not_requirement": 4,
+  "requirements": [
+    {
+      "id": "2009-video-search:E0001",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "High-level functional description in Purpose section.",
+      "parts": [
+        "Search multiple web sites for streaming videos and torrents",
+        "Return these results to the user"
+      ],
+      "section": "1.1 Purpose",
+      "subtype": null,
+      "text": "The software will be used to search multiple web sites for streaming videos and torrents and return these results to the user.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0002",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Combines an active internet connection requirement with the core search functionality.",
+      "parts": [
+        "Use an active internet connection",
+        "Search multiple websites for streaming videos or torrents"
+      ],
+      "section": "1.3 Project Scope",
+      "subtype": null,
+      "text": "This Video Searching software will be a system that uses an active internet connection to search multiple websites for streaming videos or torrents.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0003",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "High-level scope statement describing what the system will be used for.",
+      "parts": [],
+      "section": "1.3 Project Scope",
+      "subtype": null,
+      "text": "The system will be used to aid the user when trying to locate a specific video or genre of video.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0004",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Subject 'It' refers to the system; 'them' refers to the user. Also relates to performance/efficiency (reducing searching time).",
+      "parts": [
+        "Reduce searching time through various different websites",
+        "Search all these websites with just one query"
+      ],
+      "section": "1.3 Project Scope",
+      "subtype": null,
+      "text": "It will help them reduce searching time through various different websites by searching all these websites with just one query.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0005",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Subject 'It' refers to the system.",
+      "parts": [],
+      "section": "1.3 Project Scope",
+      "subtype": null,
+      "text": "It provides tools to help when navigating through search results which will save time and effort.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0006",
+      "class": "NFR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Phrased as a goal ('aims to').",
+      "parts": [
+        "Provide a simple interface",
+        "Provide a more efficient way of finding the video the user requires"
+      ],
+      "section": "1.3 Project Scope",
+      "subtype": "US",
+      "text": "The software aims to help the user by providing a simple interface and a more efficient way of finding the video they require.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0007",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Subject 'It' refers to the software.",
+      "parts": [],
+      "section": "1.3 Project Scope",
+      "subtype": null,
+      "text": "It will also provide the user with various options and tools to help make their search more relevant to the content that they need.",
+      "verbatim_in_pdf": false,
+      "literal_score": 0.86,
+      "literal_status": "alterado"
+    },
+    {
+      "id": "2009-video-search:E0008",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "1.3 Project Scope",
+      "subtype": null,
+      "text": "The system will contain databases of the different websites that will be used within the search.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0009",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Subject 'These databases' refers to the databases of websites used within the search. Uses modal 'can'.",
+      "parts": [],
+      "section": "1.3 Project Scope",
+      "subtype": "MN",
+      "text": "These databases can be easily updated to provide a wider searching range.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0010",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "States an architectural/product constraint (self-contained), though it may be considered background/context.",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": "OT",
+      "text": "The program is a new self-contained product.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0011",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Phrased as an aim ('will aim to'). 'this process' refers to searching websites to find videos to watch (stream or download).",
+      "parts": [],
+      "section": "2.1 Product Perspective",
+      "subtype": "PE",
+      "text": "Our system will aim to speed up this process.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0012",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Diagram item 1.",
+      "parts": [],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "The first feature of the software is a menu bar.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0013",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Diagram item 1; describes basic features of the menu bar.",
+      "parts": [],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "This software includes the basic features used in similar products such as new search, close, load etc.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0014",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Diagram item 1; 'These' refers to the two extra features in the menu bar.",
+      "parts": [],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "These being a filter option which allows the user to set parental controls over the software.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0015",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Diagram item 1; 'This' refers to the filter / parental controls option.",
+      "parts": [],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "This enables the user to be able to search for videos without getting explicit content.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0016",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Diagram item 1; refers to an extra feature in the menu bar.",
+      "parts": [],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "In addition to this there is a favorite’s option.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0017",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Diagram item 1; 'This feature' refers to the favorite's option.",
+      "parts": [
+        "Store links to the user's favorite videos in the software",
+        "Go back to these websites after restarting the software"
+      ],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "This feature gives the user the option of being able to store links to their favorite videos in the software, and be able to go back to these websites after restarting the software.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0018",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Diagram item 2 (search bar). 'This' refers to the search input box.",
+      "parts": [],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "This is where the user enters the name of the video they wish to search for.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0019",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Diagram item 2 (search bar). Uses modal 'can'.",
+      "parts": [
+        "Run the query by pressing the enter key",
+        "Run the query by pressing the search button"
+      ],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "Once the user has typed in the name of their desired video they can either press the enter key or the search button to run the query.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0020",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Diagram item 3; 'These tick boxes' refers to the checkboxes in the UI.",
+      "parts": [],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "These tick boxes tell the software to search for either torrents or streaming videos, depending on what type of video the user wishes to view.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0021",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Diagram item 4; 'These' refers to the search results tabs in the UI.",
+      "parts": [],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "These are the tabs which bring up the different pages of the search results.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0022",
+      "class": "FR",
+      "compound": true,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Diagram item 4; 'This' refers to the search results tabs.",
+      "parts": [
+        "Allow the user to run multiple searches",
+        "Keep different search results stored at the same time"
+      ],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "This allows the user to run multiple searches and keep different search results stored at the same time.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0023",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Diagram item 5 (results display area). 'This' refers to the search results display area.",
+      "parts": [],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "This is where the actual search results will be displayed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0024",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Diagram item 5; 'these display fields' refers to the search results display area.",
+      "parts": [
+        "Display the name of the video",
+        "Display the location of the video (which website the video is on)",
+        "Display the size of the video",
+        "Display the rating of the video with information on how safe the website is",
+        "Display comments on the video (what other user think of the video)"
+      ],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "Within these display fields the user will be told the name of the video, the location of the video (which website the video is on), the size of the video so the user can decide if they wish to download the video or just to stream the video, the rating of the video with information on how safe the website is, and finally comments on the video (what other user think of the video).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0025",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Diagram item 5; 'With this' refers to the displayed search result fields. Uses modal 'can'.",
+      "parts": [],
+      "section": "Appendix B: Diagrams",
+      "subtype": null,
+      "text": "With this the user can then decide on how he wants the search results sorted using the column headers at the top.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0026",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Deferred/future consideration ('In the next version we will consider...'), not a firm requirement for the current version.",
+      "parts": [],
+      "section": "Appendix C: Issues List",
+      "subtype": null,
+      "text": "In the next version we will consider adding a system to also search UseNet Binaries.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0027",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "The main feature of the system will be a search engine for finding the location of torrents and streaming sites for videos on the internet.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0028",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "The user can specify which of the 2 or both to look for.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0029",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [
+        "The results will be divided into the types that were specified using different tabs",
+        "the results will be orderable by different categories, such as name, size, site, etc."
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "The results will be divided into the types that were specified using different tabs, and then the results will be orderable by different categories, such as name, size, site, etc.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0030",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "The user will have the option to filter out videos containing certain content depending on age restrictions, for example adult content.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0031",
+      "class": "FR",
+      "compound": true,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [
+        "the user will have the option to filter out certain websites",
+        "the user will have the option to only search certain websites"
+      ],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "In addition the user will have the option to filter out or only search certain websites; for example a user may only want to look at videos on YouTube.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0032",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Subject 'They' refers to the system.",
+      "parts": [],
+      "section": "2.2 Product Features",
+      "subtype": null,
+      "text": "They will have the facility for users to store their favorite videos, so that they can come back to the video at another time.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0033",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Describes user class structure; doubtful whether this is a system requirement or introductory classification.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": null,
+      "text": "There will be two levels of user for our system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0034",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Defines the 'general user' class; doubtful whether this is a requirement.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": null,
+      "text": "The first will be the general user that will be using our software to find their videos.",
+      "flagged_not_requirement": "Defines/names a user class (\"general user\") rather than stating a system requirement or constraint.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0035",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Subject 'They' refers to the general user.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": "SE",
+      "text": "They will only see the front end of the system.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0036",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Defines the 'system developers' user class; doubtful whether this is a requirement.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": null,
+      "text": "The second level will be the system developers.",
+      "flagged_not_requirement": "Defines/names a user class (\"system developers\") rather than stating a system requirement or constraint.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0037",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Subject 'They' refers to the system developers.",
+      "parts": [],
+      "section": "2.3 User Classes and Characteristics",
+      "subtype": null,
+      "text": "They will be able to edit which sites the system will search, depending on whether they think the site is safe, compatible with our software, the speed at which the site can be searched, and how useful the site is to us, i.e. how many results have come back from that site.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0038",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "2.4 Operating Environment",
+      "subtype": "PO",
+      "text": "The system will be portable; this means it will work across different operating systems including Microsoft XP and Vista, Mac OS X and a range of Linux platforms.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0039",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Subject 'it' refers to the system.",
+      "parts": [],
+      "section": "2.4 Operating Environment",
+      "subtype": "PO",
+      "text": "Also it will work with different web browsers, for example Internet Explorer, Firefox, and Safari.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0040",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Hardware constraint.",
+      "parts": [],
+      "section": "2.4 Operating Environment",
+      "subtype": "OT",
+      "text": "The hardware needed for our system will be a reasonably up-to-date computer that is connected to the internet via a modem.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0041",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1 Description and Priority",
+      "subtype": null,
+      "text": "The user will give a search-term that will search through a database of compatible torrent websites that are added by the development team.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0042",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.1.1 Description and Priority",
+      "subtype": null,
+      "text": "The results of this search will be displayed as web links in a tab on the program’s main window.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0043",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.1.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "User ticks torrent tick box – system will now query the torrent websites in its database when a search is started.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0044",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.1.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "User enters search term and starts search – system sends queries to the torrent websites in its database based on the search term.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0045",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.1.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Results for this query will then be sent to the torrent tab in the program where they will display information such as website, seeds, peers, size, date posted and a link for the webpage.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0046",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.1.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "User sorts the search results by clicking once on a column header – system sorts all results by descending/ascending order.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0047",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.1.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "User clicks on next page button – system displays the next set of results for the search.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0048",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-1",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.1.3 Functional Requirements",
+      "subtype": null,
+      "text": "Torrent search will share the same search bar with the streaming search.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0001",
+        "2009-video-search:R0007"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0001",
+        "2009-video-search:R0007"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0049",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-2",
+      "modality": "none",
+      "note": "Uses modal 'can'.",
+      "parts": [],
+      "section": "3.1.3 Functional Requirements",
+      "subtype": null,
+      "text": "Database of torrent sites can be updated via the internet.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0050",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-3",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.1.3 Functional Requirements",
+      "subtype": null,
+      "text": "There will be a tick box to allow the user to choose to include torrent searching in the search.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0002"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0002"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0051",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-4",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.1.3 Functional Requirements",
+      "subtype": null,
+      "text": "Query will retrieve the no. of seed and peers, size of the file, date posted and a link to the webpage itself.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0003"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0003"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0052",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-5",
+      "modality": "will",
+      "note": "Subject 'it' refers to the system / torrent search.",
+      "parts": [],
+      "section": "3.1.3 Functional Requirements",
+      "subtype": null,
+      "text": "If no results are found on a search it will display a message “No results were found for this search.”",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0004"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0004"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0053",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-6",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.1.3 Functional Requirements",
+      "subtype": null,
+      "text": "Results will be arranged in size/date/alphabetical order by clicking on the column headers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0005"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0005"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0054",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-7",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.1.3 Functional Requirements",
+      "subtype": null,
+      "text": "There will be page button for the user to navigate the results.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0006"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0006"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0055",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Subject 'This feature' refers to Video Stream Search.",
+      "parts": [],
+      "section": "3.2.1 Description and Priority",
+      "subtype": null,
+      "text": "This feature will search a term the user enters, through a database of compatible video streaming websites that are added by the development team.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0056",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Describes the scope of video websites included in the search database.",
+      "parts": [],
+      "section": "3.2.1 Description and Priority",
+      "subtype": null,
+      "text": "The video websites will range from sites that actually host video such as MegaVideo, YouTube, etc as well as websites that show links to videos hosted on other sites such as surfthechannel.com, alluc.org, etc.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0057",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.2.1 Description and Priority",
+      "subtype": null,
+      "text": "The results will be displayed in a tab on the programs main window.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0058",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Subject 'This tab' refers to the results tab in the program's main window.",
+      "parts": [],
+      "section": "3.2.1 Description and Priority",
+      "subtype": null,
+      "text": "This tab will be split horizontally into two sections, the top half for the video hosting sites and the bottom half for the video link sites.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0059",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.2.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "User ticks streaming host tick box – system will now query the video hosting sites in its database when a search is started.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0060",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Explanation/example of what hosting sites are (external environment), not a direct system requirement.",
+      "parts": [],
+      "section": "3.2.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Hosting sites will include the actual videos on their servers, e.g. YouTube.",
+      "flagged_not_requirement": "Explanation and example of external video hosting sites (existing environment), not a requirement on the system to be built.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0061",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.2.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "User ticks streaming links tick box – system will now query the video link sites in its database when a search is started.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0062",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Explanation/example of what link sites are (external environment), not a direct system requirement.",
+      "parts": [],
+      "section": "3.2.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "The link sites will include external video links to different video hosting sites, e.g. surfthechannel.com.",
+      "flagged_not_requirement": "Explanation and example of external video link sites (existing environment), not a requirement on the system to be built.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0063",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.2.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "User enters search term and starts search – system sends queries to the video websites in its database based on the search term.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0064",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Refers to 'this query' from the previous sentence (searching video websites in the database based on the search term).",
+      "parts": [],
+      "section": "3.2.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "Results for this query will then be sent to the video stream tab in the program.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0065",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Refers to 'the tab' (the video stream tab) from the previous sentence.",
+      "parts": [],
+      "section": "3.2.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "The hosting half of the tab displays the website, full video name, length and date posted.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0066",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Refers to 'the tab' (the video stream tab) from the earlier sentence.",
+      "parts": [],
+      "section": "3.2.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "The link half of the tab displays the website and video name (e.g. combination of the show’s name and the episode name).",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0067",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.2.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "User sorts the search results by clicking once on the column header – system sorts all results by descending/ascending order.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0068",
+      "class": "FR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "",
+      "parts": [],
+      "section": "3.2.2 Stimulus/Response Sequences",
+      "subtype": null,
+      "text": "User filters websites they want to be shown in the results – system removes unselected websites from the results.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0069",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-1",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.2.3 Functional Requirements",
+      "subtype": null,
+      "text": "Streaming search will share the same search bar with the torrent search.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0070",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-2",
+      "modality": "other",
+      "note": "Uses modal verb 'can'.",
+      "parts": [],
+      "section": "3.2.3 Functional Requirements",
+      "subtype": null,
+      "text": "Database of video hosting and video linking sites can be updated via the internet.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0071",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-3",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.2.3 Functional Requirements",
+      "subtype": null,
+      "text": "There will be a tick box to allow the user to choose to include video host searching in the search.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0008"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0008"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0072",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-4",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.2.3 Functional Requirements",
+      "subtype": null,
+      "text": "There will be a tick box to allow the user to choose to include video link searching in the search.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0009"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0009"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0073",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-5",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.2.3 Functional Requirements",
+      "subtype": null,
+      "text": "Query to video hosting sites will retrieve full video name, length, date posted and a link to the video itself.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0010"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0010"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0074",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-6",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.2.3 Functional Requirements",
+      "subtype": null,
+      "text": "Query to video link sites will retrieve the show’s name, episode name and a link to the webpage itself.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0011"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0011"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0075",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-8",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "3.2.3 Functional Requirements",
+      "subtype": null,
+      "text": "Results will be arranged in length/date/alphabetical order by clicking on the column headers.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0012"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0012"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0076",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Could also be classified as US (usability).",
+      "parts": [],
+      "section": "4.1 User Interfaces",
+      "subtype": "LF",
+      "text": "The user Interface will consist of one main screen, allowing all the functionally to come from this one screen.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0013"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0013"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0077",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "other",
+      "note": "Uses modal verb 'can'. Likely rationale/benefit of the single-screen UI, included with low confidence in case it is treated as a usability requirement.",
+      "parts": [],
+      "section": "4.1 User Interfaces",
+      "subtype": "US",
+      "text": "In addition to this the user can always see the videos they are looking for.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0078",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "4.1 User Interfaces",
+      "subtype": "LF",
+      "text": "The main screen will be laid out as in Appendix: B Diagram along with the description of the diagram.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0014"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0014"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0079",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Placed in 4.2 Software Interfaces; describes both a functional capability and an external software interface (default web browser).",
+      "parts": [],
+      "section": "4.2 Software Interfaces",
+      "subtype": null,
+      "text": "The software will use hyperlinks to allow the user to open websites in their default web browser.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0017"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0017"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0080",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "4.3 Communications Interfaces",
+      "subtype": "OT",
+      "text": "Communication standards that will be used through the software will be PHP or other such languages.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0018"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0018"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0081",
+      "class": "FR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "Refers to 'Communication standards' (PHP or other such languages) from the previous sentence. This sentence is truncated/incomplete in the original PDF.",
+      "parts": [],
+      "section": "4.3 Communications Interfaces",
+      "subtype": null,
+      "text": "These will be used to query the different servers that the websites use and will give us back",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0019"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0019"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0082",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-1",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "5.1 Performance Requirements",
+      "subtype": "PE",
+      "text": "Query times will take no longer than 5 seconds to any website.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0020"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0020"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0083",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-2",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "5.1 Performance Requirements",
+      "subtype": "PE",
+      "text": "Sending the hyperlink to the default browser will take less than 1 second.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0021"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0021"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0084",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-3",
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "5.1 Performance Requirements",
+      "subtype": "PE",
+      "text": "Loading the program will take less than 10 seconds.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0022"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0022"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0085",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-4",
+      "modality": "will",
+      "note": "Placed under 5.1 Performance Requirements in the document, though it specifies functional filtering behavior.",
+      "parts": [],
+      "section": "5.1 Performance Requirements",
+      "subtype": null,
+      "text": "Any torrent result with 0 seeds will not be displayed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0023"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0023"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0086",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-5",
+      "modality": "should",
+      "note": "",
+      "parts": [],
+      "section": "5.1 Performance Requirements",
+      "subtype": "PE",
+      "text": "Sorting results should take less than 0.1 seconds.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0024"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0024"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0087",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-6",
+      "modality": "will",
+      "note": "Placed under 5.1 Performance Requirements in the document.",
+      "parts": [],
+      "section": "5.1 Performance Requirements",
+      "subtype": null,
+      "text": "A results page will display 100 results.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0025"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0025"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0088",
+      "class": "FR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": "REQ-7",
+      "modality": "will",
+      "note": "Placed under 5.1 Performance Requirements in the document, though it specifies functional filtering behavior.",
+      "parts": [],
+      "section": "5.1 Performance Requirements",
+      "subtype": null,
+      "text": "Any torrent result with a rating of less than 1 will not be displayed.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0026"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0026"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0089",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "must",
+      "note": "Operational/process requirement for the development team rather than a direct software behavior.",
+      "parts": [],
+      "section": "5.2 Safety Requirements",
+      "subtype": "SA",
+      "text": "Our development team must thoroughly investigate each website within our database each month, to ensure that no illegal or harmful content is exposed to our users.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0027"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0027"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0090",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "none",
+      "note": "Stated in present tense as a constraint/policy under Security Requirements.",
+      "parts": [
+        "We don’t maintain any user data",
+        "We don’t host any content"
+      ],
+      "section": "5.3 Security Requirements",
+      "subtype": "SE",
+      "text": "We don’t maintain any user data or host any content.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    },
+    {
+      "id": "2009-video-search:E0091",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "medium",
+      "doc_req_id": null,
+      "modality": "should",
+      "note": "Pre-release process/legal requirement phrased as a recommendation.",
+      "parts": [],
+      "section": "5.4 Legal Requirements",
+      "subtype": "L",
+      "text": "While all safety measures resulting from the site may not be fully identified, a recommendation of a full legal review of the software should be undertaken before the site is available to the public.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0028"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0028"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0092",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "low",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "\"In doing so\" refers to undertaking a full legal review of the software (previous sentence); included with low confidence as it may describe an expected legal outcome/rationale rather than a requirement.",
+      "parts": [],
+      "section": "5.4 Legal Requirements",
+      "subtype": "L",
+      "text": "In doing so, the site will be subject to full indemnification of liability.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0029"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0029"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0093",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "5.4 Legal Requirements",
+      "subtype": "L",
+      "text": "The system we produce will stay within all the legal requirements on our behalf, as our software is only listing links for video streams and video download, and this is not illegal.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal",
+      "xml_ids": [
+        "2009-video-search:R0030"
+      ],
+      "gabarito_ids": [
+        "2009-video-search:R0030"
+      ]
+    },
+    {
+      "id": "2009-video-search:E0094",
+      "class": "NFR",
+      "compound": false,
+      "confidence": "high",
+      "doc_req_id": null,
+      "modality": "will",
+      "note": "",
+      "parts": [],
+      "section": "5.4 Legal Requirements",
+      "subtype": "L",
+      "text": "Our system will not host any videos.",
+      "verbatim_in_pdf": true,
+      "literal_score": 1.0,
+      "literal_status": "literal"
+    }
+  ],
+  "open_items": [
+    {
+      "note": "Incomplete/truncated sentence in the original document.",
+      "section": "4.3 Communications Interfaces",
+      "text": "These will be used to query the different servers that the websites use and will give us back"
+    },
+    {
+      "note": "Unresolved action item (full legal review recommended before public release; safety measures not yet fully identified).",
+      "section": "5.4 Legal Requirements",
+      "text": "While all safety measures resulting from the site may not be fully identified, a recommendation of a full legal review of the software should be undertaken before the site is available to the public."
+    },
+    {
+      "note": "Deferred/unresolved feature listed in Issues List for a future version.",
+      "section": "Appendix C: Issues List",
+      "text": "In the next version we will consider adding a system to also search UseNet Binaries."
+    }
+  ],
+  "validation": {
+    "problems": [
+      "duplicado de 2009-video-search:E0047: \"User clicks on next page button – system displays the next set of results for th\"",
+      "duplicado de 2009-video-search:E0052: \"If no results are found on a search it will display a message “No results were f\"",
+      "duplicado de 2009-video-search:E0054: \"There will be page button for the user to navigate the results.\"",
+      "2009-video-search:E0007: texto alterado em relação ao PDF (86% das sequências encontradas): \"It will also provide the user with various options and tools to help make their \""
+    ],
+    "coverage": {
+      "declared": {
+        "sections": [
+          "1.1 Purpose",
+          "1.3 Project Scope",
+          "2.1 Product Perspective",
+          "2.2 Product Features",
+          "2.3 User Classes and Characteristics",
+          "2.4 Operating Environment",
+          "3.1.1 Description and Priority",
+          "3.1.2 Stimulus/Response Sequences",
+          "3.1.3 Functional Requirements",
+          "3.2.1 Description and Priority",
+          "3.2.2 Stimulus/Response Sequences",
+          "3.2.3 Functional Requirements",
+          "4.1 User Interfaces",
+          "4.2 Software Interfaces",
+          "4.3 Communications Interfaces",
+          "5.1 Performance Requirements",
+          "5.2 Safety Requirements",
+          "5.3 Security Requirements",
+          "5.4 Legal Requirements",
+          "Appendix B Diagrams",
+          "Appendix C Issues List"
+        ],
+        "last_section": "Appendix C"
+      },
+      "secoes_declaradas_sem_requisitos": [
+        "Appendix B Diagrams",
+        "Appendix C Issues List"
+      ],
+      "secoes_do_xml_sem_requisitos": {}
+    },
+    "lista_xml": {
+      "n_referencia": 30,
+      "encontrados": 28,
+      "encontrados_inteiros": 28,
+      "encontrados_divididos": 0,
+      "recall": 0.933,
+      "faltando": [
+        {
+          "id": "2009-video-search:R0015",
+          "text": "With all these features complied into one screen it will give the software more flexibility and allows for easy and simple usage.",
+          "class": "NFR",
+          "best_score": 0.29
+        },
+        {
+          "id": "2009-video-search:R0016",
+          "text": "This will appeal to both naïve computer users and experienced computer users with a higher selling market.",
+          "class": "NFR",
+          "best_score": 0.33
+        }
+      ],
+      "so_na_extracao": [
+        {
+          "id": "2009-video-search:E0001",
+          "text": "The software will be used to search multiple web sites for streaming videos and torrents and return these results to the user."
+        },
+        {
+          "id": "2009-video-search:E0002",
+          "text": "This Video Searching software will be a system that uses an active internet connection to search multiple websites for streaming videos or torrents."
+        },
+        {
+          "id": "2009-video-search:E0003",
+          "text": "The system will be used to aid the user when trying to locate a specific video or genre of video."
+        },
+        {
+          "id": "2009-video-search:E0004",
+          "text": "It will help them reduce searching time through various different websites by searching all these websites with just one query."
+        },
+        {
+          "id": "2009-video-search:E0005",
+          "text": "It provides tools to help when navigating through search results which will save time and effort."
+        },
+        {
+          "id": "2009-video-search:E0006",
+          "text": "The software aims to help the user by providing a simple interface and a more efficient way of finding the video they require."
+        },
+        {
+          "id": "2009-video-search:E0007",
+          "text": "It will also provide the user with various options and tools to help make their search more relevant to the content that they need."
+        },
+        {
+          "id": "2009-video-search:E0008",
+          "text": "The system will contain databases of the different websites that will be used within the search."
+        },
+        {
+          "id": "2009-video-search:E0009",
+          "text": "These databases can be easily updated to provide a wider searching range."
+        },
+        {
+          "id": "2009-video-search:E0010",
+          "text": "The program is a new self-contained product."
+        },
+        {
+          "id": "2009-video-search:E0011",
+          "text": "Our system will aim to speed up this process."
+        },
+        {
+          "id": "2009-video-search:E0012",
+          "text": "The first feature of the software is a menu bar."
+        },
+        {
+          "id": "2009-video-search:E0013",
+          "text": "This software includes the basic features used in similar products such as new search, close, load etc."
+        },
+        {
+          "id": "2009-video-search:E0014",
+          "text": "These being a filter option which allows the user to set parental controls over the software."
+        },
+        {
+          "id": "2009-video-search:E0015",
+          "text": "This enables the user to be able to search for videos without getting explicit content."
+        },
+        {
+          "id": "2009-video-search:E0016",
+          "text": "In addition to this there is a favorite’s option."
+        },
+        {
+          "id": "2009-video-search:E0017",
+          "text": "This feature gives the user the option of being able to store links to their favorite videos in the software, and be able to go back to these websites after restarting the software."
+        },
+        {
+          "id": "2009-video-search:E0018",
+          "text": "This is where the user enters the name of the video they wish to search for."
+        },
+        {
+          "id": "2009-video-search:E0019",
+          "text": "Once the user has typed in the name of their desired video they can either press the enter key or the search button to run the query."
+        },
+        {
+          "id": "2009-video-search:E0020",
+          "text": "These tick boxes tell the software to search for either torrents or streaming videos, depending on what type of video the user wishes to view."
+        },
+        {
+          "id": "2009-video-search:E0021",
+          "text": "These are the tabs which bring up the different pages of the search results."
+        },
+        {
+          "id": "2009-video-search:E0022",
+          "text": "This allows the user to run multiple searches and keep different search results stored at the same time."
+        },
+        {
+          "id": "2009-video-search:E0023",
+          "text": "This is where the actual search results will be displayed."
+        },
+        {
+          "id": "2009-video-search:E0024",
+          "text": "Within these display fields the user will be told the name of the video, the location of the video (which website the video is on), the size of the video so the user can decide if they wish to download the video or just to stream the video, the rating of the video with information on how safe the website is, and finally comments on the video (what other user think of the video)."
+        },
+        {
+          "id": "2009-video-search:E0025",
+          "text": "With this the user can then decide on how he wants the search results sorted using the column headers at the top."
+        },
+        {
+          "id": "2009-video-search:E0026",
+          "text": "In the next version we will consider adding a system to also search UseNet Binaries."
+        },
+        {
+          "id": "2009-video-search:E0027",
+          "text": "The main feature of the system will be a search engine for finding the location of torrents and streaming sites for videos on the internet."
+        },
+        {
+          "id": "2009-video-search:E0028",
+          "text": "The user can specify which of the 2 or both to look for."
+        },
+        {
+          "id": "2009-video-search:E0029",
+          "text": "The results will be divided into the types that were specified using different tabs, and then the results will be orderable by different categories, such as name, size, site, etc."
+        },
+        {
+          "id": "2009-video-search:E0030",
+          "text": "The user will have the option to filter out videos containing certain content depending on age restrictions, for example adult content."
+        },
+        {
+          "id": "2009-video-search:E0031",
+          "text": "In addition the user will have the option to filter out or only search certain websites; for example a user may only want to look at videos on YouTube."
+        },
+        {
+          "id": "2009-video-search:E0032",
+          "text": "They will have the facility for users to store their favorite videos, so that they can come back to the video at another time."
+        },
+        {
+          "id": "2009-video-search:E0033",
+          "text": "There will be two levels of user for our system."
+        },
+        {
+          "id": "2009-video-search:E0034",
+          "text": "The first will be the general user that will be using our software to find their videos."
+        },
+        {
+          "id": "2009-video-search:E0035",
+          "text": "They will only see the front end of the system."
+        },
+        {
+          "id": "2009-video-search:E0036",
+          "text": "The second level will be the system developers."
+        },
+        {
+          "id": "2009-video-search:E0037",
+          "text": "They will be able to edit which sites the system will search, depending on whether they think the site is safe, compatible with our software, the speed at which the site can be searched, and how useful the site is to us, i.e. how many results have come back from that site."
+        },
+        {
+          "id": "2009-video-search:E0038",
+          "text": "The system will be portable; this means it will work across different operating systems including Microsoft XP and Vista, Mac OS X and a range of Linux platforms."
+        },
+        {
+          "id": "2009-video-search:E0039",
+          "text": "Also it will work with different web browsers, for example Internet Explorer, Firefox, and Safari."
+        },
+        {
+          "id": "2009-video-search:E0040",
+          "text": "The hardware needed for our system will be a reasonably up-to-date computer that is connected to the internet via a modem."
+        },
+        {
+          "id": "2009-video-search:E0041",
+          "text": "The user will give a search-term that will search through a database of compatible torrent websites that are added by the development team."
+        },
+        {
+          "id": "2009-video-search:E0042",
+          "text": "The results of this search will be displayed as web links in a tab on the program’s main window."
+        },
+        {
+          "id": "2009-video-search:E0043",
+          "text": "User ticks torrent tick box – system will now query the torrent websites in its database when a search is started."
+        },
+        {
+          "id": "2009-video-search:E0044",
+          "text": "User enters search term and starts search – system sends queries to the torrent websites in its database based on the search term."
+        },
+        {
+          "id": "2009-video-search:E0045",
+          "text": "Results for this query will then be sent to the torrent tab in the program where they will display information such as website, seeds, peers, size, date posted and a link for the webpage."
+        },
+        {
+          "id": "2009-video-search:E0046",
+          "text": "User sorts the search results by clicking once on a column header – system sorts all results by descending/ascending order."
+        },
+        {
+          "id": "2009-video-search:E0047",
+          "text": "User clicks on next page button – system displays the next set of results for the search."
+        },
+        {
+          "id": "2009-video-search:E0049",
+          "text": "Database of torrent sites can be updated via the internet."
+        },
+        {
+          "id": "2009-video-search:E0055",
+          "text": "This feature will search a term the user enters, through a database of compatible video streaming websites that are added by the development team."
+        },
+        {
+          "id": "2009-video-search:E0056",
+          "text": "The video websites will range from sites that actually host video such as MegaVideo, YouTube, etc as well as websites that show links to videos hosted on other sites such as surfthechannel.com, alluc.org, etc."
+        },
+        {
+          "id": "2009-video-search:E0057",
+          "text": "The results will be displayed in a tab on the programs main window."
+        },
+        {
+          "id": "2009-video-search:E0058",
+          "text": "This tab will be split horizontally into two sections, the top half for the video hosting sites and the bottom half for the video link sites."
+        },
+        {
+          "id": "2009-video-search:E0059",
+          "text": "User ticks streaming host tick box – system will now query the video hosting sites in its database when a search is started."
+        },
+        {
+          "id": "2009-video-search:E0060",
+          "text": "Hosting sites will include the actual videos on their servers, e.g. YouTube."
+        },
+        {
+          "id": "2009-video-search:E0061",
+          "text": "User ticks streaming links tick box – system will now query the video link sites in its database when a search is started."
+        },
+        {
+          "id": "2009-video-search:E0062",
+          "text": "The link sites will include external video links to different video hosting sites, e.g. surfthechannel.com."
+        },
+        {
+          "id": "2009-video-search:E0063",
+          "text": "User enters search term and starts search – system sends queries to the video websites in its database based on the search term."
+        },
+        {
+          "id": "2009-video-search:E0064",
+          "text": "Results for this query will then be sent to the video stream tab in the program."
+        },
+        {
+          "id": "2009-video-search:E0065",
+          "text": "The hosting half of the tab displays the website, full video name, length and date posted."
+        },
+        {
+          "id": "2009-video-search:E0066",
+          "text": "The link half of the tab displays the website and video name (e.g. combination of the show’s name and the episode name)."
+        },
+        {
+          "id": "2009-video-search:E0067",
+          "text": "User sorts the search results by clicking once on the column header – system sorts all results by descending/ascending order."
+        },
+        {
+          "id": "2009-video-search:E0068",
+          "text": "User filters websites they want to be shown in the results – system removes unselected websites from the results."
+        },
+        {
+          "id": "2009-video-search:E0069",
+          "text": "Streaming search will share the same search bar with the torrent search."
+        },
+        {
+          "id": "2009-video-search:E0070",
+          "text": "Database of video hosting and video linking sites can be updated via the internet."
+        },
+        {
+          "id": "2009-video-search:E0077",
+          "text": "In addition to this the user can always see the videos they are looking for."
+        },
+        {
+          "id": "2009-video-search:E0090",
+          "text": "We don’t maintain any user data or host any content."
+        },
+        {
+          "id": "2009-video-search:E0094",
+          "text": "Our system will not host any videos."
+        }
+      ]
+    },
+    "gabarito_reunioes": {
+      "n_referencia": 30,
+      "encontrados": 28,
+      "encontrados_inteiros": 28,
+      "encontrados_divididos": 0,
+      "recall": 0.933,
+      "faltando": [
+        {
+          "id": "2009-video-search:R0015",
+          "text": "With all these features complied into one screen it will give the software more flexibility and allows for easy and simple usage.",
+          "class": "NFR",
+          "best_score": 0.29
+        },
+        {
+          "id": "2009-video-search:R0016",
+          "text": "This will appeal to both naïve computer users and experienced computer users with a higher selling market.",
+          "class": "NFR",
+          "best_score": 0.33
+        }
+      ]
+    }
+  }
+}

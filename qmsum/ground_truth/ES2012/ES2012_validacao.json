@@ -1,0 +1,29 @@
+{
+  "series": "ES2012",
+  "n_requirements": 54,
+  "n_open_alternatives": 1,
+  "n_new_in_second_pass": 8,
+  "new_in_second_pass": [
+    "N47",
+    "N48",
+    "N49",
+    "N50",
+    "N51",
+    "N52",
+    "N53",
+    "N54"
+  ],
+  "n_restored_after_second_pass": 0,
+  "by_status": {
+    "accepted": 43,
+    "proposed": 4,
+    "rejected": 7,
+    "open": 0
+  },
+  "n_evidence": 101,
+  "n_evidence_problems": 2,
+  "problems": [
+    "N26: \"we got push buttons and and a simple uh {vocalsound} slider\" — não encontrada literalmente em ES2012d",
+    "N40: \"you've then got the connection and you've immediately got a sort of unreliability\" — não encontrada literalmente em ES2012c"
+  ]
+}
