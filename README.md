@@ -1,4 +1,8 @@
-# Dataset de Entradas: Reuniões de Elicitação e Gabarito de Requisitos
+# gigabrain-dataset: Reuniões de Elicitação e Gabarito de Requisitos
+
+Faz parte da organização [ProjectGigaBrain](https://github.com/ProjectGigaBrain). É o dataset de avaliação do GigaBrain: o [`gigabrain-api`](https://github.com/ProjectGigaBrain/gigabrain-api) lê estas reuniões, extrai os requisitos e compara o resultado com o gabarito (`python main.py evaluate`). Para isso, clone este repositório ao lado do `gigabrain-api` ou aponte a variável `GIGABRAIN_DATASET` para ele. Os outros repositórios são o [`gigabrain-web`](https://github.com/ProjectGigaBrain/gigabrain-web) (aplicação web) e o [`gigabrain-trace`](https://github.com/ProjectGigaBrain/gigabrain-trace) (serviço de memória e rastreabilidade).
+
+Antes se chamava `EntradasGigabrain`.
 
 Conjunto de dados para experimentos de **Engenharia de Requisitos** e **Melhoria de Processos de Software**: reuniões de elicitação simuladas e o gabarito (*ground truth*) dos requisitos que elas contêm. A base é o dataset público **PURE** (*Public Requirements Engineering Dataset*, [Zenodo 10.5281/zenodo.1414117](https://doi.org/10.5281/zenodo.1414117)).
 
@@ -233,3 +237,5 @@ python scripts/export_entradas.py                        # copia para variante_A
 ```
 
 O `export_entradas.py` se recusa a exportar quando há alterações não commitadas no gerador, para que o `manifest.json` sempre aponte um commit reproduzível.
+
+As variantes `llm-*` publicadas foram geradas com o Claude Opus 5.5. Para gerar uma variante B sem chave de API e sem custo, o gerador também aceita um **LLM local** (Ollama, LM Studio...), com `--realizer llm --llm-provider ollama --llm-model <modelo>`. O passo a passo está no [README do gerador](gerador_reunioes/README.md#com-um-llm-local-ollama-sem-chave-sem-custo-sem-pip-install).
